@@ -57,6 +57,7 @@ class Inference(unittest.TestCase):
         self.assertEqual(infer_seniority("Senior Manager, Quality"), "manager")
         self.assertEqual(infer_seniority("Enrollment Coordinator"), "coordinator")
         self.assertEqual(infer_seniority("Quality Specialist II"), "senior")
+        self.assertEqual(infer_seniority("Clinical Research Coordinator II"), "coordinator")
 
     def test_salary(self):
         self.assertEqual(parse_salary("Pay: $68,000 - $82,000 a year"), (68000, 82000, "year"))

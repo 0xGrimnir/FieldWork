@@ -20,7 +20,7 @@ from .model import (Job, annualize, infer_seniority, infer_work_mode, norm_key, 
 from .net import FetchError
 from .sources import apis, ats
 from .taxonomy import (INDY_METRO, LANE_BY_ID, PROFILE_TERMS, REQUIRES_LICENSE, STAFFING_FIRMS,
-                       STAFFING_PHRASES, classify)
+                       STAFFING_PHRASES, classify, codebook)
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = {
@@ -188,7 +188,8 @@ def market(jobs: list[Job]) -> dict:
             "top_employers": Counter(j.company for j in js if not j.staffing_agency).most_common(6),
         }
     return {"generated_at": now().isoformat(timespec="seconds"), "total": len(jobs),
-            "lanes": by_lane, "sources": dict(Counter(j.source for j in jobs))}
+            "lanes": by_lane, "sources": dict(Counter(j.source for j in jobs)),
+            "codebook": codebook(), "attribution": apis.ATTRIBUTION}
 
 
 # ------------------------------------------------------------------ run
@@ -230,6 +231,8 @@ def run(cfg: dict, out: Path, only: set[str] | None = None) -> dict:
     out.mkdir(parents=True, exist_ok=True)
     (out / "jobs.json").write_text(json.dumps([j.to_dict() for j in jobs], indent=1))
     mk = market(jobs)
+    mk["settings"] = {"salary_floor": cfg.get("profile", {}).get("salary_floor"),
+                      "home": cfg.get("home", {}).get("label", "")}
     (out / "market.json").write_text(json.dumps(mk, indent=1))
     seen_path.write_text(json.dumps(seen))
     summary = {"date": today.date().isoformat(), "total": mk["total"],

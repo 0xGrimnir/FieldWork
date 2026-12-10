@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Fieldwork — Codebook</title>
+<meta name="description" content="A personal job search coded to one field: Medicaid and payer operations, health data, quality, research, anthropology and sociology.">
+<link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Self-hosted, SIL Open Font License (see fonts/). No third-party font requests. */
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-opsz-normal.woff2) format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url(fonts/newsreader-latin-opsz-italic.woff2) format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url(fonts/hanken-grotesk-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url(fonts/ibm-plex-mono-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --paper:#F6F3EC; --ink:#1E1C19; --ink-2:#6B655C; --rule:#D9D2C4; --accent:#2F5D50;
+  --accent-wash:#E2E7E1; --rule-strong:#B9B0A0;
+  --serif:"Newsreader","Tiempos Text",Georgia,serif;
+  --sans:"Hanken Grotesk","Söhne","Helvetica Neue",Arial,sans-serif;
+  --mono:"IBM Plex Mono","Söhne Mono",ui-monospace,Menlo,monospace;
+  --line:28px; --g:8px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/var(--line) var(--serif);
+  font-optical-sizing:auto;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--rule-strong)}
+a:hover{text-decoration-color:var(--ink)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sans{font-family:var(--sans)}
+.quiet{color:var(--ink-2)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* specimen notice */
+.specimen{font:500 13px/20px var(--sans);letter-spacing:.02em;color:var(--paper);background:var(--accent);
+  padding:6px 32px;}
+.specimen[hidden]{display:none}
+
+/* running head */
+.head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:16px;padding:24px 32px 0;max-width:1520px;margin:0 auto}
+.mast{font:600 15px/20px var(--sans);letter-spacing:.22em;text-transform:uppercase}
+.edition{font:400 13px/20px var(--mono);color:var(--ink-2);text-align:right}
+nav.views{grid-column:1/-1;display:flex;gap:32px;border-bottom:1px solid var(--ink);margin-top:20px}
+nav.views button{background:none;border:0;padding:0 0 10px;cursor:pointer;font:500 15px/20px var(--sans);
+  color:var(--ink-2);border-bottom:3px solid transparent;margin-bottom:-2px}
+nav.views button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+nav.views button:hover{color:var(--ink)}
+
+/* the answer, first */
+.answer{max-width:1520px;margin:0 auto;padding:40px 32px 32px;border-bottom:1px solid var(--rule)}
+.answer p{margin:0;max-width:30ch;font:400 40px/48px var(--serif);letter-spacing:-.01em}
+.answer p b{font-weight:500;font-variant-numeric:tabular-nums lining-nums}
+.answer .sub{margin-top:16px;font:400 14px/22px var(--sans);color:var(--ink-2);max-width:none}
+
+main{max-width:1520px;margin:0 auto;padding:0 32px 96px}
+section[data-view]{display:none}
+section[data-view].on{display:block}
+
+/* ---------- the spread ---------- */
+.spread{display:grid;grid-template-columns:minmax(360px,5fr) minmax(0,7fr);gap:0}
+.verso{border-right:1px solid var(--rule);padding:32px 40px 32px 0;position:sticky;top:0;align-self:start;
+  max-height:100vh;overflow:auto;scrollbar-width:thin}
+.recto{padding:32px 0 32px 48px;min-width:0}
+.folio{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:8px;margin-bottom:8px}
+.folio h2{margin:0;font:600 13px/20px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.folio .mono{font-size:13px;color:var(--ink-2)}
+.tools{display:flex;gap:16px;font:500 13px/20px var(--sans)}
+.tools button{background:none;border:0;padding:0;cursor:pointer;color:var(--ink-2);text-decoration:underline;
+  text-decoration-color:var(--rule-strong);text-underline-offset:3px}
+.tools button:hover{color:var(--ink)}
+
+/* code entries */
+.code{display:grid;grid-template-columns:24px 44px 1fr auto;column-gap:8px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.code input{appearance:none;margin:4px 0 0;width:16px;height:16px;border:1.5px solid var(--ink);border-radius:2px;cursor:pointer;background:transparent}
+.code input:checked{background:var(--accent);border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--paper)}
+.code .cd{font:500 13px/24px var(--mono);letter-spacing:.06em;color:var(--accent)}
+.code label{font:600 16px/24px var(--serif);cursor:pointer}
+.code .n{font:400 13px/24px var(--mono);color:var(--ink-2);text-align:right}
+.code .def{grid-column:3/5;margin:2px 0 0;font:400 15px/22px var(--serif);color:var(--ink-2)}
+.code details{grid-column:3/5;margin-top:4px}
+.code summary{font:500 12px/20px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);cursor:pointer;list-style:none}
+.code summary::-webkit-details-marker{display:none}
+.code summary::before{content:"+ ";font-family:var(--mono)}
+.code details[open] summary::before{content:"– "}
+.code dl{margin:8px 0 4px;display:grid;grid-template-columns:72px 1fr;gap:4px 12px;font:400 14px/21px var(--serif)}
+.code dt{font:500 12px/21px var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.code dd{margin:0}
+.code.off label,.code.off .def{color:var(--ink-2)}
+
+/* attributes */
+.attrs{margin-top:40px}
+fieldset{border:0;margin:0;padding:12px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:112px 1fr;gap:4px 16px}
+legend{float:left;padding:0;font:500 12px/24px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);width:112px}
+fieldset .opts{display:flex;flex-wrap:wrap;gap:4px 20px;grid-column:2}
+.opt{display:inline-flex;align-items:baseline;gap:8px;font:400 15px/24px var(--sans);cursor:pointer}
+.opt input{appearance:none;width:14px;height:14px;border:1.5px solid var(--ink);border-radius:2px;margin:0;position:relative;top:2px;cursor:pointer;flex:none}
+.opt input:checked{background:var(--ink);box-shadow:inset 0 0 0 2px var(--paper)}
+.opt .c{font:400 12px/24px var(--mono);color:var(--ink-2)}
+.money{display:flex;align-items:center;gap:8px;font:400 15px/24px var(--sans)}
+.money input{width:120px;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:2px 0;font:500 16px/24px var(--mono);font-variant-numeric:tabular-nums}
+.money button{background:none;border:1px solid var(--rule-strong);border-radius:2px;width:28px;height:28px;cursor:pointer;font:500 15px/1 var(--mono)}
+.money button:hover{border-color:var(--ink)}
+.note{grid-column:2;font:400 13px/20px var(--sans);color:var(--ink-2)}
+.find{width:100%;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:4px 0;font:400 16px/24px var(--serif)}
+.find::placeholder{color:var(--ink-2);font-style:italic}
+
+/* ---------- segments ---------- */
+.sorts{display:flex;gap:16px;font:500 13px/20px var(--sans);color:var(--ink-2)}
+.sorts button{background:none;border:0;padding:0;cursor:pointer;color:var(--ink-2)}
+.sorts button[aria-pressed="true"]{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.seg{position:relative;display:grid;grid-template-columns:64px 1fr 52px;column-gap:16px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.sal{font:400 28px/32px var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.sal small{display:block;font:500 10px/16px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.seg h3{margin:0;font:500 22px/28px var(--serif);letter-spacing:-.005em}
+.seg h3 a{text-decoration:none}
+.seg h3 a:hover{text-decoration:underline;text-decoration-color:var(--ink)}
+.who{margin:4px 0 0;font:400 15px/24px var(--sans)}
+.facts{margin:8px 0 0;font:400 13px/20px var(--mono);letter-spacing:.02em;font-variant-numeric:tabular-nums;display:flex;flex-wrap:wrap;gap:0 14px}
+.facts span{white-space:nowrap}
+.facts span+span::before{content:"·";margin-right:14px;color:var(--rule-strong)}
+.why{margin:10px 0 0;font:italic 400 15px/22px var(--serif);color:var(--ink-2)}
+.why b{font-style:normal;font:500 11px/22px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+.flags{margin:6px 0 0;font:400 13px/20px var(--sans);color:var(--ink-2)}
+.flags span::before{content:"† ";font-family:var(--serif);color:var(--accent)}
+.flags span+span{margin-left:14px}
+.foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;margin-top:12px;font:400 13px/20px var(--sans);color:var(--ink-2)}
+.foot select{background:transparent;border:0;border-bottom:1px solid var(--rule-strong);padding:2px 0;font:500 13px/20px var(--sans);cursor:pointer}
+.foot .memo-btn{background:none;border:0;padding:0;cursor:pointer;color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px}
+.foot .codes{font:500 12px/20px var(--mono);letter-spacing:.08em;color:var(--accent)}
+.memo{grid-column:2;margin-top:12px;border-left:2px solid var(--accent);padding-left:16px}
+.memo textarea{width:100%;min-height:84px;border:0;border-bottom:1px solid var(--rule-strong);background:transparent;resize:vertical;font:400 16px/24px var(--serif)}
+.memo .quiet{font:400 12px/20px var(--sans)}
+.memo[hidden]{display:none}
+.stripes{display:flex;gap:2px;justify-content:flex-end;align-self:stretch}
+.stripes i{width:4px;background:transparent;border-left:1px solid var(--rule)}
+.stripes i.on{background:var(--accent);border-left:0}
+.seg.saved .sal{color:var(--accent)}
+.more{margin-top:32px;background:none;border:1px solid var(--ink);border-radius:2px;padding:10px 20px;cursor:pointer;font:500 14px/20px var(--sans)}
+.more:hover{background:var(--ink);color:var(--paper)}
+.empty{padding:48px 0;max-width:46ch;font:400 20px/30px var(--serif)}
+.empty button{background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px;font:inherit;color:var(--accent)}
+
+/* ---------- matrix ---------- */
+.matrix-wrap{padding-top:32px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font:400 14px/20px var(--sans)}
+th{font:500 11px/16px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);text-align:right;padding:10px 12px;border-bottom:1px solid var(--ink);vertical-align:bottom;white-space:nowrap}
+th:first-child,th:nth-child(2){text-align:left}
+td{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:right;font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+td.l{text-align:left;font:400 16px/22px var(--serif);white-space:normal;min-width:220px}
+td.cd{text-align:left;font:500 13px/20px var(--mono);color:var(--accent);letter-spacing:.06em}
+.bar{display:inline-flex;align-items:center;gap:10px;justify-content:flex-end}
+.bar s{display:block;height:10px;background:var(--accent);border-radius:0 4px 4px 0;text-decoration:none}
+.spark{vertical-align:middle}
+.matrix-note{margin:16px 0 0;font:400 13px/20px var(--sans);color:var(--ink-2);max-width:80ch}
+.matrix-tools{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding-top:32px}
+.matrix-tools h2{margin:0;font:500 28px/34px var(--serif)}
+
+/* ---------- memos & sources ---------- */
+.page{padding-top:32px;max-width:1100px}
+.page h2{margin:0 0 8px;font:500 28px/34px var(--serif)}
+.page p.lede{margin:0 0 24px;max-width:64ch;color:var(--ink-2);font:400 16px/24px var(--serif)}
+.btnrow{display:flex;gap:16px;margin:0 0 24px;font:500 14px/20px var(--sans)}
+.btnrow button,.btnrow label{background:none;border:1px solid var(--ink);border-radius:2px;padding:8px 16px;cursor:pointer}
+.btnrow input[type=file]{display:none}
+td.t{text-align:left;font:400 15px/22px var(--serif);white-space:normal}
+td.s{text-align:left;font:500 13px/20px var(--sans)}
+.boards{list-style:none;margin:0;padding:0;columns:2;column-gap:48px}
+.boards li{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--rule)}
+.boards b{display:block;font:600 16px/24px var(--serif)}
+.boards span{font:400 14px/21px var(--sans);color:var(--ink-2)}
+
+footer{max-width:1520px;margin:0 auto;padding:24px 32px 48px;border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr auto;gap:16px;font:400 13px/20px var(--sans);color:var(--ink-2)}
+footer a{color:var(--ink-2)}
+
+/* ---------- narrow ---------- */
+@media (max-width:1100px){
+  .spread{grid-template-columns:1fr}
+  .verso{position:static;max-height:none;border-right:0;padding:24px 0 8px}
+  .recto{padding:24px 0}
+  details.book>summary{cursor:pointer}
+}
+details.book>summary{list-style:none;font:500 14px/20px var(--sans);padding:12px 0;border-bottom:1px solid var(--ink);display:flex;justify-content:space-between}
+@media (min-width:1101px){ details.book>summary{display:none} }
+details.book>summary::-webkit-details-marker{display:none}
+@media (max-width:640px){
+  .head,.answer,main,footer{padding-left:16px;padding-right:16px}
+  .specimen{padding:6px 16px}
+  nav.views{gap:20px;overflow-x:auto}
+  .answer{padding-top:28px;padding-bottom:24px}
+  .answer p{font-size:28px;line-height:34px}
+  .seg{grid-template-columns:44px 1fr 28px;column-gap:12px}
+  .sal{font-size:20px;line-height:28px}
+  .sal small{display:none}
+  .seg h3{font-size:19px;line-height:25px}
+  fieldset{grid-template-columns:1fr}
+  legend{width:auto}
+  fieldset .opts,.note{grid-column:1}
+  .boards{columns:1}
+  footer{grid-template-columns:1fr}
+  .edition{text-align:left;grid-column:1/-1}
+}
+@media (prefers-reduced-motion:no-preference){
+  .seg{animation:settle .16s ease-out both}
+  @keyframes settle{from{opacity:0}to{opacity:1}}
+}
+@media print{.verso,nav.views,.foot select,.more{display:none}.spread{display:block}.recto{padding:0}}
+</style>
+</head>
+<body>
+<div class="specimen" id="specimen" hidden>Specimen data. Every employer here is fictional; the first live run replaces this edition.</div>
+
+<header class="head">
+  <div class="mast">Fieldwork</div>
+  <div class="edition" id="edition">Codebook v1</div>
+  <nav class="views" role="tablist" aria-label="Views">
+    <button role="tab" data-to="segments" aria-selected="true">Coded segments</button>
+    <button role="tab" data-to="matrix" aria-selected="false">Matrix</button>
+    <button role="tab" data-to="memos" aria-selected="false">Memos</button>
+    <button role="tab" data-to="sources" aria-selected="false">Sources</button>
+  </nav>
+</header>
+
+<div class="answer" aria-live="polite">
+  <p id="answer">Coding this morning’s listings…</p>
+  <p class="sub" id="answer-sub"></p>
+</div>
+
+<main>
+  <!-- Coded segments: the spread -->
+  <section data-view="segments" class="on">
+    <div class="spread">
+      <aside class="verso">
+        <details class="book" id="book" open>
+          <summary><span>Codebook and case attributes</span><span class="mono" id="book-count"></span></summary>
+          <div class="folio"><h2>Codebook</h2>
+            <div class="tools"><button type="button" id="codes-all">All codes</button><button type="button" id="codes-none">None</button></div>
+          </div>
+          <div id="codes"></div>
+
+          <div class="attrs">
+            <div class="folio"><h2>Case attributes</h2><div class="tools"><button type="button" id="reset">Reset</button></div></div>
+            <fieldset><legend>Work mode</legend><div class="opts" id="modes"></div></fieldset>
+            <fieldset><legend>Place</legend><div class="opts" id="place"></div></fieldset>
+            <fieldset><legend>Appointment</legend><div class="opts" id="appt"></div></fieldset>
+            <fieldset><legend>Level</legend><div class="opts" id="level"></div></fieldset>
+            <fieldset><legend>Pay floor</legend>
+              <div class="opts">
+                <div class="money">
+                  <button type="button" id="floor-down" aria-label="Lower the pay floor by 5,000">−</button>
+                  <label class="sr" for="floor">Pay floor in dollars a year</label>
+                  <span class="mono">$</span><input id="floor" inputmode="numeric" autocomplete="off">
+                  <button type="button" id="floor-up" aria-label="Raise the pay floor by 5,000">+</button>
+                </div>
+              </div>
+              <div class="opts" id="nopay"></div>
+              <div class="note">Hourly pay is annualized at 2,080 hours. A listing passes when the top of its range meets the floor. Set 0 to turn it off.</div>
+            </fieldset>
+            <fieldset><legend>Listing</legend><div class="opts" id="listing"></div></fieldset>
+            <fieldset><legend>Find</legend><div class="opts" style="display:block"><label class="sr" for="find">Find words in segments</label><input class="find" id="find" type="search" placeholder="employer, title, word…"></div></fieldset>
+          </div>
+        </details>
+      </aside>
+
+      <div class="recto">
+        <div class="folio"><h2>Coded segments <span class="mono quiet" id="seg-count"></span></h2>
+          <div class="sorts" role="group" aria-label="Sort">
+            <button type="button" data-sort="salience" aria-pressed="true">Salience</button>
+            <button type="button" data-sort="newest" aria-pressed="false">Newest</button>
+            <button type="button" data-sort="pay" aria-pressed="false">Pay</button>
+          </div>
+        </div>
+        <div id="segments"></div>
+        <button type="button" class="more" id="more" hidden>Show 40 more</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Matrix -->
+  <section data-view="matrix">
+    <div class="matrix-tools">
+      <h2>Code by attribute</h2>
+      <div class="opts" id="matrix-scope"></div>
+    </div>
+    <div class="matrix-wrap"><table id="matrix"></table></div>
+    <p class="matrix-note" id="matrix-note"></p>
+  </section>
+
+  <!-- Memos -->
+  <section data-view="memos">
+    <div class="page">
+      <h2>Memos</h2>
+      <p class="lede">Every listing you mark or annotate. Memos live in this browser only; export them to keep a copy or move them to another device.</p>
+      <div class="btnrow"><button type="button" id="export">Export memos</button><label>Import memos<input type="file" id="import" accept="application/json"></label></div>
+      <div style="overflow-x:auto"><table id="memos"></table></div>
+    </div>
+  </section>
+
+  <!-- Sources -->
+  <section data-view="sources">
+    <div class="page">
+      <h2>Sources</h2>
+      <p class="lede">Fieldwork reads only sources that publish an API or open feed for this use. Each listing links back to where it was found and carries that source’s credit.</p>
+      <div style="overflow-x:auto"><table id="runs"></table></div>
+      <h2 style="margin-top:56px">Field boards</h2>
+      <p class="lede">The field’s own boards publish no feed Fieldwork can read, so they are kept here as standing searches.</p>
+      <ul class="boards">
+        <li><b><a href="https://careercenter.americananthro.org/jobs/" rel="noopener">Anthropology Careers &amp; Employment</a></b><span>American Anthropological Association</span></li>
+        <li><b><a href="https://careerassist.ahima.org/" rel="noopener">AHIMA Career Assist</a></b><span>Health information management</span></li>
+        <li><b><a href="https://jobbank.asanet.org/" rel="noopener">ASA Job Bank</a></b><span>American Sociological Association; some listings are members only</span></li>
+        <li><b><a href="https://www.usajobs.gov/search/results/?j=0190&amp;j=0184&amp;j=0101" rel="noopener">USAJOBS: anthropology, sociology, social science</a></b><span>The full federal search, for anything the daily run skipped</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div id="credits"></div>
+  <div>Listings belong to their publishers. Fieldwork · Apache 2.0</div>
+</footer>
+
+<!--FIELDWORK_DATA-->
+
+<script>
+(() => {
+"use strict";
+const DATA = JSON.parse(document.getElementById("fw-data").textContent);
+const JOBS = DATA.jobs || [], MARKET = DATA.market || {}, RUN = DATA.run || {}, HISTORY = DATA.history || [];
+const BOOK = MARKET.codebook || [];
+const ORDER = BOOK.map(c => c.id);
+const CODE = Object.fromEntries(BOOK.map(c => [c.id, c]));
+const FLOOR_DEFAULT = (MARKET.settings && MARKET.settings.salary_floor) || 55000;
+const STEP_UP = new Set(["senior", "lead", "manager", "director"]);
+const STATUSES = ["", "Saved", "Applied", "Interviewing", "Offer", "Closed"];
+const CREDIT = {
+  usajobs: ["USAJOBS", "https://www.usajobs.gov/"], adzuna: ["Jobs by Adzuna", "https://www.adzuna.com/"],
+  himalayas: ["Himalayas", "https://himalayas.app/"], remotive: ["Remotive", "https://remotive.com/"],
+  remoteok: ["Remote OK", "https://remoteok.com/"], jobicy: ["Jobicy", "https://jobicy.com/"],
+  themuse: ["The Muse", "https://www.themuse.com/"], jooble: ["Jooble", "https://jooble.org/"],
+  greenhouse: ["employer board", ""], lever: ["employer board", ""], ashby: ["employer board", ""],
+  smartrecruiters: ["employer board", ""], workable: ["employer board", ""], specimen: ["specimen", ""]
+};
+
+/* ---------- storage, guarded: private windows can throw ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
+};
+const DEFAULT_F = { codes: ORDER.slice(), modes: ["remote", "hybrid", "onsite", "unknown"], near: false,
+  permanent: false, stepUp: false, hideStaffing: false, floor: FLOOR_DEFAULT, keepNoPay: true,
+  hideStale: false, hideRepost: false, q: "", sort: "salience" };
+let F = Object.assign({}, DEFAULT_F, store.get("fieldwork.filters.v1", {}));
+F.codes = F.codes.filter(c => CODE[c]);
+let MEMOS = store.get("fieldwork.memos.v1", {});
+let shown = 40;
+
+/* ---------- small helpers ---------- */
+function h(tag, attrs, ...kids) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(attrs || {})) {
+    if (v == null || v === false) continue;
+    if (k === "class") el.className = v; else if (k === "text") el.textContent = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v); else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const k of kids.flat()) if (k != null && k !== false) el.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  return el;
+}
+const safeUrl = u => (typeof u === "string" && /^https:\/\//i.test(u)) ? u : null;
+const fmt = n => n == null ? "" : Math.round(n).toLocaleString("en-US");
+const money = n => "$" + fmt(n);
+const annual = (n, p) => n == null ? null : (p === "hour" ? n * 2080 : n);
+const topPay = j => annual(j.salary_max ?? j.salary_min, j.salary_period);
+const pct = (a, b) => b ? Math.round(100 * a / b) + "%" : "–";
+function age(j) {
+  const t = Date.parse(j.posted_at || j.first_seen); if (!t) return "";
+  const d = Math.max(0, Math.round((Date.now() - t) / 864e5));
+  return d === 0 ? "today" : d === 1 ? "1 day" : d + " days";
+}
+const MODE = { remote: "Remote", hybrid: "Hybrid", onsite: "On-site", unknown: "Mode not stated" };
+const EMP = { permanent: "Permanent", contract: "Contract", temporary: "Temporary", part_time: "Part-time", internship: "Internship", unknown: "" };
+const LEVEL = { director: "Director", manager: "Manager", lead: "Lead", senior: "Senior", specialist: "Specialist", coordinator: "Coordinator", intern: "Intern", unknown: "" };
+
+/* ---------- filtering: each test is named so the empty state can explain itself ---------- */
+const TESTS = {
+  codes: j => Object.keys(j.lanes).some(c => F.codes.includes(c)),
+  modes: j => F.modes.includes(j.work_mode),
+  near: j => !F.near || j.near_home,
+  permanent: j => !F.permanent || j.employment === "permanent",
+  stepUp: j => !F.stepUp || STEP_UP.has(j.seniority),
+  hideStaffing: j => !F.hideStaffing || !j.staffing_agency,
+  floor: j => { const p = topPay(j); return p == null ? F.keepNoPay : !(F.floor > 0) || p >= F.floor; },
+  hideStale: j => !F.hideStale || !j.flags.includes("stale"),
+  hideRepost: j => !F.hideRepost || !j.flags.includes("reposted"),
+  q: j => { if (!F.q) return true; const s = F.q.toLowerCase();
+            return (j.title + " " + j.company + " " + j.location + " " + (j.description || "")).toLowerCase().includes(s); }
+};
+const LABEL = { codes: "the codes you switched off", modes: "the work modes you cleared", near: "Near home only",
+  permanent: "Permanent only", stepUp: "Step up only", hideStaffing: "Hide staffing firms", floor: "the pay floor",
+  hideStale: "Hide stale", hideRepost: "Hide reposts", q: "the search words" };
+const pass = (j, skip) => Object.entries(TESTS).every(([k, t]) => k === skip || t(j));
+const visible = () => JOBS.filter(j => pass(j));
+function countWith(patch) { const keep = F; F = Object.assign({}, F, patch); const n = JOBS.filter(j => pass(j)).length; F = keep; return n; }
+
+/* ---------- answer first ---------- */
+function renderAnswer(list) {
+  const a = document.getElementById("answer");
+  a.textContent = "";
+  if (!JOBS.length) { a.textContent = "No listings were coded in this edition."; return; }
+  const best = list.length ? Math.max(...list.map(j => j.fit)) : null;
+  a.append(h("b", {}, fmt(JOBS.length)), " listings coded this morning. ",
+    h("b", {}, fmt(list.length)), list.length === 1 ? " carries every attribute you set" : " carry every attribute you set",
+    ...(best != null ? ["; the highest salience is ", h("b", {}, String(best)), "."] : ["."]));
+  const srcs = Object.keys(MARKET.sources || {}).length;
+  const ran = RUN.ran_at ? new Date(RUN.ran_at) : null;
+  document.getElementById("answer-sub").textContent =
+    [(MARKET.settings && MARKET.settings.home) ? MARKET.settings.home + " and remote" : "", ran ? "coded " + ran.toLocaleString("en-US", { timeZone: "America/New_York", weekday: "short", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" }) + " ET" : "", srcs ? "from " + srcs + (srcs === 1 ? " source" : " sources") : ""].filter(Boolean).join(" · ");
+}
+
+/* ---------- codebook (verso) ---------- */
+function renderCodes() {
+  const box = document.getElementById("codes"); box.textContent = "";
+  const lanes = MARKET.lanes || {};
+  for (const c of BOOK) {
+    const on = F.codes.includes(c.id), m = lanes[c.id] || {}, n = m.count || 0;
+    const id = "code-" + c.id;
+    const modes = m.work_mode || {};
+    box.append(h("div", { class: "code" + (on ? "" : " off") },
+      h("input", { type: "checkbox", id, checked: on, onchange: e => { toggle(F.codes, c.id, e.target.checked); apply(); } }),
+      h("span", { class: "cd", "aria-hidden": "true" }, c.code),
+      h("label", { for: id }, c.label),
+      h("span", { class: "n", title: n + " listings carry this code today" }, "n = " + n),
+      h("p", { class: "def" }, c.definition),
+      h("details", {}, h("summary", {}, "Rules and counts"),
+        h("dl", {},
+          h("dt", {}, "Include"), h("dd", {}, c.include),
+          h("dt", {}, "Exclude"), h("dd", {}, c.exclude),
+          c.series.length ? [h("dt", {}, "Series"), h("dd", { class: "mono" }, c.series.join(" · "))] : null,
+          h("dt", {}, "Today"), h("dd", {}, [pct(modes.remote || 0, n) + " remote", m.near_home + " near home", m.permanent + " permanent", m.step_up + " step up"].join(" · ")),
+          h("dt", {}, "Pay"), h("dd", {}, m.salary_median ? "median " + money(m.salary_median) + " across " + m.salary_disclosed + " stated ranges" : "no stated ranges yet")))
+    ));
+  }
+  document.getElementById("book-count").textContent = F.codes.length + " of " + BOOK.length + " codes";
+}
+function toggle(arr, v, on) { const i = arr.indexOf(v); if (on && i < 0) arr.push(v); if (!on && i >= 0) arr.splice(i, 1); }
+
+function opt(id, label, checked, count, onchange) {
+  return h("label", { class: "opt" }, h("input", { type: "checkbox", id, checked, onchange }), label,
+    count != null ? h("span", { class: "c", title: "listings you would see" }, fmt(count)) : null);
+}
+function renderAttrs() {
+  const modes = document.getElementById("modes"); modes.textContent = "";
+  for (const m of ["remote", "hybrid", "onsite", "unknown"]) {
+    const on = F.modes.includes(m);
+    modes.append(opt("m-" + m, m === "unknown" ? "Not stated" : MODE[m], on,
+      countWith({ modes: on ? F.modes : F.modes.concat(m) }) - (on ? 0 : 0),
+      e => { toggle(F.modes, m, e.target.checked); apply(); }));
+  }
+  const one = (box, id, key, label) => {
+    const el = document.getElementById(box); el.textContent = "";
+    el.append(opt(id, label, F[key], countWith({ [key]: !F[key] ? true : F[key] }), e => { F[key] = e.target.checked; apply(); }));
+  };
+  one("place", "a-near", "near", "Near home only (Indianapolis metro)");
+  one("appt", "a-perm", "permanent", "Permanent only");
+  const lv = document.getElementById("level"); lv.textContent = "";
+  lv.append(opt("a-step", "Step up only (senior, lead, manager, director)", F.stepUp, countWith({ stepUp: true }), e => { F.stepUp = e.target.checked; apply(); }));
+  lv.append(opt("a-staff", "Hide staffing firms", F.hideStaffing, countWith({ hideStaffing: true }), e => { F.hideStaffing = e.target.checked; apply(); }));
+  const np = document.getElementById("nopay"); np.textContent = "";
+  np.append(opt("a-nopay", "Keep listings with no stated pay", F.keepNoPay, null, e => { F.keepNoPay = e.target.checked; apply(); }));
+  const ls = document.getElementById("listing"); ls.textContent = "";
+  ls.append(opt("a-stale", "Hide stale (45+ days)", F.hideStale, countWith({ hideStale: true }), e => { F.hideStale = e.target.checked; apply(); }));
+  ls.append(opt("a-repost", "Hide reposts", F.hideRepost, countWith({ hideRepost: true }), e => { F.hideRepost = e.target.checked; apply(); }));
+  const fl = document.getElementById("floor");
+  if (document.activeElement !== fl) fl.value = fmt(F.floor);
+  document.getElementById("find").value = F.q;
+}
+
+/* ---------- segments (recto) ---------- */
+function sorted(list) {
+  const by = {
+    salience: (a, b) => b.fit - a.fit || (b.posted_at || "").localeCompare(a.posted_at || ""),
+    newest: (a, b) => (b.posted_at || b.first_seen || "").localeCompare(a.posted_at || a.first_seen || ""),
+    pay: (a, b) => (topPay(b) ?? -1) - (topPay(a) ?? -1)
+  }[F.sort];
+  return list.slice().sort(by);
+}
+function segment(j) {
+  const memo = MEMOS[j.id];
+  const link = safeUrl(j.apply_url) || safeUrl(j.url);
+  const src = safeUrl(j.url);
+  const pay = j.salary_min == null ? null :
+    (j.salary_max && j.salary_max !== j.salary_min ? money(j.salary_min) + "–" + money(j.salary_max) : money(j.salary_min)) +
+    (j.salary_period === "hour" ? " an hour" : " a year") + (j.salary_estimated ? " (est.)" : "");
+  const facts = [MODE[j.work_mode], EMP[j.employment], LEVEL[j.seniority], pay || "Pay not stated", age(j) ? "posted " + age(j) : ""].filter(Boolean);
+  const flags = [];
+  if (j.staffing_agency) flags.push("staffing intermediary");
+  if (j.flags.includes("reposted")) flags.push("reposted");
+  if (j.flags.includes("stale")) flags.push("listed 45+ days");
+  if (j.flags.includes("closing-soon")) flags.push("closes within 5 days");
+  if (j.requires_license) flags.push("clinical licence required");
+  if (F.floor > 0 && topPay(j) != null && topPay(j) < F.floor) flags.push("below your floor");
+  const credit = CREDIT[j.source] || [j.source, ""];
+  const codes = ORDER.filter(c => j.lanes[c]);
+  const memoBox = h("div", { class: "memo", hidden: !(memo && memo.note) },
+    h("label", { class: "sr", for: "memo-" + j.id }, "Memo for " + j.title),
+    h("textarea", { id: "memo-" + j.id, placeholder: "Analytic memo: why this one, who you know there, what to tailor…",
+      oninput: e => saveMemo(j, { note: e.target.value }) }),
+    h("div", { class: "quiet" }, "Kept in this browser."));
+  memoBox.querySelector("textarea").value = (memo && memo.note) || "";
+  const statusSel = h("select", { "aria-label": "Status for " + j.title, onchange: e => { saveMemo(j, { status: e.target.value }); art.classList.toggle("saved", !!e.target.value); } },
+    STATUSES.map(s => h("option", { value: s, selected: (memo && memo.status || "") === s }, s || "Not marked")));
+  const art = h("article", { class: "seg" + (memo && memo.status ? " saved" : "") },
+    h("div", { class: "sal", title: "Salience: fit to the profile, 0–100" }, String(j.fit), h("small", {}, "salience")),
+    h("div", {},
+      h("h3", {}, link ? h("a", { href: link, target: "_blank", rel: "noopener" }, j.title) : j.title),
+      h("p", { class: "who" }, [j.company, j.location].filter(Boolean).join(" · ")),
+      h("p", { class: "facts" }, facts.map(f => h("span", {}, f))),
+      j.fit_reasons && j.fit_reasons.length ? h("p", { class: "why" }, h("b", {}, "Why coded"), j.fit_reasons.join("; ")) : null,
+      flags.length ? h("p", { class: "flags" }, flags.map(f => h("span", {}, f))) : null,
+      h("div", { class: "foot" },
+        h("span", { class: "codes", title: codes.map(c => CODE[c].label).join(", ") }, codes.map(c => CODE[c].code).join(" ")),
+        statusSel,
+        h("button", { type: "button", class: "memo-btn", onclick: () => { memoBox.hidden = !memoBox.hidden; if (!memoBox.hidden) memoBox.querySelector("textarea").focus(); } }, "Memo"),
+        h("span", {}, "via ", credit[0] === "employer board" ? (j.attribution || "employer board") : credit[1] ? h("a", { href: credit[1], rel: "noopener", target: "_blank" }, credit[0]) : credit[0],
+          src && src !== link ? [" · ", h("a", { href: src, rel: "noopener", target: "_blank" }, "source page")] : null,
+          j.also_on && j.also_on.length ? " · also on " + j.also_on.map(s => (CREDIT[s] || [s])[0]).join(", ") : null)),
+      memoBox),
+    h("div", { class: "stripes", "aria-hidden": "true", title: codes.map(c => CODE[c].code + " " + CODE[c].label).join("\n") },
+      ORDER.map(c => h("i", { class: j.lanes[c] ? "on" : "" })))
+  );
+  return art;
+}
+function renderSegments(list) {
+  const box = document.getElementById("segments"); box.textContent = "";
+  document.getElementById("seg-count").textContent = fmt(list.length);
+  const more = document.getElementById("more");
+  if (!list.length) { box.append(emptyState()); more.hidden = true; return; }
+  const frag = document.createDocumentFragment();
+  sorted(list).slice(0, shown).forEach(j => frag.append(segment(j)));
+  box.append(frag);
+  more.hidden = list.length <= shown;
+  more.textContent = "Show " + Math.min(40, list.length - shown) + " more of " + fmt(list.length - shown);
+}
+function emptyState() {
+  let best = null;
+  for (const k of Object.keys(TESTS)) {
+    const n = JOBS.filter(j => pass(j, k)).length;
+    if (n && (!best || n > best.n)) best = { k, n };
+  }
+  const p = h("p", { class: "empty" }, "No segment carries every attribute you set. ");
+  if (best) p.append("Clearing ", h("button", { type: "button", onclick: () => { clearTest(best.k); apply(); } }, LABEL[best.k]),
+    " brings back " + best.n + (best.n === 1 ? " listing." : " listings."));
+  return p;
+}
+function clearTest(k) {
+  if (k === "codes") F.codes = ORDER.slice(); else if (k === "modes") F.modes = DEFAULT_F.modes.slice();
+  else if (k === "floor") F.floor = 0; else if (k === "q") F.q = ""; else F[k] = false;
+}
+
+/* ---------- memos ---------- */
+function saveMemo(j, patch) {
+  const m = Object.assign({ title: j.title, company: j.company, url: safeUrl(j.apply_url) || safeUrl(j.url) || "", status: "", note: "" }, MEMOS[j.id], patch, { updated: new Date().toISOString() });
+  if (!m.status && !m.note) delete MEMOS[j.id]; else MEMOS[j.id] = m;
+  store.set("fieldwork.memos.v1", MEMOS);
+}
+function renderMemos() {
+  const t = document.getElementById("memos"); t.textContent = "";
+  const rows = Object.entries(MEMOS).sort((a, b) => STATUSES.indexOf(b[1].status) - STATUSES.indexOf(a[1].status) || (b[1].updated || "").localeCompare(a[1].updated || ""));
+  t.append(h("thead", {}, h("tr", {}, ["Status", "Listing", "Employer", "Updated", "Memo"].map((x, i) => h("th", { style: i === 3 ? "" : "text-align:left" }, x)))));
+  const tb = h("tbody");
+  if (!rows.length) tb.append(h("tr", {}, h("td", { class: "t", colspan: "5" }, "No memos yet. Mark a status or write a memo on any coded segment and it will be listed here.")));
+  for (const [, m] of rows) {
+    const u = safeUrl(m.url);
+    tb.append(h("tr", {}, h("td", { class: "s" }, m.status || "Note"),
+      h("td", { class: "t" }, u ? h("a", { href: u, target: "_blank", rel: "noopener" }, m.title) : m.title),
+      h("td", { class: "t" }, m.company || ""),
+      h("td", {}, m.updated ? m.updated.slice(0, 10) : ""),
+      h("td", { class: "t", style: "max-width:44ch" }, m.note || "")));
+  }
+  t.append(tb);
+}
+document.getElementById("export").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(MEMOS, null, 1)], { type: "application/json" });
+  const a = h("a", { href: URL.createObjectURL(blob), download: "fieldwork-memos-" + new Date().toISOString().slice(0, 10) + ".json" });
+  document.body.append(a); a.click(); a.remove();
+});
+document.getElementById("import").addEventListener("change", async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try {
+    const incoming = JSON.parse(await f.text());
+    for (const [k, v] of Object.entries(incoming)) if (v && typeof v === "object")
+      MEMOS[k] = { title: String(v.title || ""), company: String(v.company || ""), url: safeUrl(v.url) || "", status: STATUSES.includes(v.status) ? v.status : "", note: String(v.note || ""), updated: String(v.updated || "") };
+    store.set("fieldwork.memos.v1", MEMOS); renderMemos(); apply();
+  } catch { alertLine("That file is not a Fieldwork memo export."); }
+  e.target.value = "";
+});
+function alertLine(msg) { const p = document.querySelector("[data-view=memos] .lede"); p.textContent = msg; }
+
+/* ---------- matrix ---------- */
+let matrixScoped = store.get("fieldwork.matrix.scoped", false);
+function renderMatrix() {
+  const scope = document.getElementById("matrix-scope"); scope.textContent = "";
+  scope.append(opt("mx-scope", "Count only listings that carry my case attributes", matrixScoped, null, e => { matrixScoped = e.target.checked; store.set("fieldwork.matrix.scoped", matrixScoped); renderMatrix(); }));
+  const base = matrixScoped ? JOBS.filter(j => pass(j, "codes")) : JOBS;
+  const rows = BOOK.map(c => {
+    const js = base.filter(j => j.lanes[c.id]); const n = js.length;
+    const pays = js.filter(j => j.salary_min != null && !j.salary_estimated).map(topPay).sort((a, b) => a - b);
+    const med = pays.length ? (pays.length % 2 ? pays[(pays.length - 1) / 2] : (pays[pays.length / 2 - 1] + pays[pays.length / 2]) / 2) : null;
+    return { c, n, remote: js.filter(j => j.work_mode === "remote").length, hybrid: js.filter(j => j.work_mode === "hybrid").length,
+      onsite: js.filter(j => j.work_mode === "onsite").length, near: js.filter(j => j.near_home).length,
+      perm: js.filter(j => j.employment === "permanent").length, step: js.filter(j => STEP_UP.has(j.seniority)).length, med, pays: pays.length,
+      trend: HISTORY.map(d => (d.lanes || {})[c.id] || 0) };
+  }).sort((a, b) => b.n - a.n);
+  const max = Math.max(1, ...rows.map(r => r.n));
+  const t = document.getElementById("matrix"); t.textContent = "";
+  const heads = ["Code", "Field", "Listings", "Remote", "Hybrid", "On-site", "Near home", "Permanent", "Step up", "Median pay", HISTORY.length > 1 ? "Daily count" : null].filter(Boolean);
+  t.append(h("thead", {}, h("tr", {}, heads.map(x => h("th", {}, x)))));
+  const tb = h("tbody");
+  for (const r of rows) {
+    tb.append(h("tr", {},
+      h("td", { class: "cd" }, r.c.code), h("td", { class: "l" }, r.c.label),
+      h("td", { title: r.n + " listings" }, h("span", { class: "bar" }, h("s", { style: "width:" + Math.max(2, Math.round(120 * r.n / max)) + "px" }), fmt(r.n))),
+      h("td", { title: r.remote + " of " + r.n }, pct(r.remote, r.n)), h("td", { title: r.hybrid + " of " + r.n }, pct(r.hybrid, r.n)),
+      h("td", { title: r.onsite + " of " + r.n }, pct(r.onsite, r.n)), h("td", {}, fmt(r.near)),
+      h("td", { title: r.perm + " of " + r.n }, pct(r.perm, r.n)), h("td", {}, fmt(r.step)),
+      h("td", { title: r.pays + " stated ranges" }, r.med ? money(r.med) : "–"),
+      HISTORY.length > 1 ? h("td", {}, spark(r.trend)) : null));
+  }
+  t.append(tb);
+  document.getElementById("matrix-note").textContent =
+    "A listing can carry several codes, so rows overlap and do not sum to the total. Median pay uses the top of each stated range, annualized, and leaves out estimated ranges. " +
+    (HISTORY.length > 1 ? "Daily count runs from " + HISTORY[0].date + " to " + HISTORY[HISTORY.length - 1].date + "." : "A daily trend column appears after the second daily run.");
+}
+function spark(vals) {
+  const w = 96, hgt = 24, mx = Math.max(1, ...vals), n = vals.length;
+  const pts = vals.map((v, i) => [(n === 1 ? w / 2 : i * (w - 4) / (n - 1)) + 2, hgt - 3 - (v / mx) * (hgt - 6)]);
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg"); svg.setAttribute("width", w); svg.setAttribute("height", hgt); svg.setAttribute("class", "spark");
+  svg.setAttribute("role", "img"); svg.setAttribute("aria-label", "Daily listings: " + vals.join(", "));
+  const p = document.createElementNS(ns, "polyline"); p.setAttribute("points", pts.map(q => q.join(",")).join(" "));
+  p.setAttribute("fill", "none"); p.setAttribute("stroke", "#2F5D50"); p.setAttribute("stroke-width", "2"); p.setAttribute("stroke-linejoin", "round");
+  const last = pts[pts.length - 1]; const c = document.createElementNS(ns, "circle");
+  c.setAttribute("cx", last[0]); c.setAttribute("cy", last[1]); c.setAttribute("r", "3"); c.setAttribute("fill", "#2F5D50");
+  svg.append(p, c); return svg;
+}
+
+/* ---------- sources ---------- */
+function renderSources() {
+  const t = document.getElementById("runs"); t.textContent = "";
+  t.append(h("thead", {}, h("tr", {}, ["Source", "This run", "Listings kept", "Credit"].map((x, i) => h("th", { style: i === 2 ? "" : "text-align:left" }, x)))));
+  const tb = h("tbody"), kept = MARKET.sources || {};
+  for (const [name, status] of Object.entries(RUN.sources || {})) {
+    const base = name.split(":")[0], c = CREDIT[base] || [base, ""];
+    tb.append(h("tr", {}, h("td", { class: "s" }, name), h("td", { class: "t" }, status),
+      h("td", {}, fmt(kept[base] || 0)),
+      h("td", { class: "t" }, c[1] ? h("a", { href: c[1], target: "_blank", rel: "noopener" }, c[0]) : c[0])));
+  }
+  t.append(tb);
+  const cr = document.getElementById("credits"); cr.textContent = "";
+  const named = Object.keys(kept).filter(s => CREDIT[s] && CREDIT[s][1]);
+  if (named.length) { cr.append("Listings from "); named.forEach((s, i) => { if (i) cr.append(" · "); cr.append(h("a", { href: CREDIT[s][1], target: "_blank", rel: "noopener" }, CREDIT[s][0])); }); cr.append(" and employer career boards."); }
+}
+
+/* ---------- views & wiring ---------- */
+function show(view) {
+  document.querySelectorAll("section[data-view]").forEach(s => s.classList.toggle("on", s.dataset.view === view));
+  document.querySelectorAll("nav.views button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.to === view)));
+  if (view === "memos") renderMemos();
+  if (view === "matrix") renderMatrix();
+  if (view === "sources") renderSources();
+}
+document.querySelectorAll("nav.views button").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.to); show(b.dataset.to); }));
+document.querySelectorAll(".sorts button").forEach(b => b.addEventListener("click", () => {
+  F.sort = b.dataset.sort; document.querySelectorAll(".sorts button").forEach(x => x.setAttribute("aria-pressed", String(x === b))); apply();
+}));
+document.getElementById("codes-all").addEventListener("click", () => { F.codes = ORDER.slice(); apply(); });
+document.getElementById("codes-none").addEventListener("click", () => { F.codes = []; apply(); });
+document.getElementById("reset").addEventListener("click", () => { F = Object.assign({}, DEFAULT_F, { codes: ORDER.slice(), modes: DEFAULT_F.modes.slice() }); apply(); });
+document.getElementById("more").addEventListener("click", () => { shown += 40; renderSegments(visible()); });
+const floorEl = document.getElementById("floor");
+floorEl.addEventListener("change", () => { const v = parseInt(floorEl.value.replace(/[^0-9]/g, ""), 10); F.floor = isNaN(v) ? 0 : v; apply(); });
+document.getElementById("floor-down").addEventListener("click", () => { F.floor = Math.max(0, (F.floor || 0) - 5000); apply(); });
+document.getElementById("floor-up").addEventListener("click", () => { F.floor = (F.floor || 0) + 5000; apply(); });
+let qTimer;
+document.getElementById("find").addEventListener("input", e => { clearTimeout(qTimer); qTimer = setTimeout(() => { F.q = e.target.value.trim(); apply(); }, 180); });
+if (window.matchMedia("(max-width:1100px)").matches) document.getElementById("book").open = false;
+
+function apply() {
+  shown = 40;
+  store.set("fieldwork.filters.v1", F);
+  const list = visible();
+  renderAnswer(list); renderCodes(); renderAttrs(); renderSegments(list);
+  document.querySelectorAll(".sorts button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.sort === F.sort)));
+  if (document.querySelector("[data-view=matrix].on")) renderMatrix();
+}
+
+/* edition line */
+const gen = MARKET.generated_at ? new Date(MARKET.generated_at) : null;
+document.getElementById("edition").textContent = "Codebook v1" + (gen ? " · Edition " + gen.toLocaleDateString("en-US", { timeZone: "America/New_York", weekday: "short", day: "numeric", month: "short", year: "numeric" }) : "");
+document.getElementById("specimen").hidden = !RUN.specimen;
+apply();
+renderSources();
+show((location.hash || "#segments").slice(1).replace(/[^a-z]/g, "") || "segments");
+})();
+</script>
+</body>
+</html>

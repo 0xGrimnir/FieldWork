@@ -57,10 +57,30 @@ python -m fieldwork.add https://jobs.lever.co/acme "Acme Health"
 prints the line to paste under `employers` in `config.toml`. Greenhouse, Lever, Ashby,
 SmartRecruiters and Workable boards are supported.
 
-## Scheduled runs
+## The site
 
-`.github/workflows/refresh.yml` runs the pipeline once a day and commits `data/`. Add
-the keys above as repository secrets.
+`site/index.html` is the Codebook: the nine lanes as a qualitative codebook on the left,
+coded listings on the right, case attributes (work mode, near home, permanent only,
+step up, staffing firms, pay floor, listing age) as filters, a code-by-attribute matrix,
+and memos (status and notes per listing, kept in the browser, exportable as JSON).
+
+`python site/build.py data _site` bakes the day's data into one page with self-hosted
+fonts (SIL Open Font License, see `site/fonts/`). Before the first live run,
+`python -m tests.specimen data_specimen` makes a clearly labelled specimen set with
+fictional employers.
+
+## Hosting on GitHub
+
+`.github/workflows/refresh.yml` runs every morning: tests, fetch and score, commit
+`data/`, build the site, publish it to GitHub Pages. A push to `main` republishes the
+site from the committed data without fetching. Settings needed once:
+
+1. **Settings → Pages → Build and deployment → Source: GitHub Actions.**
+2. **Settings → Secrets and variables → Actions:** `FIELDWORK_CONTACT`, `USAJOBS_EMAIL`,
+   `USAJOBS_API_KEY`, `ADZUNA_APP_ID`, `ADZUNA_APP_KEY` (optional: `JOOBLE_API_KEY`).
+
+The page carries `noindex` and a disallow-all `robots.txt`, and the job data is never
+offered to search engines or other boards.
 
 ## License
 

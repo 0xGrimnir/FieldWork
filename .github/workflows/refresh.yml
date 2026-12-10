@@ -1,15 +1,25 @@
 name: refresh
 
+# Daily: fetch and score listings, commit the data, publish the site.
+# On a push: rebuild and publish the site from the data already committed.
 on:
   schedule:
-    - cron: "41 10 * * *"     # 05:41 Eastern standard time
+    - cron: "41 10 * * *"     # 05:41 Eastern standard time (06:41 during daylight time)
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: fieldwork
+  cancel-in-progress: false
 
 jobs:
-  run:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -17,9 +27,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Test
         run: python -m unittest discover -s tests -t .
+
       - name: Fetch and score
+        if: github.event_name != 'push'
         env:
           FIELDWORK_CONTACT: ${{ secrets.FIELDWORK_CONTACT }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
@@ -29,10 +42,35 @@ jobs:
           JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
           THEMUSE_API_KEY: ${{ secrets.THEMUSE_API_KEY }}
         run: python -m fieldwork.pipeline
+
       - name: Commit data
+        if: github.event_name != 'push'
         run: |
           git config user.name "fieldwork-bot"
           git config user.email "fieldwork-bot@users.noreply.github.com"
           git add data
           git diff --cached --quiet || git commit -m "data: refresh $(date -u +%F)"
           git push
+
+      - name: Build site
+        run: |
+          if [ -s data/jobs.json ]; then
+            python site/build.py data _site
+          else
+            python -m tests.specimen data_specimen
+            python site/build.py data_specimen _site
+          fi
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

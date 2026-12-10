@@ -114,6 +114,44 @@ LANES: tuple[Lane, ...] = (
 
 LANE_BY_ID = {lane.id: lane for lane in LANES}
 
+# The human-readable codebook the site shows: a three-letter code, a definition,
+# and inclusion/exclusion rules written to match the patterns above.
+CODEBOOK = {
+    "medicaid": ("MED", "Work inside Medicaid programs and the managed-care plans that run them.",
+                 "Title names Medicaid, managed care, LTSS, a waiver, D-SNP or dual-eligible members, FSSA or the Healthy Indiana Plan.",
+                 "Roles that require a clinical licence."),
+    "payer-ops": ("PAY", "The operating machinery of a health plan: claims, enrollment, eligibility, provider data and appeals.",
+                  "Title names claims, enrollment, eligibility, provider data, credentialing, appeals and grievances, utilization management, payment integrity or risk adjustment, and the posting is about health coverage.",
+                  "Property, auto and other non-health insurance."),
+    "health-data": ("DAT", "Keeping health records and data accurate, governed and usable.",
+                    "Title names health information, HIM, medical records, data integrity, data governance, stewardship, data quality or records management, in a health setting.",
+                    "Software, data engineering and database development roles."),
+    "quality": ("QUA", "Measuring and improving care quality and the patient or member experience.",
+                "Title names HEDIS, NCQA, Stars, CAHPS, accreditation, quality improvement or patient or member experience, in a health setting.",
+                "Manufacturing and software quality assurance."),
+    "research": ("RES", "Running studies and protecting the people in them.",
+                 "Title names a research coordinator, associate, analyst or manager, study coordination, clinical research, the IRB, human subjects protection or informed consent.",
+                 "Laboratory bench science."),
+    "anthropology": ("ANT", "Applied, medical and cultural anthropology, ethnography and museum work.",
+                     "Title names anthropology, ethnography, archaeology, cultural resources, a museum, curator, collections or registrar, or qualitative research.",
+                     "Nothing beyond the global exclusions."),
+    "sociology": ("SOC", "Social research: surveys, demography, evaluation and mixed methods.",
+                  "Title names sociology, social science, demography, survey research, social research, program evaluation or mixed methods, or the federal series is 0184 or 0101.",
+                  "Nothing beyond the global exclusions."),
+    "health-admin": ("ADM", "Running health organisations, programs and practices.",
+                     "Title names healthcare administration or operations, a practice manager, or a program, project or operations role, in a health setting.",
+                     "Clinical management that requires a licence."),
+    "public-health": ("PUB", "Public health programs, health literacy and health equity.",
+                      "Title names health literacy, health equity, community or public health, health education, health or population policy, or a policy analyst.",
+                      "Nothing beyond the global exclusions."),
+}
+
+
+def codebook() -> list[dict]:
+    return [{"id": lane.id, "code": CODEBOOK[lane.id][0], "label": lane.label, "weight": lane.weight,
+             "definition": CODEBOOK[lane.id][1], "include": CODEBOOK[lane.id][2],
+             "exclude": CODEBOOK[lane.id][3], "series": list(lane.usajobs_series)} for lane in LANES]
+
 # Titles that are clearly outside her market even if a lane keyword hits.
 EXCLUDE_TITLE = _rx(
     r"\b(registered nurse|rn|lpn|lvn|cna|nurse practitioner|physician|surgeon|pharmacist|"

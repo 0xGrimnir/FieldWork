@@ -156,9 +156,11 @@ _SENIORITY = (
     ("director", re.compile(r"\b(director|vice president|vp|chief|head of)\b", re.I)),
     ("manager", re.compile(r"\b(manager|supervisor|mgr)\b", re.I)),
     ("lead", re.compile(r"\b(lead|principal|team lead)\b", re.I)),
-    ("senior", re.compile(r"\b(senior|sr\.?|iii|iv|ii|advanced)\b", re.I)),
+    ("senior", re.compile(r"\b(senior|sr\.?|advanced)\b", re.I)),
     ("intern", re.compile(r"\bintern(ship)?\b", re.I)),
+    # a numbered coordinator (Coordinator II) is still coordinator level
     ("coordinator", re.compile(r"\b(coordinator|assistant|representative|rep|clerk|associate|technician)\b", re.I)),
+    ("senior", re.compile(r"\b(iii|iv|ii)\b", re.I)),
     ("specialist", re.compile(r"\b(specialist|analyst|administrator|consultant|scientist|researcher)\b", re.I)),
 )
 
