@@ -1,0 +1,38 @@
+name: refresh
+
+on:
+  schedule:
+    - cron: "41 10 * * *"     # 05:41 Eastern standard time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test
+        run: python -m unittest discover -s tests -t .
+      - name: Fetch and score
+        env:
+          FIELDWORK_CONTACT: ${{ secrets.FIELDWORK_CONTACT }}
+          USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
+          USAJOBS_API_KEY: ${{ secrets.USAJOBS_API_KEY }}
+          ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
+          ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
+          JOOBLE_API_KEY: ${{ secrets.JOOBLE_API_KEY }}
+          THEMUSE_API_KEY: ${{ secrets.THEMUSE_API_KEY }}
+        run: python -m fieldwork.pipeline
+      - name: Commit data
+        run: |
+          git config user.name "fieldwork-bot"
+          git config user.email "fieldwork-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "data: refresh $(date -u +%F)"
+          git push

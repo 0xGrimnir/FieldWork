@@ -1,0 +1,27 @@
+# Sources
+
+Checked December 2026. Terms change; re-read a source's terms before widening its use.
+Fieldwork is a private, personal job search: it shows listings to its own users, links
+back to every source, and never resubmits listings to other job boards or search engines.
+
+## In use
+
+| Source | Access | What its terms ask | Coverage for this brief |
+|---|---|---|---|
+| USAJOBS | API key + issuing email in headers | Keep the key private | Federal roles by occupational series: 0101, 0184, 0190, 0193, 0601, 0669, 0670, 0671, 0675, 0685, 1015, 1016 (plus keyword searches) |
+| Adzuna | Free app id + key | Personal job search is a permitted use; credit "Jobs by Adzuna" with a link; no contacting the original advertisers through Adzuna's data | Broad US private-sector coverage, keyword search, Indianapolis radius search |
+| Himalayas | Open, no key | Show only on your own site; use the API's `applicationLink` for Apply; visible credit linking to himalayas.app; never pass listings on to other boards, aggregators, Google Jobs or LinkedIn Jobs; drop expired jobs | Remote roles |
+| Remotive | Open, no key | Link to the Remotive URL and name Remotive; never gate a listing behind a signup; listings arrive 24 h late by design | Remote roles |
+| Remote OK | Open, no key | Name Remote OK and link to its job page with a normal (followed) link | Remote roles; mostly technical, little overlap |
+| Jobicy | Open, no key | Credit Jobicy and link back | Remote roles |
+| The Muse | Public API (key optional) | Credit and link back | Mixed; verify on first live run, the API has changed recently |
+| Jooble | Free key on request, small quota | Optional; off without a key | Broad aggregator |
+| Employer boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable) | Public read-only postings endpoints the platforms publish for career sites | Read only; never touch the apply endpoints | Whichever employers are listed in `config.toml` |
+
+## Deliberately not used
+
+| Source | Why |
+|---|---|
+| Indeed | API access is for employers and integration partners, granted case by case; the site terms bind any access, including automated access |
+| LinkedIn, Glassdoor, ZipRecruiter, Monster | No public job-search API; their terms prohibit scraping |
+| AAA Anthropology Careers & Employment, AHIMA Career Assist, ASA Job Bank | No public feed confirmed. Linked from the app as saved searches until a feed or permission is confirmed |

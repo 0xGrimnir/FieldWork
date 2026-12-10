@@ -1,0 +1,140 @@
+"""Offline tests: parsers against documented response shapes, the taxonomy,
+inference rules, de-duplication and an end-to-end run with the network stubbed."""
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from fieldwork import pipeline
+from fieldwork.model import Job, infer_employment, infer_seniority, infer_work_mode, parse_salary
+from fieldwork.sources import apis, ats
+from fieldwork.taxonomy import classify
+
+FIX = Path(__file__).parent / "fixtures"
+CFG = pipeline.load_config(Path(__file__).resolve().parent.parent / "config.toml")
+
+
+def fx(name):
+    return json.loads((FIX / name).read_text())
+
+
+class Taxonomy(unittest.TestCase):
+    def test_in_scope(self):
+        self.assertIn("medicaid", classify("Medicaid LTSS Operations Manager"))
+        self.assertIn("anthropology", classify("Applied Anthropologist, UX Research"))
+        self.assertIn("sociology", classify("Survey Research Analyst"))
+        self.assertIn("research", classify("Clinical Research Coordinator II", "IRB submissions"))
+        self.assertIn("health-data", classify("Data Integrity Analyst", "health plan member data"))
+
+    def test_health_context_required(self):
+        self.assertEqual(classify("Claims Adjuster", "auto insurance property damage"), {})
+        self.assertIn("payer-ops", classify("Claims Adjuster", "Medicaid health plan"))
+
+    def test_exclusions(self):
+        self.assertEqual(classify("Registered Nurse - Medicaid Care Manager"), {})
+        self.assertEqual(classify("Senior Software Engineer, Claims Platform", "health plan"), {})
+
+    def test_body_only_is_not_enough(self):
+        self.assertEqual(classify("Administrative Assistant", "experience with Medicaid a plus"), {})
+
+    def test_federal_series(self):
+        self.assertIn("sociology", classify("Social Science Analyst", "", "0101"))
+
+
+class Inference(unittest.TestCase):
+    def test_work_mode(self):
+        self.assertEqual(infer_work_mode("Analyst (Remote)", "", ""), "remote")
+        self.assertEqual(infer_work_mode("Analyst", "Indianapolis, IN", "hybrid schedule"), "hybrid")
+        self.assertEqual(infer_work_mode("Analyst", "Indianapolis, IN", ""), "onsite")
+
+    def test_employment(self):
+        self.assertEqual(infer_employment("Medicaid LTSS Specialist", "Long-term services"), "unknown")
+        self.assertEqual(infer_employment("Analyst", "", "Contract"), "contract")
+        self.assertEqual(infer_employment("Analyst", "This is a full-time role"), "permanent")
+
+    def test_seniority(self):
+        self.assertEqual(infer_seniority("Senior Manager, Quality"), "manager")
+        self.assertEqual(infer_seniority("Enrollment Coordinator"), "coordinator")
+        self.assertEqual(infer_seniority("Quality Specialist II"), "senior")
+
+    def test_salary(self):
+        self.assertEqual(parse_salary("Pay: $68,000 - $82,000 a year"), (68000, 82000, "year"))
+        self.assertEqual(parse_salary("$31.50/hr"), (31.5, 31.5, "hour"))
+        self.assertEqual(parse_salary("$75k-$90k"), (75000, 90000, "year"))
+        self.assertEqual(parse_salary("401k match"), (None, None, ""))
+
+
+class Parsers(unittest.TestCase):
+    def test_usajobs(self):
+        j = apis.parse_usajobs(fx("usajobs.json"))[0]
+        self.assertEqual((j.title, j.state, j.work_mode, j.employment, j.usajobs_series),
+                         ("Social Science Analyst", "Indiana", "hybrid", "permanent", "0101"))
+        self.assertEqual(j.salary_min, 72553.0)
+
+    def test_adzuna(self):
+        j = apis.parse_adzuna(fx("adzuna.json"))[0]
+        self.assertEqual((j.city, j.employment, j.salary_estimated), ("Indianapolis", "permanent", True))
+
+    def test_himalayas(self):
+        j = apis.parse_himalayas(fx("himalayas.json"))[0]
+        self.assertEqual((j.work_mode, j.apply_url), ("remote", "https://himalayas.app/companies/acme/jobs/x/apply"))
+
+    def test_remotive_and_remoteok(self):
+        self.assertEqual(apis.parse_remotive(fx("remotive.json"))[0].salary_max, 90000)
+        self.assertEqual(len(apis.parse_remoteok(fx("remoteok.json"))), 1)   # skips legal notice
+
+    def test_ats(self):
+        g = ats.parse_greenhouse(fx("greenhouse.json"), "Acme Health", "acme")[0]
+        self.assertIn("Medicaid", g.description)                              # double-escaped HTML
+        l = ats.parse_lever(fx("lever.json"), "Acme Health", "acme")[0]
+        self.assertEqual((l.work_mode, l.salary_min), ("remote", 70000))
+        a = ats.parse_ashby(fx("ashby.json"), "Acme Health", "acme")
+        self.assertEqual(len(a), 1)                                           # unlisted dropped
+
+    def test_detect(self):
+        self.assertEqual(ats.detect("https://job-boards.greenhouse.io/acmehealth/jobs/1"), ("greenhouse", "acmehealth"))
+        self.assertEqual(ats.detect("https://jobs.lever.co/acme/abc"), ("lever", "acme"))
+        self.assertIsNone(ats.detect("https://example.com/careers"))
+
+
+class Pipeline(unittest.TestCase):
+    def test_dedup_prefers_employer_board(self):
+        a = Job("adzuna", "1", "Medicaid Program Manager", "Acme Health Inc", "u", city="Indianapolis")
+        b = Job("greenhouse", "acme:1", "Medicaid Program Manager", "Acme Health", "v", city="Indianapolis",
+                salary_min=None)
+        a.salary_min, a.salary_max, a.salary_period = 80000, 95000, "year"
+        for j in (a, b):
+            j.lanes = {"medicaid": 1.0}
+        out = pipeline.deduplicate([a, b])
+        self.assertEqual(len(out), 1)
+        self.assertEqual((out[0].source, out[0].also_on, out[0].salary_min), ("greenhouse", ["adzuna"], 80000))
+
+    def test_end_to_end_offline(self):
+        payloads = {
+            "fetch_usajobs": apis.parse_usajobs(fx("usajobs.json")),
+            "fetch_adzuna": apis.parse_adzuna(fx("adzuna.json")),
+            "fetch_himalayas": apis.parse_himalayas(fx("himalayas.json")),
+        }
+        cfg = {**CFG, "sources": {"enabled": ["usajobs", "adzuna", "himalayas"]}, "employers": []}
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(
+                pipeline.SOURCES, {k.replace("fetch_", ""): (lambda c, v=v: list(v)) for k, v in payloads.items()}):
+            info = pipeline.run(cfg, Path(d))
+            jobs = json.loads((Path(d) / "jobs.json").read_text())
+            market = json.loads((Path(d) / "market.json").read_text())
+            self.assertEqual(info["unique"], len(jobs))
+            self.assertTrue(all(j["lanes"] and 0 <= j["fit"] <= 100 for j in jobs))
+            self.assertFalse(any(j["title"].startswith("Registered Nurse") for j in jobs))
+            self.assertEqual(market["total"], len(jobs))
+            top = jobs[0]
+            self.assertGreaterEqual(top["fit"], jobs[-1]["fit"])
+            # second run marks nothing as reposted and keeps first_seen
+            first = {j["id"]: j["first_seen"] for j in jobs}
+            pipeline.run(cfg, Path(d))
+            again = json.loads((Path(d) / "jobs.json").read_text())
+            self.assertTrue(all(first[j["id"]] == j["first_seen"] for j in again))
+            self.assertFalse(any("reposted" in j["flags"] for j in again))
+
+
+if __name__ == "__main__":
+    unittest.main()
