@@ -157,7 +157,8 @@ EXCLUDE_TITLE = _rx(
     r"\b(registered nurse|rn|lpn|lvn|cna|nurse practitioner|physician|surgeon|pharmacist|"
     r"dentist|hygienist|therapist|psychologist|counsel(l)?or|social worker|lcsw|"
     r"phlebotom|sonograph|radiolog|technologist|paramedic|emt)\b",
-    r"\b(software|devops|site reliability|full[- ]stack|front[- ]end|back[- ]end) (engineer|developer)\b",
+    r"\b(engineer|engineering|developer|data scientist|machine learning|actuar\w*|architect)\b",
+    r"\bproduct (manager|designer|owner|lead)\b", r"\bmedical director\b",
     r"\b(driver|warehouse|cashier|cook|housekeep|janitor|security officer|cdl)\b",
     r"\b(sales representative|account executive|business development representative|insurance agent)\b",
     r"\bcommission only\b",

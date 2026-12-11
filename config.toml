@@ -37,7 +37,7 @@ jooble_max_terms = 6
 # Employer boards, read straight from their applicant tracking system.
 # `python -m fieldwork.add <careers url> "Name"` prints a block to paste here.
 # Greenhouse boards report their own name, so a wrong slug can't mislabel jobs.
-# These are candidates: run.json shows which resolved; delete any that error.
+# Confirmed by a live run on 10 Dec 2026.
 [[employers]]
 ats = "greenhouse"
 slug = "oscar"
@@ -45,25 +45,6 @@ name = "Oscar Health"
 
 [[employers]]
 ats = "greenhouse"
-slug = "cityblockhealth"
-name = "Cityblock Health"
-
-[[employers]]
-ats = "greenhouse"
 slug = "cloverhealth"
 name = "Clover Health"
 
-[[employers]]
-ats = "greenhouse"
-slug = "devotedhealth"
-name = "Devoted Health"
-
-[[employers]]
-ats = "greenhouse"
-slug = "includedhealth"
-name = "Included Health"
-
-[[employers]]
-ats = "greenhouse"
-slug = "alignmenthealth"
-name = "Alignment Health"

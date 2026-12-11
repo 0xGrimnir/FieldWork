@@ -34,6 +34,10 @@ class Taxonomy(unittest.TestCase):
     def test_exclusions(self):
         self.assertEqual(classify("Registered Nurse - Medicaid Care Manager"), {})
         self.assertEqual(classify("Senior Software Engineer, Claims Platform", "health plan"), {})
+        self.assertEqual(classify("Frontend Engineer, Patient Experience"), {})
+        self.assertEqual(classify("Senior Data Scientist, Risk Adjustment", "health plan"), {})
+        self.assertEqual(classify("Product Manager, Patient Experience", "hospital"), {})
+        self.assertEqual(classify("Medical Director-IRB"), {})
 
     def test_body_only_is_not_enough(self):
         self.assertEqual(classify("Administrative Assistant", "experience with Medicaid a plus"), {})
