@@ -213,9 +213,33 @@ class Opportunities(unittest.TestCase):
     def test_zooniverse(self):
         from fieldwork.opportunities import parse_zooniverse
         got = parse_zooniverse({"projects": [
-            {"display_name": "Letters of a Medical Mission", "slug": "a/letters", "description": "Transcribe archival letters", "live": True},
+            {"display_name": "Letters of a Medical Mission", "slug": "a/letters", "description": "Transcribe hospital letters", "live": True},
             {"display_name": "Galaxy Zoo", "slug": "z/gz", "description": "Classify galaxies", "live": True}]})
         self.assertEqual([o.title for o in got], ["Letters of a Medical Mission"])
+
+    def test_noise_filters(self):
+        from fieldwork.opportunities import Opportunity, screen, parse_zooniverse
+        g = lambda t, host: Opportunity(kind="grant", title=t, host=host, url="u", source="grantsgov", deadline="2027-03-01")
+        self.assertIsNone(screen(g("SEFSC Bluefin Tuna Research Program", "DOC NOAA"), "2026-12-10"))
+        self.assertIsNone(screen(g("Annual Program Statement", "U.S. Mission to Italy"), "2026-12-10"))
+        self.assertIsNotNone(screen(g("Public Scholars", "National Endowment for the Humanities"), "2026-12-10"))
+        self.assertIsNotNone(screen(g("Oral History Collaborative Grants", "DOI"), "2026-12-10"))
+        c = Opportunity(kind="call", title="ISCSS", host="", url="u", source="aaa", deadline="2027-01-10",
+                        location="Flamingo Grand Congress Centre")
+        self.assertIsNone(screen(c, "2026-12-10"))
+        c2 = Opportunity(kind="call", title="SAR", host="", url="u2", source="aaa", deadline="2027-01-04", location="New Orleans, LA")
+        self.assertIsNotNone(screen(c2, "2026-12-10"))
+        self.assertIsNone(screen(Opportunity(kind="call", title="Closed call", host="", url="u3", source="aaa"), "2026-12-10"))
+        z = parse_zooniverse({"projects": [
+            {"display_name": "Right to Be Heard: The Hospital Diaries", "slug": "a/b", "description": "Patients' diaries"},
+            {"display_name": "Butterfly Specimens", "slug": "c/d", "description": "Museum specimens"},
+            {"display_name": "Alzheimer's Cell Mapping", "slug": "e/f", "description": "medical research on cells"}]})
+        self.assertEqual([o.title for o in z], ["Right to Be Heard: The Hospital Diaries"])
+
+    def test_deadline_ignores_registration(self):
+        from fieldwork.opportunities import find_deadline
+        d, _ = find_deadline("Early registration closes December 15, 2026. Submissions are due January 15, 2027.", "2026-12-10")
+        self.assertEqual(d, "2027-01-15")
 
     def test_curated_file_loads(self):
         from fieldwork.opportunities import load_curated

@@ -38,7 +38,23 @@ RELEVANT = re.compile(
     r"bioethic|social science|cultural|community health|health equity|public health|humanities|archiv|"
     r"museum|folklore|human subjects", re.I)
 CALL_WORDS = re.compile(r"call for|submissions?|abstracts?|proposals?|papers?|panels?|applications?|apply", re.I)
-TRAINING_WORDS = re.compile(r"field school|workshop|summer school|institute|training|methods course", re.I)
+TRAINING_WORDS = re.compile(r"field school|workshop|summer school|summer institute|training|methods course", re.I)
+# Volunteer projects must touch health, care or social life, and not be nature or lab science.
+VOLUNTEER_IN = re.compile(r"anthropolog|ethnograph|oral histor|hospital|patient|public health|\bhealth\b|medical|medicine|"
+                          r"disabilit|sociolog|social science|asylum|nursing|diar(y|ies)|testimon|migra|community|families", re.I)
+VOLUNTEER_OUT = re.compile(r"\bcells?\b|species|galax|planet|bird|plant|flower|insect|beetle|butterfl|fossil|whale|"
+                           r"penguin|marathon|robot|wildlife|weather|climate", re.I)
+# Federal grants: humanities and social-science funders, or a title in the lane. Embassy programs abroad are out.
+GRANT_AGENCIES = re.compile(r"National Endowment for the Humanities|Institute of Museum and Library Services|"
+                            r"National Endowment for the Arts|National Historical Publications", re.I)
+GRANT_OUT = re.compile(r"^U\.S\. (Mission|Embassy)|Embassy", re.I)
+US_MARK = re.compile(r"\b(USA|U\.S\.|United States|online|virtual|zoom|Alabama|Alaska|Arizona|Arkansas|California|Colorado|"
+                     r"Connecticut|Delaware|Florida|Georgia|Hawaii|Idaho|Illinois|Indiana|Iowa|Kansas|Kentucky|Louisiana|Maine|"
+                     r"Maryland|Massachusetts|Michigan|Minnesota|Mississippi|Missouri|Montana|Nebraska|Nevada|New Hampshire|"
+                     r"New Jersey|New Mexico|New York|North Carolina|North Dakota|Ohio|Oklahoma|Oregon|Pennsylvania|Rhode Island|"
+                     r"South Carolina|South Dakota|Tennessee|Texas|Utah|Vermont|Virginia|Washington|West Virginia|Wisconsin|"
+                     r"Wyoming|District of Columbia)\b|,\s*(A[KLRZ]|C[AOT]|D[CE]|FL|GA|HI|I[ADLN]|K[SY]|LA|M[ADEINOST]|N[CDEHJMVY]|"
+                     r"O[HKR]|PA|RI|S[CD]|T[NX]|UT|V[AT]|W[AIVY])\b", re.I)
 _MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 _DATE = re.compile(rf"\b({_MONTHS})\s+(\d{{1,2}}),?\s+(\d{{4}})\b")
 _DEADLINE_SENTENCE = re.compile(r"[^.;\n]*(deadline|due|close[sd]?|submit|submissions?|proposals?|abstracts?|applications?)[^.;\n]*", re.I)
@@ -85,6 +101,8 @@ def find_deadline(text: str, today: str) -> tuple[str, str]:
     best = ("", "")
     for m in _DEADLINE_SENTENCE.finditer(text or ""):
         sentence = m.group(0).strip()
+        if re.search(r"registration|hotel|room block|rate", sentence, re.I):
+            continue
         for d in _DATE.finditer(sentence):
             when = _date_iso(*d.groups())
             if when and when >= today and (not best[0] or when < best[0]):
@@ -189,7 +207,7 @@ def parse_zooniverse(payload: dict) -> list[Opportunity]:
         if p.get("private") or not p.get("live", True):
             continue
         text = f"{p.get('display_name', '')} {p.get('description', '')} {' '.join(p.get('tags') or [])}"
-        if not RELEVANT.search(text):
+        if not VOLUNTEER_IN.search(text) or VOLUNTEER_OUT.search(text):
             continue
         slug = p.get("slug") or ""
         out.append(Opportunity(
@@ -197,7 +215,7 @@ def parse_zooniverse(payload: dict) -> list[Opportunity]:
             url=f"https://www.zooniverse.org/projects/{slug}" if slug else "https://www.zooniverse.org/projects",
             source="zooniverse", location="Online", mode="online",
             deadline_note="Ongoing; join any time", summary=plain(p.get("description"), 400),
-            eligibility="Anyone; volunteers are credited by the project team", attribution="Zooniverse"))
+            eligibility="Open to anyone; no application", attribution="Zooniverse"))
     return out
 
 
@@ -239,6 +257,12 @@ def screen(o: Opportunity, today: str) -> Opportunity | None:
     if o.ends and o.ends < today and not o.deadline:
         return None
     if o.kind == "training" and NON_US.search(o.location or ""):
+        return None
+    if o.source == "grantsgov" and (GRANT_OUT.search(o.host) or not (GRANT_AGENCIES.search(o.host) or RELEVANT.search(o.title))):
+        return None
+    if o.source == "aaa" and not o.deadline:
+        return None                                  # no open submission date in the listing: the call has closed
+    if o.kind in ("call", "training") and o.location and not US_MARK.search(o.location):
         return None
     if o.kind in ("call", "grant") and NON_US.search(o.location or "") and "online" not in (o.location or "").lower():
         return None
