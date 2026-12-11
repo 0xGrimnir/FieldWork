@@ -1,0 +1,247 @@
+{
+ "generated_at": "2026-12-11T00:48:37+00:00",
+ "total": 1,
+ "lanes": {
+  "medicaid": {
+   "label": "Medicaid & managed care",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  },
+  "payer-ops": {
+   "label": "Payer operations",
+   "count": 1,
+   "work_mode": {
+    "remote": 1
+   },
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 1,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": [
+    [
+     "EVERSANA",
+     1
+    ]
+   ]
+  },
+  "health-data": {
+   "label": "Healthcare data administration",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  },
+  "quality": {
+   "label": "Healthcare quality & patient experience",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  },
+  "research": {
+   "label": "Research coordination & human subjects",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  },
+  "anthropology": {
+   "label": "Anthropology",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  },
+  "sociology": {
+   "label": "Sociology & social research",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  },
+  "health-admin": {
+   "label": "Healthcare administration",
+   "count": 1,
+   "work_mode": {
+    "remote": 1
+   },
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 1,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": [
+    [
+     "EVERSANA",
+     1
+    ]
+   ]
+  },
+  "public-health": {
+   "label": "Public health, literacy & equity",
+   "count": 0,
+   "work_mode": {},
+   "near_home": 0,
+   "permanent": 0,
+   "step_up": 0,
+   "salary_disclosed": 0,
+   "salary_median": null,
+   "top_employers": []
+  }
+ },
+ "sources": {
+  "remoteok": 1
+ },
+ "codebook": [
+  {
+   "id": "medicaid",
+   "code": "MED",
+   "label": "Medicaid & managed care",
+   "weight": 1.0,
+   "definition": "Work inside Medicaid programs and the managed-care plans that run them.",
+   "include": "Title names Medicaid, managed care, LTSS, a waiver, D-SNP or dual-eligible members, FSSA or the Healthy Indiana Plan.",
+   "exclude": "Roles that require a clinical licence.",
+   "series": [
+    "0671"
+   ]
+  },
+  {
+   "id": "payer-ops",
+   "code": "PAY",
+   "label": "Payer operations",
+   "weight": 0.9,
+   "definition": "The operating machinery of a health plan: claims, enrollment, eligibility, provider data and appeals.",
+   "include": "Title names claims, enrollment, eligibility, provider data, credentialing, appeals and grievances, utilization management, payment integrity or risk adjustment, and the posting is about health coverage.",
+   "exclude": "Property, auto and other non-health insurance.",
+   "series": []
+  },
+  {
+   "id": "health-data",
+   "code": "DAT",
+   "label": "Healthcare data administration",
+   "weight": 0.9,
+   "definition": "Keeping health records and data accurate, governed and usable.",
+   "include": "Title names health information, HIM, medical records, data integrity, data governance, stewardship, data quality or records management, in a health setting.",
+   "exclude": "Software, data engineering and database development roles.",
+   "series": [
+    "0669",
+    "0675"
+   ]
+  },
+  {
+   "id": "quality",
+   "code": "QUA",
+   "label": "Healthcare quality & patient experience",
+   "weight": 0.85,
+   "definition": "Measuring and improving care quality and the patient or member experience.",
+   "include": "Title names HEDIS, NCQA, Stars, CAHPS, accreditation, quality improvement or patient or member experience, in a health setting.",
+   "exclude": "Manufacturing and software quality assurance.",
+   "series": []
+  },
+  {
+   "id": "research",
+   "code": "RES",
+   "label": "Research coordination & human subjects",
+   "weight": 0.85,
+   "definition": "Running studies and protecting the people in them.",
+   "include": "Title names a research coordinator, associate, analyst or manager, study coordination, clinical research, the IRB, human subjects protection or informed consent.",
+   "exclude": "Laboratory bench science.",
+   "series": [
+    "0601"
+   ]
+  },
+  {
+   "id": "anthropology",
+   "code": "ANT",
+   "label": "Anthropology",
+   "weight": 0.8,
+   "definition": "Applied, medical and cultural anthropology, ethnography and museum work.",
+   "include": "Title names anthropology, ethnography, archaeology, cultural resources, a museum, curator, collections or registrar, or qualitative research.",
+   "exclude": "Nothing beyond the global exclusions.",
+   "series": [
+    "0190",
+    "0193",
+    "1015",
+    "1016"
+   ]
+  },
+  {
+   "id": "sociology",
+   "code": "SOC",
+   "label": "Sociology & social research",
+   "weight": 0.75,
+   "definition": "Social research: surveys, demography, evaluation and mixed methods.",
+   "include": "Title names sociology, social science, demography, survey research, social research, program evaluation or mixed methods, or the federal series is 0184 or 0101.",
+   "exclude": "Nothing beyond the global exclusions.",
+   "series": [
+    "0184",
+    "0101"
+   ]
+  },
+  {
+   "id": "health-admin",
+   "code": "ADM",
+   "label": "Healthcare administration",
+   "weight": 0.8,
+   "definition": "Running health organisations, programs and practices.",
+   "include": "Title names healthcare administration or operations, a practice manager, or a program, project or operations role, in a health setting.",
+   "exclude": "Clinical management that requires a licence.",
+   "series": [
+    "0670"
+   ]
+  },
+  {
+   "id": "public-health",
+   "code": "PUB",
+   "label": "Public health, literacy & equity",
+   "weight": 0.8,
+   "definition": "Public health programs, health literacy and health equity.",
+   "include": "Title names health literacy, health equity, community or public health, health education, health or population policy, or a policy analyst.",
+   "exclude": "Nothing beyond the global exclusions.",
+   "series": [
+    "0685"
+   ]
+  }
+ ],
+ "attribution": {
+  "usajobs": "USAJOBS, U.S. Office of Personnel Management",
+  "adzuna": "Jobs by Adzuna",
+  "themuse": "The Muse",
+  "himalayas": "Himalayas",
+  "remotive": "Remotive",
+  "remoteok": "Remote OK",
+  "jobicy": "Jobicy",
+  "jooble": "Jooble"
+ },
+ "settings": {
+  "salary_floor": 55000,
+  "home": "Indianapolis, IN"
+ }
+}

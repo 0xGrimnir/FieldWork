@@ -1,0 +1,16 @@
+{
+ "ran_at": "2026-12-11T00:48:37+00:00",
+ "fetched": 100,
+ "in_scope": 1,
+ "unique": 1,
+ "sources": {
+  "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
+  "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
+  "themuse": "skipped: www.themuse.com: HTTP 404",
+  "himalayas": "error: KeyError: 'search_terms'",
+  "remotive": "error: KeyError: 'search_terms'",
+  "jobicy": "ok 0",
+  "remoteok": "ok 100",
+  "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)"
+ }
+}
