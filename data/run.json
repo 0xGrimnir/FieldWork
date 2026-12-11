@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-11T01:07:13+00:00",
+ "ran_at": "2026-12-11T03:15:46+00:00",
  "fetched": 2015,
  "in_scope": 220,
  "unique": 178,
@@ -13,5 +13,14 @@
   "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
   "greenhouse:oscar": "ok 163",
   "greenhouse:cloverhealth": "ok 58"
+ },
+ "opportunities": {
+  "kept": 129,
+  "sources": {
+   "grantsgov": "ok 42",
+   "aaa": "ok 9",
+   "zooniverse": "ok 104",
+   "curated": "ok 5"
+  }
  }
 }
