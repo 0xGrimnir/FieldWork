@@ -105,14 +105,15 @@ def find_deadline(text: str, today: str) -> tuple[str, str]:
     best = ("", "")
     for m in _DEADLINE_SENTENCE.finditer(text or ""):
         sentence = m.group(0).strip()
-        if re.search(r"registration|hotel|room block|\brate\b|\$", sentence, re.I):
-            continue
-        dates = list(_DATE.finditer(sentence))
-        # "Submissions open December 15 and are due January 15": take dates after due/close/by.
-        cue = re.search(r"\b(due|deadline|clos(e|es|ing)|by|until|no later than)\b", sentence, re.I)
-        if cue:
-            dates = [d for d in dates if d.start() > cue.start()] or dates
-        for d in dates:
+        for d in _DATE.finditer(sentence):
+            # Judge each date by the words just before it: "registration ends", "$350 by",
+            # and "submissions open" are not deadlines; "submissions close" is.
+            ctx = sentence[max(0, d.start() - 70):d.start()]
+            near = ctx[-28:]
+            if re.search(r"registration|hotel|room block|\brate\b|\$", near, re.I):
+                continue
+            if re.search(r"\bopen(s|ing)?\b", near, re.I) and not re.search(r"\b(due|clos|deadline)", near, re.I):
+                continue
             when = _date_iso(*d.groups())
             if when and when >= today and (not best[0] or when < best[0]):
                 best = (when, sentence[:160])
