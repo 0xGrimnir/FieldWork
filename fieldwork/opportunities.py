@@ -110,7 +110,7 @@ def find_deadline(text: str, today: str) -> tuple[str, str]:
             # and "submissions open" are not deadlines; "submissions close" is.
             ctx = sentence[max(0, d.start() - 70):d.start()]
             near = ctx[-28:]
-            if re.search(r"registration|hotel|room block|\brate\b|\$", near, re.I):
+            if re.search(r"registration|hotel|room block|\brate\b|\$|decision|notif|accept|announce|result", near, re.I):
                 continue
             if re.search(r"\bopen(s|ing)?\b", near, re.I) and not re.search(r"\b(due|clos|deadline)", near, re.I):
                 continue

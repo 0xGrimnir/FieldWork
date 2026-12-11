@@ -246,6 +246,8 @@ class Opportunities(unittest.TestCase):
         self.assertEqual(d, "")
         d, _ = find_deadline("Submissions close January 4, 2027, and early registration ends February 20, 2027.", "2026-12-10")
         self.assertEqual(d, "2027-01-04")
+        d, _ = find_deadline("Submission portal closes: December 7, 2026 [EXTENDED] Decisions shared: December 15, 2026", "2026-12-10")
+        self.assertEqual(d, "")
 
     def test_curated_file_loads(self):
         from fieldwork.opportunities import load_curated
