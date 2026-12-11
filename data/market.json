@@ -1,122 +1,358 @@
 {
- "generated_at": "2026-12-11T00:48:37+00:00",
- "total": 1,
+ "generated_at": "2026-12-11T01:03:44+00:00",
+ "total": 201,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 0,
-   "work_mode": {},
+   "count": 29,
+   "work_mode": {
+    "remote": 29
+   },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "permanent": 26,
+   "step_up": 10,
+   "salary_disclosed": 20,
+   "salary_median": 120629,
+   "top_employers": [
+    [
+     "Molina Healthcare",
+     4
+    ],
+    [
+     "Humana",
+     3
+    ],
+    [
+     "EnableComp",
+     2
+    ],
+    [
+     "Centene Corporation",
+     2
+    ],
+    [
+     "Oscar Health",
+     2
+    ],
+    [
+     "CareSource",
+     1
+    ]
+   ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 1,
+   "count": 111,
    "work_mode": {
-    "remote": 1
+    "remote": 99,
+    "hybrid": 12
    },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 1,
-   "salary_disclosed": 0,
-   "salary_median": null,
+   "permanent": 76,
+   "step_up": 33,
+   "salary_disclosed": 79,
+   "salary_median": 120629,
    "top_employers": [
     [
-     "EVERSANA",
-     1
+     "Oscar Health",
+     22
+    ],
+    [
+     "Navitus Health Solutions",
+     5
+    ],
+    [
+     "SCAN",
+     4
+    ],
+    [
+     "Molina Healthcare",
+     4
+    ],
+    [
+     "Clover Health",
+     4
+    ],
+    [
+     "Humana",
+     3
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 0,
-   "work_mode": {},
+   "count": 32,
+   "work_mode": {
+    "remote": 30,
+    "hybrid": 2
+   },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "permanent": 27,
+   "step_up": 10,
+   "salary_disclosed": 18,
+   "salary_median": 86250,
+   "top_employers": [
+    [
+     "Humana",
+     2
+    ],
+    [
+     "EnableComp",
+     2
+    ],
+    [
+     "Lifelancer",
+     2
+    ],
+    [
+     "Datavant",
+     2
+    ],
+    [
+     "Oscar Health",
+     2
+    ],
+    [
+     "CareSource",
+     1
+    ]
+   ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 0,
-   "work_mode": {},
+   "count": 56,
+   "work_mode": {
+    "remote": 53,
+    "hybrid": 3
+   },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "permanent": 46,
+   "step_up": 24,
+   "salary_disclosed": 32,
+   "salary_median": 144356,
+   "top_employers": [
+    [
+     "Bask Health",
+     11
+    ],
+    [
+     "Clover Health",
+     4
+    ],
+    [
+     "Gifthealth Inc",
+     3
+    ],
+    [
+     "Oscar Health",
+     3
+    ],
+    [
+     "Centene Corporation",
+     2
+    ],
+    [
+     "Qualtrics",
+     2
+    ]
+   ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 0,
-   "work_mode": {},
+   "count": 40,
+   "work_mode": {
+    "remote": 40
+   },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "permanent": 36,
+   "step_up": 29,
+   "salary_disclosed": 33,
+   "salary_median": 193000,
+   "top_employers": [
+    [
+     "Lifelancer",
+     17
+    ],
+    [
+     "IMS Legal Strategies",
+     2
+    ],
+    [
+     "Mass General Brigham",
+     2
+    ],
+    [
+     "ICF",
+     1
+    ],
+    [
+     "Johns Hopkins University",
+     1
+    ],
+    [
+     "UNAVAILABLE",
+     1
+    ]
+   ]
   },
   "anthropology": {
    "label": "Anthropology",
-   "count": 0,
-   "work_mode": {},
+   "count": 8,
+   "work_mode": {
+    "remote": 8
+   },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "permanent": 4,
+   "step_up": 4,
+   "salary_disclosed": 4,
+   "salary_median": 142600,
+   "top_employers": [
+    [
+     "SME Careers",
+     2
+    ],
+    [
+     "ICF",
+     1
+    ],
+    [
+     "AECOM",
+     1
+    ],
+    [
+     "Allegiance Mobile Health",
+     1
+    ],
+    [
+     "EXP",
+     1
+    ],
+    [
+     "Invisible Technologies",
+     1
+    ]
+   ]
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 0,
-   "work_mode": {},
+   "count": 8,
+   "work_mode": {
+    "remote": 8
+   },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "permanent": 4,
+   "step_up": 6,
+   "salary_disclosed": 1,
+   "salary_median": 202850,
+   "top_employers": [
+    [
+     "IMS Legal Strategies",
+     2
+    ],
+    [
+     "SME Careers",
+     2
+    ],
+    [
+     "ICF",
+     1
+    ],
+    [
+     "ThinkGen",
+     1
+    ],
+    [
+     "Gwinnett Technical College",
+     1
+    ],
+    [
+     "Handshake",
+     1
+    ]
+   ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 1,
+   "count": 30,
    "work_mode": {
-    "remote": 1
+    "remote": 28,
+    "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 0,
-   "step_up": 1,
-   "salary_disclosed": 0,
-   "salary_median": null,
+   "permanent": 26,
+   "step_up": 23,
+   "salary_disclosed": 24,
+   "salary_median": 136086,
    "top_employers": [
     [
-     "EVERSANA",
+     "SCAN",
+     3
+    ],
+    [
+     "Oscar Health",
+     3
+    ],
+    [
+     "Institute for Healthcare Improvement",
+     2
+    ],
+    [
+     "Aurora Healthcare",
+     1
+    ],
+    [
+     "HealthEdge",
+     1
+    ],
+    [
+     "Humana",
      1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 0,
-   "work_mode": {},
+   "count": 6,
+   "work_mode": {
+    "remote": 6
+   },
    "near_home": 0,
-   "permanent": 0,
+   "permanent": 5,
    "step_up": 0,
-   "salary_disclosed": 0,
-   "salary_median": null,
-   "top_employers": []
+   "salary_disclosed": 3,
+   "salary_median": 198700,
+   "top_employers": [
+    [
+     "AlphaHire",
+     1
+    ],
+    [
+     "Sharp HealthCare",
+     1
+    ],
+    [
+     "Sharecare",
+     1
+    ],
+    [
+     "Abbott",
+     1
+    ],
+    [
+     "Astrana Health",
+     1
+    ],
+    [
+     "Lifelancer",
+     1
+    ]
+   ]
   }
  },
  "sources": {
+  "himalayas": 163,
+  "jobicy": 9,
+  "greenhouse": 28,
   "remoteok": 1
  },
  "codebook": [
