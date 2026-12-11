@@ -31,7 +31,7 @@ EXCLUDE = re.compile(
     r"degree program|graduate admissions?|program admissions?|graduate certificate|certificate program|"
     r"professional certificate|certification program|undergraduate research program)\b",
     re.I)
-STUDENTS_ONLY = re.compile(r"\b(students only|must be (currently )?enrolled|current(ly enrolled)? (graduate |doctoral )?students?|"
+STUDENTS_ONLY = re.compile(r"\b(students only|students enrolled|must be (currently )?enrolled|current(ly enrolled)? (graduate |doctoral )?students?|"
                            r"doctoral candidates?|ph\.?d\.? candidates?)\b", re.I)
 RELEVANT = re.compile(
     r"anthropolog|ethnograph|qualitative|oral histor|medical humanit|health literacy|informed consent|"
@@ -116,7 +116,9 @@ def find_deadline(text: str, today: str) -> tuple[str, str]:
                 continue
             when = _date_iso(*d.groups())
             if when and when >= today and (not best[0] or when < best[0]):
-                best = (when, sentence[:160])
+                # Show the words that introduce the date, so the reader can judge it.
+                lead = re.sub(r"^\S*\s", "", ctx[-64:]) if len(ctx) > 64 else ctx
+                best = (when, ("…" if len(ctx) > 64 else "") + lead.strip() + " " + d.group(0))
     return best
 
 
