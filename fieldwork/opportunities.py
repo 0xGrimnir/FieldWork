@@ -39,11 +39,15 @@ RELEVANT = re.compile(
     r"museum|folklore|human subjects", re.I)
 CALL_WORDS = re.compile(r"call for|submissions?|abstracts?|proposals?|papers?|panels?|applications?|apply", re.I)
 TRAINING_WORDS = re.compile(r"field school|workshop|summer school|summer institute|training|methods course", re.I)
-# Volunteer projects must touch health, care or social life, and not be nature or lab science.
-VOLUNTEER_IN = re.compile(r"anthropolog|ethnograph|oral histor|hospital|patient|public health|\bhealth\b|medical|medicine|"
-                          r"disabilit|sociolog|social science|asylum|nursing|diar(y|ies)|testimon|migra|community|families", re.I)
-VOLUNTEER_OUT = re.compile(r"\bcells?\b|species|galax|planet|bird|plant|flower|insect|beetle|butterfl|fossil|whale|"
-                           r"penguin|marathon|robot|wildlife|weather|climate", re.I)
+# Volunteer projects: the title names health, care or social life, or the description
+# is plainly about patients, hospitals or social research; nature, lab science and spam are out.
+VOLUNTEER_TITLE = re.compile(r"anthropolog|ethnograph|oral histor|hospital|patient|public health|\bhealth\b|medical|"
+                             r"medicine|disabilit|sociolog|asylum|nursing|diar(y|ies)|immigra|emigra|migra|women|gender", re.I)
+VOLUNTEER_DESC = re.compile(r"anthropolog|ethnograph|oral histor|hospital|patients?\b|public health|medical records|"
+                            r"asylum|diaries|social scien|sociolog", re.I)
+VOLUNTEER_OUT = re.compile(r"\bcells?\b|species|galax|planet|bird|plant|flower|insect|beetle|butterfl|fossil|whale|penguin|"
+                           r"marathon|robot|wildlife|weather|climate|animal|elephant|\bcows?\b|\bcats?\b|\bdogs?\b|synapse|"
+                           r"placenta|plastic|underwater|\bAI\b|neur|emoji|avatar|terbaik|jakarta|\bjual\b", re.I)
 # Federal grants: humanities and social-science funders, or a title in the lane. Embassy programs abroad are out.
 GRANT_AGENCIES = re.compile(r"National Endowment for the Humanities|Institute of Museum and Library Services|"
                             r"National Endowment for the Arts|National Historical Publications", re.I)
@@ -101,9 +105,14 @@ def find_deadline(text: str, today: str) -> tuple[str, str]:
     best = ("", "")
     for m in _DEADLINE_SENTENCE.finditer(text or ""):
         sentence = m.group(0).strip()
-        if re.search(r"registration|hotel|room block|rate", sentence, re.I):
+        if re.search(r"registration|hotel|room block|\brate\b|\$", sentence, re.I):
             continue
-        for d in _DATE.finditer(sentence):
+        dates = list(_DATE.finditer(sentence))
+        # "Submissions open December 15 and are due January 15": take dates after due/close/by.
+        cue = re.search(r"\b(due|deadline|clos(e|es|ing)|by|until|no later than)\b", sentence, re.I)
+        if cue:
+            dates = [d for d in dates if d.start() > cue.start()] or dates
+        for d in dates:
             when = _date_iso(*d.groups())
             if when and when >= today and (not best[0] or when < best[0]):
                 best = (when, sentence[:160])
@@ -207,7 +216,8 @@ def parse_zooniverse(payload: dict) -> list[Opportunity]:
         if p.get("private") or not p.get("live", True):
             continue
         text = f"{p.get('display_name', '')} {p.get('description', '')} {' '.join(p.get('tags') or [])}"
-        if not VOLUNTEER_IN.search(text) or VOLUNTEER_OUT.search(text):
+        title = p.get("display_name", "")
+        if not (VOLUNTEER_TITLE.search(title) or VOLUNTEER_DESC.search(p.get("description", ""))) or VOLUNTEER_OUT.search(text):
             continue
         slug = p.get("slug") or ""
         out.append(Opportunity(
