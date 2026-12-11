@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-12-11T01:03:41+00:00",
+ "ran_at": "2026-12-11T01:07:13+00:00",
  "fetched": 2015,
- "in_scope": 243,
- "unique": 201,
+ "in_scope": 220,
+ "unique": 178,
  "sources": {
   "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
   "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
@@ -12,10 +12,6 @@
   "remoteok": "ok 100",
   "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
   "greenhouse:oscar": "ok 163",
-  "greenhouse:cityblockhealth": "error: boards-api.greenhouse.io: HTTP 404",
-  "greenhouse:cloverhealth": "ok 58",
-  "greenhouse:devotedhealth": "error: boards-api.greenhouse.io: HTTP 404",
-  "greenhouse:includedhealth": "error: boards-api.greenhouse.io: HTTP 404",
-  "greenhouse:alignmenthealth": "error: boards-api.greenhouse.io: HTTP 404"
+  "greenhouse:cloverhealth": "ok 58"
  }
 }

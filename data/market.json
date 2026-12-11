@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-11T01:03:44+00:00",
- "total": 201,
+ "generated_at": "2026-12-11T01:07:17+00:00",
+ "total": 178,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 29,
+   "count": 26,
    "work_mode": {
-    "remote": 29
+    "remote": 26
    },
    "near_home": 0,
-   "permanent": 26,
-   "step_up": 10,
-   "salary_disclosed": 20,
-   "salary_median": 120629,
+   "permanent": 23,
+   "step_up": 8,
+   "salary_disclosed": 17,
+   "salary_median": 98894,
    "top_employers": [
     [
      "Molina Healthcare",
@@ -20,42 +20,42 @@
     ],
     [
      "Humana",
-     3
+     2
     ],
     [
      "EnableComp",
      2
     ],
     [
-     "Centene Corporation",
-     2
-    ],
-    [
      "Oscar Health",
      2
     ],
     [
-     "CareSource",
+     "Waymark",
+     1
+    ],
+    [
+     "Charlie Health",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 111,
+   "count": 101,
    "work_mode": {
-    "remote": 99,
-    "hybrid": 12
+    "remote": 90,
+    "hybrid": 11
    },
    "near_home": 0,
-   "permanent": 76,
-   "step_up": 33,
-   "salary_disclosed": 79,
-   "salary_median": 120629,
+   "permanent": 73,
+   "step_up": 32,
+   "salary_disclosed": 74,
+   "salary_median": 115912,
    "top_employers": [
     [
      "Oscar Health",
-     22
+     19
     ],
     [
      "Navitus Health Solutions",
@@ -70,27 +70,27 @@
      4
     ],
     [
-     "Clover Health",
-     4
+     "Oscar",
+     3
     ],
     [
-     "Humana",
-     3
+     "HealthEdge",
+     2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 32,
+   "count": 30,
    "work_mode": {
-    "remote": 30,
+    "remote": 28,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 27,
-   "step_up": 10,
-   "salary_disclosed": 18,
-   "salary_median": 86250,
+   "permanent": 25,
+   "step_up": 9,
+   "salary_disclosed": 17,
+   "salary_median": 72500,
    "top_employers": [
     [
      "Humana",
@@ -113,35 +113,27 @@
      2
     ],
     [
-     "CareSource",
+     "Allara Health",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 56,
+   "count": 40,
    "work_mode": {
-    "remote": 53,
+    "remote": 37,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 46,
-   "step_up": 24,
-   "salary_disclosed": 32,
-   "salary_median": 144356,
+   "permanent": 34,
+   "step_up": 16,
+   "salary_disclosed": 28,
+   "salary_median": 137020,
    "top_employers": [
     [
      "Bask Health",
-     11
-    ],
-    [
-     "Clover Health",
      4
-    ],
-    [
-     "Gifthealth Inc",
-     3
     ],
     [
      "Oscar Health",
@@ -154,14 +146,22 @@
     [
      "Qualtrics",
      2
+    ],
+    [
+     "Institute for Healthcare Improvement",
+     2
+    ],
+    [
+     "Dane Street",
+     2
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 40,
+   "count": 39,
    "work_mode": {
-    "remote": 40
+    "remote": 39
    },
    "near_home": 0,
    "permanent": 36,
@@ -312,12 +312,12 @@
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 6,
+   "count": 5,
    "work_mode": {
-    "remote": 6
+    "remote": 5
    },
    "near_home": 0,
-   "permanent": 5,
+   "permanent": 4,
    "step_up": 0,
    "salary_disclosed": 3,
    "salary_median": 198700,
@@ -328,10 +328,6 @@
     ],
     [
      "Sharp HealthCare",
-     1
-    ],
-    [
-     "Sharecare",
      1
     ],
     [
@@ -350,9 +346,9 @@
   }
  },
  "sources": {
-  "himalayas": 163,
+  "himalayas": 147,
   "jobicy": 9,
-  "greenhouse": 28,
+  "greenhouse": 21,
   "remoteok": 1
  },
  "codebook": [

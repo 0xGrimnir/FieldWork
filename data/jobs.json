@@ -41,51 +41,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/caresource/jobs/ltss-dual-eligible-program-report-developer-iv",
-  "title": "LTSS & Dual Eligible Program Report Developer IV",
-  "company": "CareSource",
-  "url": "https://himalayas.app/companies/caresource/jobs/ltss-dual-eligible-program-report-developer-iv",
-  "apply_url": "https://himalayas.app/companies/caresource/jobs/ltss-dual-eligible-program-report-developer-iv?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "senior",
-  "salary_min": 94100,
-  "salary_max": 164800,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-11-12T17:32:11+00:00",
-  "closes_at": "2027-01-11T17:32:11+00:00",
-  "description": "Job Summary: The LTSS & Dual Eligible Report Engineer IV will play a crucial role in utilizing data analytics to drive informed decision-making and optimize business processes within the healthcare environment. This senior-level position is responsible for developing, managing, and analyzing complex data sets, creating actionable insights, and building interactive dashboards to monitor key performance indicators (KPIs). This role requires the ability to work cross-functionally, collaborating with clinical, operational, and IT teams to support the healthcare organization's goals of improving patient outcomes and operational efficiency in the LTSS & Dual Eligible space. Essential Functions: Generate complex reports and dashboards to track KPIs and metrics related to LTSS & Dual Program reporting impacting patient care, operational efficiency, and financial performance; utilizing statistical methods and machine learning techniques to identify trends, forecast future outcomes, and drive actionable insights Design and develop dynamic, user-friendly dashboards using business intelligence tools (e.g., Tableau, Power BI) for stakeholders at various levels of the organization. Continuously enhance and update dashboards to ensure data relevance, accuracy, and timeliness Analyze and evaluate current operations processes to identify opportunities for optimization, cost reduction, Case manager effectiveness and improved patient experience Recommend strategies for improving operational efficiency and implementing changes to workflows in alignment with business objectives Ensure high levels of data accuracy, integrity, consistency, and completeness through effective data governance practices Work closely with data engineering teams to ensure data is sourced and integrated from multiple systems with high reliability Develop LTSS & Dual Program reporting solutions that are scalable and include efficient database solutions for supporting reporting functionality Work in close collaboration with cross-functional teams to better understand data needs Create ETL solutions for automated, scheduled data refreshes and regular report delivery Develop and deploy Power BI dashboards which provide leadership with actionable insights that drive critical business decisions Transform data sets and quantitative and qualitative analysis into usable and effective data for department leaders to make informed business decisions Build complex analytic tools that utilize the data pipeline to provide actionable insights and other key business performance metrics, historical trends or benchmarks Identify, design, and implement internal process improvements, automating manual processes, optimizing data delivery Perform complex analysis on data to provide insight and address critical business questions Transform data analysis and present findings in a consumable, appealing, and impactful executive level format Create cohesive, cross-functional strategic plans for developing complex data solutions Gather and analyze data, define and document business requirements, recommend technology requirements, review functional specs, and test relevant systems Develop, document and perform testing and validation as needed Conduct examination, testing activities, and explanation of complex data relationships to answer questions identified by the business/department Create, implement and enforce coding standards for the team Lead and participate in complex, large-effort data transformation and visualization projects which require cross functional coordination and collaboration across teams Performs any other job related duties as requested. Education and Experience: Bachelor's degree in Computer Science, MIS, or related field required Equivalent years of relevant work experience may be accepted in lieu of required education Five (5) years of experience working with ETL, BI, and database solutions required Experience translating business requirements required Extensive data analysis experience required Relevant healthcare or LTSS and/or Dual Eligible reporting experience preferred Familiarity with LTSS/DSNP data/report regulations preferred Competencies, Knowledge and Skills: Advanced proficiency in data modeling, business intelligence tools, and process optimization strategies Advanced proficiency with each of the following technologies: SQL, SSIS, and Power BI Expert analytical skills in solving multi-dimensional problems and ability to create reports, dashboards and presentations Expert proficiency using Microsoft Excel Demonstrated graphic development and strong presentation skills High level of skill in building analytic tools that utilize the data pipeline Advanced proficiency performing root cause analysis Critical listening and thinking skills Demonstrated ability to create cohesive, strategic plans for developing complex solutions Strong problem solving and analytical skills Ability to manage multiple priorities, meet deadlines and produce quality results in a fast-paced environment Knowledge of statistical techniques and concepts, AI or ML preferred Ability to work independently and in a team environment Proven ability to influence key decision making across diverse functional areas Excellent written and verbal communication skills Experience with DevOps and CI/CD is preferred Licensure and Certification: Relevant certification in one or more of the following or related : Tableau, SQL, SSIS, SSRS, Databricks, Data Engineering, Power BI, Python preferred Working Conditions: General office environment; may be required to sit or stand for extended periods of time Travel is not typically required Compensation Range: $94,100.00 - $164,800.00 CareSource takes into consideration a combination of a candidate\u2019s education, training, and experience as well as the position\u2019s scope and complexity, the discretion and latitude required for the role, and other external and internal data when establishing a salary level. In addition to base compensatio",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "5fb12afaf7bf3879",
-  "lanes": {
-   "medicaid": 1.0,
-   "health-data": 0.5
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 95,
-  "fit_reasons": [
-   "Medicaid & managed care",
-   "mentions aging, data governance, ltss, patient experience",
-   "senior-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -130,7 +86,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -174,7 +130,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -218,7 +174,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -263,7 +219,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -306,7 +262,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -350,7 +306,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -394,7 +350,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -438,7 +394,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -483,7 +439,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -526,93 +482,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/gifthealth-inc/jobs/product-manager-patient-portal-patient-experience",
-  "title": "Product Manager, Patient Portal (Patient Experience)",
-  "company": "Gifthealth Inc",
-  "url": "https://himalayas.app/companies/gifthealth-inc/jobs/product-manager-patient-portal-patient-experience",
-  "apply_url": "https://himalayas.app/companies/gifthealth-inc/jobs/product-manager-patient-portal-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "manager",
-  "salary_min": 106000,
-  "salary_max": 140000,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-12-04T11:43:01+00:00",
-  "closes_at": "2027-02-02T11:43:01+00:00",
-  "description": "About Us At Gifthealth, we're revolutionizing the way people experience healthcare by simplifying the process of managing prescriptions and health services. Our mission is to provide a seamless, personalized, and efficient healthcare experience for all our customers. We're a dynamic, innovative, and customer-centric company dedicated to making a positive impact on people's lives. Position Summary Reporting to the Director of Product, Patient Experience, the Product Manager, Patient Portal owns the features patients use to see, pay for, and manage their prescriptions through Gifthealth's white-label patient portal and checkout. This role decides which client needs become shared, white-label capabilities, then builds each one once so every program benefits. The goal is a prescription journey that is consistent, compliant, and effortless at every step, from first order to refill. We are seeking a product manager who can see the pattern underneath individual client requests and turn it into a feature that scales. You will partner with design, engineering, pharmacy operations, compliance, and client-facing teams to decide what is worth building for every program and what is not. You will measure success by how smoothly patients check out, how reliably they refill, how well they start and stay on treatment, and how widely each feature is adopted across programs. Key Responsibilities Owns product strategy and the roadmap for white-label patient portal and checkout features, including ordering and reordering, multi-prescription ordering, payment and shipping options, attestations and consent, order status and tracking, and refill experiences Decides which client and program requests become shared white-label features, builds each one once to serve many programs, and routes requests that will not scale to the right place Translates company and product strategy into roadmap priorities tied to measurable outcomes, such as checkout conversion, on-time refills, patient persistence, and feature adoption across programs Leads discovery with patients, clients, pharmacists, and support teams to understand where patients get stuck and which improvements matter most Partners with design and engineering to write clear requirements and deliver patient-facing experiences that are reliable, accessible, and high quality Owns patient-facing compliance requirements, including pharmacy licensure and accreditation requirements, consent, and accessibility, in partnership with Compliance and Pharmacy Operations Manages third-party payment and checkout integrations, evaluating new payment methods and providers against patient and program needs Instruments and tests changes, including A/B tests, to improve checkout and portal outcomes, in partnership with the product managers who own journeys, communications, and persistence Prioritizes initiatives and makes clear trade-off decisions aligned with business goals and engineering capacity, keeps plans, statuses, and capacity visible, and flags risks early Promotes AI-native product development practices in discovery, tooling, and delivery Qualifications Education Bachelor's degree in business, technology, engineering, or related field (or equivalent professional experience) (Required) MBA or advanced degree in a relevant discipline (Preferred) Product management training or certification (Preferred) Licensure/Certification: None Experience: 4+ years of product management experience (Required) Experience building product features that serve multiple customers or programs, such as white-label, multi-tenant, or platform capabilities (Required) Experience with checkout, payments, ordering, or customer portal experiences (Required) Experience delivering measurable business outcomes through product initiatives (Required) Healthcare technology, digital pharmacy, or regulated e-commerce experience (Preferred) Experience deciding which individual customer requests to generalize into product features (Preferred) Experience with HIPAA, accessibility standards, or other compliance requirements for customer-facing products (Preferred) Experience with payment provider integrations (Preferred) Experience implementing AI-enabled product workflows (Preferred) Knowledge, Skills, and Abilities: Knowledge of platform and systems product development, including APIs and integrations (Required) Knowledge of product management frameworks, roadmap planning, and product lifecycle management (Required) Knowledge of experimentation and data-informed product decision-making (Required) Product strategy development skills (Required) Product prioritization and trade-off decision-making skills (Required) Cross-functional leadership and stakeholder alignment skills (Required) Ability to recognize patterns across client requests and decide what should scale (Required) Ability to translate strategic vision into tactical execution (Required) Ability to communicate product decisions and trade-offs clearly (Required) Ability to operate effectively in fast-paced, ambiguous environments (Required) Knowledge of digital pharmacy operations and healthcare compliance and regulatory environments (Preferred) Platform product architecture thinking skills (Preferred) Ability to navigate complex healthcare systems and terminology (Preferred) Work Environment: Location: Remote Schedule : 8:00 A.M. to 5:00 P.M. Monday through Friday with night and weekend hours on occasion as determined by the needs of the business and travel as needed. Regular meetings with Patient Experience design and engineering, client success and program teams, Pharmacy Operations, Compliance, Customer Support, and Data & Insights. This role will also have meetings with external payment and technology partners and client manufacturing representatives. Key Essential Functions Must be able to remain in a stationary position for extended periods while writing or reviewing documentation Must be able to work on a computer for the entire shift Must be able",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "c2133aeb8bd6fe66",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 86,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, mba, patient experience",
-   "manager-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/gifthealth-inc/jobs/product-manager-ai-and-personalization-patient-experience",
-  "title": "Product Manager, AI and Personalization (Patient Experience)",
-  "company": "Gifthealth Inc",
-  "url": "https://himalayas.app/companies/gifthealth-inc/jobs/product-manager-ai-and-personalization-patient-experience",
-  "apply_url": "https://himalayas.app/companies/gifthealth-inc/jobs/product-manager-ai-and-personalization-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "manager",
-  "salary_min": 114000,
-  "salary_max": 150000,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-12-04T00:05:49+00:00",
-  "closes_at": "2027-02-02T00:05:49+00:00",
-  "description": "Product Manager, AI and Personalization (Patient Experience) About Us At Gifthealth, we're revolutionizing the way people experience healthcare by simplifying the process of managing prescriptions and health services. Our mission is to provide a seamless, personalized, and efficient healthcare experience for all our customers. We're a dynamic, innovative, and customer-centric company dedicated to making a positive impact on people's lives. Position Summary We are seeking a Product Manager, AI and Personalization to own how Gifthealth uses data and machine learning to make every patient's prescription journey feel personal, so patients start sooner and stay on treatment longer. This position plays a key role in supporting the Patient Experience department and reports to the Director of Product, Patient Experience, ensuring alignment with organizational goals, operational excellence, and compliance standards. This role owns the product strategy and roadmap for our predictive models that decide who to reach, when, and how, and the machine learning platform behind them. It also leads discovery and delivery for new agentic AI and personalization opportunities across the patient experience, including patient check-ins and dose-aware refill guidance. The ideal candidate can connect model performance to patient outcomes. You will be equally comfortable discussing feature pipelines and holdout design with engineers, and talking to patients about what a genuinely helpful nudge feels like. You will work alongside applied machine learning engineers, product and design partners for journeys, communications, portal, and checkout, and Pharmacy, Clinical, and Compliance teams to make sure personalization is effective, safe, and respectful of patient privacy. Key Responsibilities Owns the product strategy and roadmap for AI and personalization across the patient experience, translating company goals such as patient persistence and script-to-therapy conversion into measurable product outcomes Owns the roadmap for AI models and the machine learning platform: which models to build, in what order, and how they are evaluated, deployed, and monitored in production Partners with applied machine learning engineers to turn patient and business problems into clear model requirements, success metrics, and release criteria, and makes explicit trade-offs among accuracy, speed, cost, and explainability Decides how model outputs show up for patients, partnering with journeys, communications, portal, and checkout product managers to define who is reached, when, through which channel, and with what message Builds experimentation into everything: A/B tests, holdouts, and adaptive testing such as multi-armed bandits, so every personalized experience is measured and keeps improving Leads discovery for new personalization opportunities, including learning loops from patient-reported check-ins and dose-aware refill guidance, grounded in patient research and clinical input Defines and reports the metrics that matter, such as persistence, first-fill conversion, and scripts dispensed per month, and shares results and trade-offs clearly with leadership and, as needed, pharma partners Works with Legal, Compliance, Clinical, and Privacy to set guardrails for responsible use of AI in a regulated healthcare setting, including consent, PHI handling, bias review, and clear lines between guidance and clinical advice Prioritizes initiatives and makes clear trade-off decisions aligned with business goals and engineering capacity, and keeps plans, dates, and capacity visible to partners Promotes AI-native product development practices in discovery, tooling, and delivery Qualifications Education Bachelor's degree in business, technology, engineering, data science, or related field (or equivalent professional experience) (Required) MBA or advanced degree in a relevant discipline (Preferred) Product management training or certification (Preferred) Licensure/Certification: None Experience: 5+ years of product management experience (Required) 2+ years owning machine learning-powered product capabilities in production, such as recommendation, propensity, churn, or personalization models (Required) Experience partnering with data scientists and machine learning engineers from problem definition through production monitoring (Required) Experience designing and interpreting experiments, including A/B tests and holdouts (Required) Experience delivering measurable business outcomes through product initiatives (Required) Healthcare technology, digital pharmacy, or patient engagement experience (Preferred) Experience improving customer or patient retention, adherence, or lifecycle engagement (Preferred) Experience building with large language models or agentic workflows (Preferred) Experience working in regulated environments, such as HIPAA (Preferred) Knowledge, Skills, and Abilities: Knowledge of the machine learning product lifecycle, including data, features, training, evaluation, deployment, and monitoring (Required) Knowledge of experimentation and applied statistics (Required) SQL and data analysis skills (Required) Product strategy development skills (Required) Product prioritization and trade-off decision-making skills (Required) Cross-functional leadership and stakeholder alignment skills (Required) Ability to explain technical trade-offs clearly to non-technical audiences (Required) Ability to translate strategic vision into tactical execution (Required) Ability to operate effectively in fast-paced, ambiguous environments (Required) Knowledge of healthcare privacy and compliance environments (Preferred) Knowledge of patient adherence and behavior change (Preferred) Skills in AI-assisted product discovery and development workflows (Preferred) Platform product architecture thinking skills (Preferred) Ability to navigate complex healthcare systems and terminology (Preferred) Work Environment: Location: Remote Schedule: Full-time; 8:00 A.M. to 5",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "0a4497712668a0c6",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 86,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, mba, patient experience",
-   "manager-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -655,7 +525,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -699,50 +569,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/collectly/jobs/product-manager-patient-experience-usa-based",
-  "title": "Product Manager - Patient Experience (USA-based)",
-  "company": "Collectly",
-  "url": "https://himalayas.app/companies/collectly/jobs/product-manager-patient-experience-usa-based",
-  "apply_url": "https://himalayas.app/companies/collectly/jobs/product-manager-patient-experience-usa-based?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "manager",
-  "salary_min": 160000,
-  "salary_max": 210000,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:41:33+00:00",
-  "closes_at": "2027-01-15T08:08:18+00:00",
-  "description": "About Collectly Collectly is a fast-growing healthcare technology company transforming revenue cycle management (RCM) through AI-driven automation. Millions of patients navigate inefficient billing systems every day, while providers face delayed payments, rising administrative burden, and operational complexity. Collectly applies artificial intelligence to automate workflows, accelerate cash flow, and modernize the patient financial experience; enabling healthcare organizations to operate more efficiently and focus on delivering care. There could not be a hotter space to play in. Healthcare is a $4.9T industry and is adopting AI technology at 2.2x the rate of the rest of the economy. RCM is at the heart of this transformation as it has a clear and demonstrable ROI to our customers. The Opportunity Every patient who receives a medical bill has questions: what is this charge, will my insurance cover it, can I pay it in parts, why is it different from last time. How those questions get answered decides whether the patient pays, calls back, or gives up. Collectly 's AI agent, Billie, answers those questions today across chat, SMS, and voice for hundreds of medical practices nationwide. We are looking for a Product Manager to own the patient experience around it: what Billie handles, how she interacts with clinic staff, how we reach patients proactively, and how we prove to our customers that it works. This is a hands-on product ownership role at a small, fast-moving product team. Some of the work is taking a product area from 1 to 10, where the problem is still being discovered with customers. Some of it is taking an area from 10 to 100, where something that works for one customer has to work for every customer without being rebuilt each time. You will work directly with founders, customers, engineering, data, and the implementation teams, and you will see what you decide in production within weeks. Key Responsibilities - Lead product discovery with customers \u2014 billing leaders, support managers, front-desk staff \u2014 and turn what you learn into a prioritized roadmap for patient experience. - Own the patient experience end to end: define the set of patient situations that decide whether the experience is good \u2014 the questions patients ask, the hand-offs to staff, the dead ends \u2014 and work with engineering to make the product handle each one well. - Design proactive patient outreach \u2014 who is contacted, on which channel, when, with what message \u2014 and measure the effect on patient satisfaction and on revenue collected. - Define and own the metrics for the patient-facing product \u2014 escalation rate, self-service rate, patient satisfaction, payment outcomes \u2014 and use them to decide what gets built next. - Analyze product performance directly: query the data warehouse, read real patient conversations, find where the agent falls short and why. - Prototype with AI tools before specifying: build the mock, the script, or the analysis that settles the question. - Partner with engineering on agent behavior, prompts, EHR and practice-management integrations, and where human-in-the-loop belongs. - Scale what works across the customer base: turn one-off configurations into features every practice gets, instead of rebuilding per customer. - Lead technical customer projects: launch new customers and new capabilities with implementation and customer success, and own the first weeks after go-live. - Keep the customer-facing material current for pre-service and patient support: case studies with real numbers, working demos, and sales playbooks. What Success Looks Like Within the first 6 months, you will: - Define a set of cases that determine a great patient experience and work with engineering teams to optimize the product to fit those cases - Design proactive patient outreach flows and evaluate how they impact patient satisfaction and patient revenue - Decide how to increase resolution rates for Collectly patient support and which products to build to resolve those requests - Update case studies, demos and sales playbooks for Collectly pre-service and patient support products Qualifications Required - Experience in US healthcare (must-have!): RCM, eligibility, claims, payments, payer-provider workflows - 3+ years of product management experience in technical B2B products, with full ownership of what gets built and why - A track record of quantified business outcomes: revenue, cost reduction, conversion, automation rate, or efficiency - Direct customer-facing experience with B2B customers; enterprise experience preferred - Experience launching new products, not only features within existing ones - Hands-on with AI tools: able to build prototypes and run analyses with Claude or similar - Strong analytical skills; comfortable writing code and SQL with AI while doing your own analysis - Ability to fly to San Francisco for an onsite interview with the team (at our costs) Core Competencies - Customer discovery - Product ownership and decision-making - Data-driven decision making - Analytical depth and curiosity - Leading technical customer projects - Hands-on mindset Preferred - A previous role in engineering, data science, or analytics - Startup or small-product-team background; founder or early-stage experience - Experience working on AI/ML products Why You\u2019ll Love It Here Unlimited PTO: We believe in work-life balance and encourage you to recharge when you need it. Comprehensive Health Coverage: Fully paid medical, dental, and vision insurance for you and your dependents, because your well-being matters to us. Equity Opportunities: Share in our success with stock options - your hard work will drive our growth. Retirement Planning Made Easy: Enjoy a 401(k) with a generous company match to secure your future. Student Loan Support: We help lighten the load with contributions toward your student loans. Compensation Range: 160-210k/year Collectly is a tech-enabled patient billing platform that works as an add-on for your EH",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "7edecd39440f132d",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 86,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions claims, patient experience, payer",
-   "manager-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -785,7 +612,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -830,7 +657,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -873,7 +700,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -916,7 +743,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -961,7 +788,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1005,7 +832,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1051,7 +878,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1094,7 +921,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1138,7 +965,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -1180,7 +1007,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1223,7 +1050,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1267,50 +1094,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/centene-corporation/jobs/sr-product-owner-ltss-and-duals",
-  "title": "Sr. Product Owner, LTSS and Duals",
-  "company": "Centene Corporation",
-  "url": "https://himalayas.app/companies/centene-corporation/jobs/sr-product-owner-ltss-and-duals",
-  "apply_url": "https://himalayas.app/companies/centene-corporation/jobs/sr-product-owner-ltss-and-duals?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "senior",
-  "salary_min": 107700,
-  "salary_max": 199300,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-12-04T03:18:48+00:00",
-  "closes_at": "2027-02-02T03:18:47+00:00",
-  "description": "Position Purpose: Responsible for supporting the planning, development, and delivery of Care Management solutions within an assigned product or product area. Represents customer and business needs by translating product strategy into requirements, priorities, and actionable work. Analyze moderately complex business objectives and engage closely with stakeholder to define product requirements and ensure implementation of product vision. Own the end-to-end product strategy from concept to production. Key Details: Must be authorized to work in the U.S. without the need for employment-based visa sponsorship now or in the future. Sponsorship and future sponsorship are not available for this opportunity, including employment-based visa types H-1B, L-1, O-1, H-1B1, F-1, J-1, OPT, or CPT. Remote nationwide Is available for this opportunity. Research and analyze complex business system issues and develop recommendations to improve processes. Lead meetings to surface issues, identify fixes, and advance projects continuously communicating product objectives. Build a backlog of product features ensuring all items are clearly described, estimated and prioritized. Collaborate with technical teams to build modular and reusable solutions. Simulate and test process systems improvements considering usability and industry standards. Approve each feature and continuously communicate with technical and business teams to ensure adherence to product vision and to proactively evaluate risks. Drive sprint and release plans and communicate changes to business teams. Education/Experience: Bachelor\u2019s degree in Business Administration, Information Technology, or related field; or equivalent experience in lieu of degree. 5+ years of product management experience or equivalent work experience. Deep knowledge of specified product domain and industry trends. Knowledge of Information Technology. Product Owner, Scrum Master, or Agile Coach experience preferred. By applying to this requisition, you acknowledge and understand that you may be considered for other job opportunities for which Centene believes you may be qualified. Pay Range: $107,700.00 - $199,300.00 per year At Centene, we connect people to the care they need to live healthier lives \u2014 and the work you do here makes that impact real every day. You\u2019ll take on meaningful challenges that directly support individuals, families, and communities, building your skills while making healthcare more accessible and effective. It\u2019s work with a purpose you can see, backed by a team committed to improving lives well beyond the workday. Centene offers a comprehensive benefits package including: competitive pay, health insurance, 401K and stock purchase plans, tuition reimbursement, paid time off plus holidays, and a flexible approach to work with remote, hybrid, field or office work schedules. Actual pay will be adjusted based on an individual's skills, experience, education, and other job-related factors permitted by law, including full-time or part-time status. Total compensation may also include additional forms of incentives. Benefits may be subject to program eligibility. Centene is an equal opportunity employer that is committed to diversity, and values the ways in which we are different. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or other characteristic protected by applicable law. Qualified applicants with arrest or conviction records will be considered in accordance with the LA County Ordinance and the California Fair Chance Act Originally posted on Himalayas",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "ec961f8bef5d5385",
-  "lanes": {
-   "medicaid": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 83,
-  "fit_reasons": [
-   "Medicaid & managed care",
-   "mentions disabilit, ltss",
-   "senior-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1357,7 +1141,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1399,7 +1183,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1442,7 +1226,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1485,7 +1269,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1528,7 +1312,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1574,7 +1358,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1619,7 +1403,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1665,7 +1449,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1708,7 +1492,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1751,7 +1535,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1796,7 +1580,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1840,52 +1624,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/senior-product-manager-patient-experience",
-  "title": "Senior Product Manager, Patient Experience",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/senior-product-manager-patient-experience",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/senior-product-manager-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "manager",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:47:47+00:00",
-  "closes_at": "2027-01-11T07:09:36+00:00",
-  "description": "About Bask Health Bask Health is building the infrastructure behind the next generation of direct-to-consumer telehealth businesses. Our SaaS platform gives entrepreneurs and healthcare businesses the technology and tools to launch, manage, and scale their own telehealth brands. We're an entrepreneurial, product-focused team that values ownership, speed, and exceptional execution. We operate with small teams, high expectations, and a strong emphasis on building great products. At Bask, you'll work closely with engineers, designers, and customers, take features from idea to launch, and contribute directly to the products and business we're building. About the Role We're looking for a Senior Product Manager, Patient Experience to lead the strategy, development, and continuous improvement of Bask's patient-facing platform. You'll own the experiences patients interact with throughout their care journey, including the patient portal, messaging, treatment status, medication refills, and renewals. This is a technical, hands-on product management role requiring strong product judgment, an understanding of complex software systems, and the ability to work closely with engineering and design teams. You'll be responsible for identifying problems, defining solutions, prioritizing initiatives, and delivering products that improve the patient experience while supporting Bask's merchants and healthcare operations. What You'll Do Own the product strategy, roadmap, and execution for Bask's patient-facing platform. Lead improvements to the patient portal, messaging, treatment status, medication refills, and renewals. Identify friction points in patient workflows and develop solutions that improve usability, engagement, and retention. Work directly with engineers and designers to define requirements, evaluate technical tradeoffs, and ship high-quality features. Translate customer feedback, user research, and business needs into clear product requirements and priorities. Collaborate with clinical, pharmacy, and operations teams to ensure patient-facing experiences work seamlessly with underlying workflows. Define and track key product metrics, including engagement, feature adoption, task completion, and retention. Lead product discovery, experimentation, development, launch, and post-launch iteration. Balance short-term improvements with long-term platform scalability and reliability. Identify opportunities to simplify complex workflows through automation and thoughtful product design. Communicate product priorities, decisions, and progress clearly across engineering, design, and business teams. Take end-to-end ownership of product outcomes rather than simply managing feature delivery. Requirements 5+ years of professional product management experience building and shipping software products. Proven experience owning a product or major product area from discovery through launch and iteration. Strong technical understanding of software development, APIs, integrations, and modern application architecture. Experience working directly with software engineers to define requirements and make technical tradeoffs. Experience building consumer-facing applications, SaaS platforms, or products involving complex user workflows. Strong product discovery, prioritization, and roadmap management skills. Ability to use quantitative data and qualitative feedback to evaluate product performance and guide decisions. Experience collaborating across engineering, design, operations, and business teams. Excellent written and verbal communication skills. Demonstrated ability to work independently, manage ambiguity, and deliver measurable product improvements. Nice to Have Experience with telehealth, digital health, patient portals, or healthcare software. Familiarity with patient engagement, treatment tracking, medication refills, or recurring healthcare services. Previous software engineering experience, hands-on coding experience, or a Computer Science background. Experience with subscription-based products, e-commerce, or direct-to-consumer platforms. Familiarity with healthcare privacy, security, and regulatory considerations. Experience working at an early-stage or high-growth technology company. Originally posted on Himalayas",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "875795e54b84c06a",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 81,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, patient experience, qualitative",
-   "manager-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1931,7 +1670,7 @@
    "jobicy"
   ],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -1974,7 +1713,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2017,7 +1756,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -2060,7 +1799,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2107,7 +1846,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2150,7 +1889,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -2194,7 +1933,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2237,7 +1976,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2281,7 +2020,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2327,7 +2066,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2373,7 +2112,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2419,7 +2158,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2466,7 +2205,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2509,7 +2248,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2552,7 +2291,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2596,7 +2335,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2639,7 +2378,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -2681,7 +2420,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -2724,7 +2463,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2767,7 +2506,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2810,7 +2549,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2852,7 +2591,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -2894,7 +2633,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2937,7 +2676,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -2980,7 +2719,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3023,7 +2762,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3066,7 +2805,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3109,7 +2848,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3152,7 +2891,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3195,7 +2934,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3238,7 +2977,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3281,7 +3020,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3324,7 +3063,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3368,7 +3107,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3411,7 +3150,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3454,7 +3193,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3497,7 +3236,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3540,7 +3279,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3586,7 +3325,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3628,7 +3367,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3672,52 +3411,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/product-manager-patient-experience",
-  "title": "Product Manager, Patient Experience",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/product-manager-patient-experience",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/product-manager-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "manager",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:47:47+00:00",
-  "closes_at": "2027-01-11T14:18:55+00:00",
-  "description": "About Bask Health Bask Health provides a full-service SaaS platform that enables doctors, entrepreneurs, and healthcare businesses to build, manage, and grow direct-to-consumer telehealth businesses. We're an entrepreneurial, product-focused team that values ownership, speed, and exceptional execution. We work in small teams, tackle complex problems, and expect everyone to take an active role in building and improving our products. About the Role We're looking for a Product Manager, Patient Experience to own and improve the patient-facing experiences that power Bask's telehealth platform. You'll work across the patient portal, messaging, treatment status, refills, and renewals. These experiences help patients access information, communicate with their care teams, and manage their ongoing treatment. This is a hands-on technical product management role focused on making complex healthcare experiences intuitive, accessible, and reliable. You'll work directly with engineering, design, and clinical operations to understand patient needs, identify problems, and ship meaningful product improvements. We're looking for someone who understands how software is built, communicates effectively with engineers, and can take ownership of product initiatives from discovery through launch and iteration. What You'll Do Own product initiatives across Bask's patient portal, messaging, treatment status, refills, and renewals. Help define and execute the product roadmap for patient-facing experiences. Work with patients, customer-facing teams, and clinical operations to understand user needs and identify opportunities for improvement. Improve how patients access treatment information, track their treatment status, and manage ongoing care. Develop intuitive workflows for patient messaging, refill requests, and treatment renewals. Partner with engineering and design teams to translate patient needs into clear product requirements and technical specifications. Identify friction points and improve usability, accessibility, and reliability across patient-facing workflows. Work with engineers to understand APIs, integrations, data flows, and technical implementation tradeoffs. Coordinate with clinical and pharmacy product teams to ensure patient-facing experiences accurately reflect underlying care and fulfillment processes. Define and monitor metrics such as patient portal adoption, feature usage, workflow completion, and patient satisfaction. Gather user feedback, review product analytics, and use findings to prioritize improvements. Lead assigned product initiatives through discovery, development, testing, launch, and iteration. Take ownership of product outcomes and continuously improve the patient experience. Requirements 2+ years of professional product management experience building and shipping software products. At least 1 year of JavaScript/TypeScript experience. At least 1 year of professional experience in an engineering role. Ability to read and write code, understand technical implementation details, and communicate effectively with engineers. Experience working on SaaS products, consumer-facing applications, or complex web-based software. Strong understanding of APIs, integrations, and modern web application development. Experience translating user needs and business requirements into clear, actionable product specifications. Strong product discovery, prioritization, and execution skills. Experience working directly with engineers, designers, and cross-functional stakeholders. Ability to use user feedback and product analytics to make informed decisions. Excellent written and verbal communication skills. Ability to manage competing priorities, work independently, and deliver high-quality products in a fast-moving environment. Nice to Have Experience with patient portals, digital health applications, or healthcare technology. Familiarity with patient messaging, treatment tracking, refill requests, or renewal workflows. Experience building consumer-facing SaaS products or self-service applications. Understanding of healthcare privacy, security, and regulatory considerations, including HIPAA. Experience improving user engagement, retention, or recurring service experiences. Familiarity with user research, usability testing, and product analytics tools. Experience building configurable SaaS platforms that support multiple businesses or organizations. Experience with telehealth, subscription-based services, or direct-to-consumer platforms. Originally posted on Himalayas",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "5621e6ca04cfb2aa",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 77,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, patient experience",
-   "manager-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3759,7 +3453,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -3802,7 +3496,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3845,7 +3539,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3890,7 +3584,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3934,7 +3628,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -3980,7 +3674,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4022,7 +3716,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4066,7 +3760,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4108,50 +3802,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/humana/jobs/medical-director-claims",
-  "title": "Medical Director - Claims",
-  "company": "Humana",
-  "url": "https://himalayas.app/companies/humana/jobs/medical-director-claims",
-  "apply_url": "https://himalayas.app/companies/humana/jobs/medical-director-claims?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "director",
-  "salary_min": 223800,
-  "salary_max": 313100,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:40:02+00:00",
-  "closes_at": "2027-01-16T14:20:04+00:00",
-  "description": "Become a part of our caring community The Medical Director relies on medical background and reviews health claims. The Medical Director work assignments involve moderately complex to complex issues where the analysis of situations or data requires an in-depth evaluation of variable factors. As a Medical Director, Claims, you\u2019ll use your clinical expertise to review complex healthcare scenarios and help ensure care and services align with nationally recognized guidelines, CMS requirements, clinical standards, and Humana policies. You\u2019ll collaborate with physicians, nurses, and internal partners to support thoughtful, consistent medical determinations and positive healthcare outcomes. Key Responsibilities Clinical Review & Medical Determinations Review moderately complex to complex clinical cases across inpatient and outpatient settings. Evaluate submitted clinical records and determine whether requested or provided services align with national clinical guidelines, CMS requirements, Humana policies, clinical standards, and applicable contracts. Apply sound clinical judgment to support accurate, consistent, and timely medical determinations. Prioritize and manage daily case review responsibilities following completion of mentored training. Physician & Clinical Collaboration Engage in peer-to-peer discussions with physicians and other healthcare professionals regarding clinical determinations. Partner with nurses, internal teams, and other Humana colleagues to support clinical and business objectives. Communicate medical decisions clearly and professionally to internal stakeholders. Navigate challenging clinical conversations using strong communication and conflict-resolution skills. Quality, Documentation & Appeals Depending on the scope of the role, responsibilities may also include: Reviewing clinical documentation and coding practices. Supporting grievance and appeals processes. Evaluating outpatient services, procedures, equipment, and other medical necessity requests. Providing clinical expertise to help ensure consistent interpretation and application of medical policies. Supporting Humana \u2019s Healthcare Strategy Build collaborative relationships across clinical and business teams. Develop a strong understanding of Humana processes, policies, and clinical programs. Support organizational priorities related to value-based care, population health, disease management, and care management. Serve as a clinical resource to help advance quality, consistency, and member-focused decision-making. Use your skills to make an impact Required Qualifications MD or DO degree You have 5+ years of direct clinical patient care experience post residency or fellowship . This experience includes time in an inpatient and or outpatient environment and care of a Medicare type population, such as the disabled or those over 65 years of age. Current and ongoing Board Certification an approved ABMS or AOA Medical Specialty You have a current and unrestricted license in at least one jurisdiction and are willing to obtain additional licenses . No current sanction from Federal or State Governmental organizations, and able to pass credentialing requirements. Evidence of analytic and interpretation skills, with prior experience participating in teams focusing on quality management, utilization management, case management, discharge planning and home health or post-acute services such as inpatient rehabilitation. Knowledge of the managed care industry including Medicare Advantage, Managed Medicaid and Commercial products, or other medical management organizations, hospitals/ Integrated Delivery Systems, health insurance, other healthcare providers, clinical group practice management. Utilization management experience in a medical management review organization, such as Medicare Advantage, Managed Medicaid, or Commercial health insurance. Experience with national guidelines such as MCG\u00ae or InterQual Preferred Internal Medicine, Family Practice, Geriatrics, Hospitalist, and Emergency Medicine clinical specialists Multiple licenses Experience with Medicare Advantage, Medicaid Claims medical reviews Additional Information You will report to the Lead Medical Director, depending on the line of business. The Medical Director conducts Utilization Management of the care received by members in an assigned market, member population, or condition type. May also contribute to dispute and appeals reviews. You may participate on project teams or organizational committees. This is a remote position. Work at Home Requirements: To ensure Home or Hybrid Home/Office employees\u2019 ability to work effectively, the self-provided internet service of Home or Hybrid Home/Office employees must meet the following criteria: At minimum, a download speed of 25 Mbps and an upload speed of 10 Mbps is required; wireless, wired cable or DSL connection is suggested. In certain roles, the minimum recommended internet speed required by Humana may not be sufficient for business needs. Humana reserves the right to require associates to upgrade their internet service if necessary. Work from a dedicated space lacking ongoing interruptions to protect member PHI / HIPAA information.Travel: While this is a remote position, occasional travel to Humana 's offices for training or meetings may be required. Scheduled Weekly Hours 40 Pay Range The compensation range below reflects a good faith estimate of starting base pay for full time (40 hours per week) employment at the time of posting. The pay range may be higher or lower based on geographic location and individual pay will vary based on demonstrated job related skills, knowledge, experience, education, certifications, etc.$223,800 - $313,100 per yearThis job is eligible for a bonus incentive plan. This incentive opportunity is based upon company and/or individual performance. Description of Benefits Humana , Inc. and its affiliated subsidiaries (collectively, \u201c Humana \u201d) offers competitive benefits that support whole",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "d7f960e1deff8462",
-  "lanes": {
-   "medicaid": 0.5,
-   "payer-ops": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 75,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions claims, medicaid",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4194,54 +3845,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/sharecare/jobs/medical-director-population-health-clinical-governance-remote",
-  "title": "Medical Director, Population Health & Clinical Governance - Remote",
-  "company": "Sharecare",
-  "url": "https://himalayas.app/companies/sharecare/jobs/medical-director-population-health-clinical-governance-remote",
-  "apply_url": "https://himalayas.app/companies/sharecare/jobs/medical-director-population-health-clinical-governance-remote?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "director",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-12-01T16:53:10+00:00",
-  "closes_at": "2027-01-30T16:53:10+00:00",
-  "description": "Job Description: Sharecare is a digital healthcare company that delivers software and tech-enabled services to stakeholders across the healthcare ecosystem to help improve care quality, drive better outcomes, and lower costs. Through its data-driven AI insights, evidence-based resources, and comprehensive platform \u2013 including benefits navigation, care management, home care resources, health information management, and more \u2013 Sharecare helps people easily and efficiently manage their healthcare and improve their well-being. Across its three business channels, Sharecare enables health plan sponsors, health systems and physician practices, and leading pharmaceutical brands to drive personalized and value-based care at scale. To learn more, visit . Job Summary: The Medical Director of Population Health and Clinical Governance is a physician leader responsible for clinical integrity, quality oversight, accreditation alignment, and evidence-based standards across Sharecare \u2019s population health and care management programs. Reporting to the SVP Clinical Outcomes, this role ensures that clinical programs, coaching models, decision support tools, and member facing clinical content are clinically sound, compliant with national standards, and aligned with accreditation requirements. The Medical Director serves as the designated senior clinical reviewer for processes and protocols where physician oversight is required, and partners closely with Quality, Informatics, Product, Operations, and Client teams to embed clinical rigor across program design and execution. This is a hands-on physician leadership role focused on clinical governance and population health program oversight, not enterprise-wide medical strategy or direct patient panel care. Essential Job Functions: Clinical Governance & Accreditation Oversight Serve as physician leader responsible for clinical review and approval of population health program processes where senior clinical sign off is required Support organizational readiness for NCQA and other accreditation standards by ensuring clinical workflows, protocols, and documentation meet requirements Participate in audits, quality reviews, and corrective action planning as needed Support integration of health equity and quality performance standards into care models Population Health Program Integrity Provide clinical oversight for chronic condition management, preventive care, and high risk population programs Ensure clinical standards and documentation practices are consistently applied across programs Support clinical integrity of diabetes prevention, weight management, and other evidence based population health initiatives Evidence Based Clinical Content Provide physician review and guidance for clinical content used by nurses, coaches, and care teams Ensure member facing and clinician facing materials align with current national guidelines and preventive care recommendations Support standardization of clinical approaches to reduce variability and strengthen fidelity to best practices Clinical Informatics & Decision Support Partner with Clinical and Pharmacy Informatics teams to ensure clinical appropriateness of code sets, rules logic, and decision support tools Provide physician input into clinical data elements, documentation standards, and reporting logic Cross Functional Clinical Leadership Serve as the physician voice in collaboration with Product, Data Science, Quality, and Operations teams Ensure clinical input is incorporated early in program design, product enhancements, and member communication strategies Help reduce compliance risk and downstream rework by embedding clinical oversight upstream Client & Market Support Participate in selected client discussions where physician oversight or credibility is required Support RFPs and proposals with clinical input as needed Success in this role is demonstrated by: Strong performance on accreditation and quality standards with reduced compliance risk Evidence based, standardized clinical protocols and content across programs Timely and effective physician review of processes requiring senior clinical approval Early and consistent integration of clinical input into product and program design Positive feedback from internal teams on clarity and usability of clinical guidance Specific Skills/ Attributes: Strong understanding of population health, preventive care, and value based care models Experience applying evidence based medicine in care management or non bedside clinical programs Comfortable working in cross functional, data driven environments Collaborative and practical physician leader with strong communication skills High emotional intelligence and ability to balance clinical rigor with operational realities Qualifications: MD or DO degree from an accredited institution Board certification in Internal Medicine, Family Medicine, or Geriatrics Active, unrestricted U.S. medical license Minimum 5 years of post residency clinical experience 2\u20134 years of experience in population health, care management, health plan, ACO, CIN, or value based care environment Experience supporting NCQA aligned programs or quality performance initiatives preferred Experience working with interdisciplinary care management or coaching teams preferred Exposure to clinical informatics or digital health tools preferred Experience with Medicare Advantage or Medicaid populations preferred Sharecare and its subsidiaries are Equal Opportunity Employers and E-Verify users. Qualified applicants will receive consideration for employment without regard to race, color, sex, national origin, sexual orientation, gender identity, religion, age, equal pay, disability, genetic information, protected veteran status, or other status protected under applicable law. Originally posted on Himalayas",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "2335d5a78324f8b8",
-  "lanes": {
-   "payer-ops": 0.5,
-   "health-data": 0.5,
-   "quality": 0.5,
-   "public-health": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 74,
-  "fit_reasons": [
-   "Public health, literacy & equity",
-   "mentions disabilit, health equity, health plan, medicaid",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4285,7 +3889,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4328,7 +3932,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -4372,7 +3976,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4416,7 +4020,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4460,7 +4064,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4503,7 +4107,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4545,7 +4149,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4588,7 +4192,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4631,7 +4235,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4675,7 +4279,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4718,7 +4322,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4762,7 +4366,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4806,7 +4410,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4851,7 +4455,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4896,7 +4500,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -4940,97 +4544,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/senior-product-designer-patient-experience",
-  "title": "Senior Product Designer, Patient Experience",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/senior-product-designer-patient-experience",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/senior-product-designer-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "senior",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:40:56+00:00",
-  "closes_at": "2027-01-14T23:07:21+00:00",
-  "description": "About Bask Health Bask Health is a software platform that enables entrepreneurs, doctors, and healthcare businesses to launch, manage, and grow direct-to-consumer telehealth businesses. Our platform brings together patient experiences, clinical workflows, pharmacy operations, and commerce tools in one place. We're an entrepreneurial, product-focused engineering team that values ownership, technical excellence, and building software that solves real problems. Engineers work closely with product teams and company leadership, take features from idea to production, and have a direct role in shaping the platform. Engineering at Bask is AI-first and builder-led. We use tools like Cursor and Claude Code throughout development while maintaining high standards for reliability, testing, and software quality. About the Role We're looking for a Senior Product Designer, Patient Experience to help shape the patient-facing experiences that power direct-to-consumer telehealth businesses built on Bask Health . Bask Health brings together patient onboarding, intake questionnaires, checkout, clinical workflows, pharmacy coordination, and ongoing patient experiences in one platform. We're looking for a designer who can make these complex processes feel simple, intuitive, and trustworthy for the people using them. In this role, you'll take ownership of designing patient-facing digital experiences, from the moment someone begins a questionnaire through checkout, account management, treatment status, messaging, and ongoing interactions with their telehealth provider. You'll work closely with product managers, engineers, and cross-functional teams to understand patient needs, identify friction in existing workflows, and design solutions that improve usability, clarity, and completion rates. This is a hands-on senior individual contributor role. You'll be responsible for the entire design process, including discovery, user flows, wireframes, prototypes, high-fidelity designs, design specifications, and collaboration during engineering implementation. A major part of your work will involve simplifying complicated experiences. Patients may need to complete detailed questionnaires, provide sensitive information, review important instructions, or navigate multiple steps before reaching their intended outcome. You'll design these interactions to be clear, accessible, and easy to complete. You'll also help establish consistent design patterns across patient-facing applications. As Bask continues developing new capabilities, you'll contribute to the design system, improve existing components, and ensure that experiences remain cohesive across different merchant storefronts and patient journeys. Because our platform supports healthcare-related workflows, thoughtful design matters. You'll need to consider accessibility, privacy, clear communication, and appropriate clinical boundaries while creating experiences that patients can understand and use confidently. You'll collaborate with researchers, content designers, and product stakeholders to validate design decisions through usability testing, customer feedback, and product data. You'll be expected to explain your decisions, challenge assumptions, and continuously improve the experiences you design. We're looking for someone who enjoys solving complex product problems, takes ownership of their work, and can turn complicated requirements into polished, practical digital experiences. What You'll Do Lead end-to-end design for patient-facing experiences across Bask Health 's platform. Design intuitive patient onboarding and registration experiences. Create clear, accessible, and user-friendly intake questionnaires. Improve multi-step patient flows, including navigation, progress indicators, and completion states. Design patient-facing checkout and payment experiences. Improve how patients review and confirm information before completing important actions. Design patient account and profile management experiences. Create interfaces for patient messaging and communication workflows. Design treatment status and order status experiences using approved operational information. Improve patient refill and renewal workflows in collaboration with product and operational teams. Create clear interfaces for consent, acknowledgments, and required patient information. Design responsive experiences that work across desktop, tablet, and mobile devices. Develop user journeys, information architecture, and detailed interaction flows. Create wireframes, high-fidelity mockups, and interactive prototypes in Figma. Simplify complex healthcare-related workflows without removing necessary information or safeguards. Identify friction points in patient journeys and recommend improvements. Collaborate with product managers to define requirements and prioritize design opportunities. Partner with frontend engineers to ensure designs are implemented accurately. Work with researchers to understand patient needs, behaviors, and usability challenges. Conduct or participate in usability testing and design validation. Use product analytics, feedback, and testing results to guide design improvements. Improve form design, field validation, error messages, and recovery experiences. Develop reusable UI patterns for questionnaires, checkout, and patient account workflows. Contribute to Bask Health 's design system and maintain visual consistency across applications. Apply accessibility principles throughout the design process. Create detailed design specifications and documentation for engineering teams. Present design concepts, explain tradeoffs, and incorporate feedback from stakeholders. Own complex patient experience design projects from discovery through launch and ongoing iteration. Requirements 5+ years of professional experience in product design, UX design, interaction design, or a closely related field. Strong portfolio demonstrating end-to-end ownership of digital product design projects. Experience de",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "1c7dc9f76c9200bf",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 72,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, patient experience",
-   "senior-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/senior-frontend-engineer-patient-experience-intakes",
-  "title": "Senior Frontend Engineer, Patient Experience & Intakes",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/senior-frontend-engineer-patient-experience-intakes",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/senior-frontend-engineer-patient-experience-intakes?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "senior",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:40:56+00:00",
-  "closes_at": "2027-01-14T20:43:44+00:00",
-  "description": "About Bask Health Bask Health is a software platform that enables entrepreneurs, doctors, and healthcare businesses to launch, manage, and grow direct-to-consumer telehealth businesses. Our platform brings together patient experiences, clinical workflows, pharmacy operations, and commerce tools in one place. We're an entrepreneurial, product-focused engineering team that values ownership, technical excellence, and building software that solves real problems. Engineers work closely with product teams and company leadership, take features from idea to production, and have a direct role in shaping the platform. Engineering at Bask is AI-first and builder-led. We use tools like Cursor and Claude Code throughout development while maintaining high standards for reliability, testing, and software quality. About the Role We're looking for a Senior Frontend Engineer to help build and improve the patient-facing experiences that power Bask Health . You'll work on the interfaces patients use to complete questionnaires, navigate intake processes, determine eligibility, complete checkout, and manage aspects of their care. This is a hands-on engineering role for someone who enjoys building intuitive web applications, solving complex frontend challenges, and creating reliable experiences for users completing important healthcare-related tasks. You'll collaborate with product managers, designers, backend engineers, and other stakeholders to develop and improve patient-facing workflows from initial concept through production. We're looking for someone who combines strong frontend engineering skills with thoughtful product judgment, attention to usability, and the ability to take ownership of complex features. What You'll Do Design, develop, and maintain patient-facing web applications using React, Next.js, and TypeScript. Build intuitive questionnaire and patient intake experiences. Develop dynamic, multi-step forms with conditional logic and validation. Improve patient onboarding and account creation workflows. Build and refine eligibility and consent interfaces. Develop responsive checkout experiences that connect with backend services. Contribute to patient portal features, including treatment status, messaging, and account management. Improve interfaces supporting refills, renewals, and ongoing patient interactions. Develop reusable components for patient-facing applications. Build accessible interfaces that work across desktop and mobile devices. Collaborate with designers to translate product designs into production-ready experiences. Work with backend engineers to integrate APIs and application data. Improve frontend state management and application architecture. Optimize application performance, responsiveness, and loading behavior. Identify and reduce friction in patient intake and checkout workflows. Implement clear error handling, form feedback, and recovery experiences. Help ensure reliable handling of sensitive patient information. Contribute to frontend security and privacy-conscious application design. Write automated tests for complex user flows and frontend components. Investigate and resolve production bugs affecting patient experiences. Participate in technical planning and frontend architecture decisions. Establish and improve reusable engineering patterns and code quality standards. Mentor other engineers through code reviews and technical collaboration. Use AI-assisted development tools while maintaining strong engineering quality standards. Take ownership of major frontend features through development, deployment, and iteration. Requirements 5+ years of professional software engineering experience, with substantial frontend development experience. Strong hands-on experience building production web applications using React. Professional experience with TypeScript and JavaScript. Experience with Next.js or comparable React-based application frameworks. Strong understanding of HTML, CSS, and responsive web design. Experience building complex, interactive user interfaces. Experience developing forms, validation logic, and multi-step application workflows. Strong understanding of frontend architecture, component design, and state management. Experience integrating frontend applications with backend APIs. Familiarity with authentication, authorization, and secure application development. Understanding of accessibility standards and inclusive interface design. Experience optimizing frontend performance and user experience. Ability to debug complex frontend issues and troubleshoot production problems. Experience writing automated tests for frontend applications. Familiarity with browser compatibility and cross-device testing. Experience developing reusable components and shared UI patterns. Strong understanding of modern frontend development tooling. Experience collaborating closely with product managers and designers. Ability to translate complex requirements into intuitive user experiences. Strong problem-solving skills and attention to detail. Ability to make technical decisions and take ownership of complex frontend features. Experience reviewing code and providing constructive technical feedback. Strong written and verbal communication skills. Ability to work independently and collaboratively in a remote engineering environment. Nice to Have Experience building healthcare, telehealth, or patient-facing software. Experience developing dynamic questionnaires or configurable form builders. Familiarity with patient onboarding, eligibility, or consent workflows. Experience with checkout flows, payments, or conversion optimization. Experience building patient portals or account management applications. Understanding of HIPAA-related privacy and security considerations. Familiarity with React Hook Form, Zod, or similar form-validation tools. Experience with frontend analytics and user behavior tracking. Experience conducting A/B tests or optimizing conversion funnels. Familiarity with design ",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "633b36a7c2a40734",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 72,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, patient experience",
-   "senior-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -5071,7 +4585,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -5113,7 +4627,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5155,7 +4669,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5200,7 +4714,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5244,7 +4758,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -5289,7 +4803,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -5334,7 +4848,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5379,7 +4893,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5424,7 +4938,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5466,7 +4980,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5513,50 +5027,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/quantum-health/jobs/medical-director-utilization-management-and-case-management",
-  "title": "Medical Director, Utilization Management and Case Management",
-  "company": "Quantum Health",
-  "url": "https://himalayas.app/companies/quantum-health/jobs/medical-director-utilization-management-and-case-management",
-  "apply_url": "https://himalayas.app/companies/quantum-health/jobs/medical-director-utilization-management-and-case-management?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "director",
-  "salary_min": 182000,
-  "salary_max": 361200,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-11-25T16:21:45+00:00",
-  "closes_at": "2027-01-24T16:21:45+00:00",
-  "description": "Who we are Founded in 1999 and headquartered in Central Ohio, we\u2019re a privately-owned, independent healthcare navigation organization. We believe that no one should have to navigate the cost and complexity of healthcare alone, and we\u2019re on a mission to make healthcare simpler and more effective for our millions of members. Our big-hearted, tech-savvy team fights to ensure that our members get the care they need, when they need it, at the most affordable cost \u2013 that\u2019s why we call ourselves Healthcare Warriors\u00ae. We\u2019re committed to building diverse and inclusive teams \u2013 more than 2,000 of us and counting \u2013 so if you\u2019re excited about this position, we encourage you to apply \u2013 even if your experience doesn\u2019t match every requirement. About the role At Quantum Health , the leader in healthcare navigation, we are committed to improving healthcare experiences, outcomes, and affordability for our members and clients. The Medical Director, Utilization Management & Case Management serves as a key clinical leader responsible for ensuring evidence-based, clinically appropriate, and member-centered healthcare decisions across utilization management, appeals, and complex case management activities. This physician partners closely with nurses, social workers, care coordinators, clinical leaders, and external providers to promote quality care, optimize resource utilization, and support members with complex medical needs. The role combines clinical expertise, data-driven decision making, collaborative leadership, and strong communication skills to achieve exceptional member outcomes and client value. Location: This position may work remotely anywhere in the United States of America with significant business travel to and from prospect/client sites and/or the Quantum Health home office in Dublin, OH. What you\u2019ll do (Essential Responsibilities) Utilization Management and Medical Necessity Review Conducts prospective, concurrent, and retrospective utilization reviews using evidence-based guidelines, including InterQual, nationally recognized clinical criteria, and client-specific medical policies. Reviews prior authorization requests and renders medical necessity determinations for services not meeting established criteria. Provides timely, well-documented approval, modification, or denial decisions in accordance with regulatory and accreditation standards. Conducts peer-to-peer discussions with treating providers regarding medical necessity determinations and alternative treatment options. Reviews inpatient admissions, continued stays, transitions of care, post-acute services, and specialty treatment requests to ensure appropriate utilization of healthcare resources. Serves as a physician resource for nurses and other clinical team members regarding escalated utilization management questions and complex clinical situations. Reviews appeals and grievance cases when not involved in the initial determination and communicates rationale for decisions clearly and professionally. Supports NCQA, URAC, ERISA, state regulatory, and client-specific compliance requirements for utilization management activities. Partners with clinical operations leadership to identify opportunities to improve consistency, turnaround times, affordability, and member outcomes. Complex Case Management, High-Cost Case Oversight, and Clinical Leadership Serves as the physician advisor for complex, catastrophic, chronic, and high-risk member cases requiring multidisciplinary care coordination. Provides clinical oversight and consultation for high-cost claimants, complex oncology cases, transplants, specialty pharmacy utilization, neonatal and pediatric intensive care cases, behavioral health cases, and other members with significant healthcare needs. Participates in multidisciplinary case conferences, safety reviews, escalation reviews, and complex case rounds to support optimal clinical outcomes and member experience. Conducts physician review of complex case management recommendations and individualized care plans for medically fragile and high-utilizing members. Collaborates with Case Managers, Care Coordinators, Behavioral Health clinicians, Pharmacists, and specialty vendors to address care gaps, barriers to treatment, and opportunities for improved outcomes. Reviews quality-of-care concerns, member safety events, potential adverse outcomes, and clinical escalations; provides recommendations to improve patient safety and care delivery. Evaluates high-cost cases and emerging utilization trends to identify opportunities for earlier intervention, improved care management strategies, and reduction of avoidable healthcare expenditures. Assists in development and implementation of clinical programs targeting chronic disease management, population health improvement, specialty condition management, and care optimization. Analyzes utilization, quality, safety, and outcome data to identify trends and opportunities for improvement for clients and members. Serves as a clinical liaison to providers, hospitals, centers of excellence, specialty vendors, and payer partners to facilitate high-quality, coordinated care delivery. Participates in Medical Director team meetings, UM and quality committees, and organizational clinical initiatives. Contributes to development and revision of medical policies, clinical guidelines, and operational workflows. Supports physician and clinical staff education related to utilization management, care management, and evidence-based medicine. Serves as a subject matter expert on healthcare delivery, clinical quality, cost containment, and member advocacy. Protects and safeguards company and member information by adhering to all privacy, security, compliance, and organizational policies. All other duties as assigned. What you\u2019ll bring (Qualifications) Education & Licensure: Hold a current, valid, and unrestricted license to practice medicine that is recognized in the relevant jurisdiction(s); ability to obtain and maintain",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "f995aa7dcfd266d3",
-  "lanes": {
-   "payer-ops": 1.0,
-   "quality": 0.5
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 71,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions payer",
-   "remote",
-   "permanent"
-  ],
-  "flags": [],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -5598,7 +5069,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -5640,7 +5111,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -5681,7 +5152,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5726,7 +5197,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5771,7 +5242,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5813,7 +5284,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5858,7 +5329,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5903,7 +5374,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5947,7 +5418,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -5991,95 +5462,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "cloverhealth:8469843",
-  "title": "Medical Director, Utilization Management (Outpatient)",
-  "company": "Clover Health",
-  "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469843",
-  "apply_url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469843",
-  "location": "Remote - USA",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "remote",
-  "employment": "unknown",
-  "seniority": "director",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-12-10T19:59:02+00:00",
-  "closes_at": "",
-  "description": "At Clover Health, we are committed to providing high-quality, affordable, and easy-to-understand healthcare plans for America\u2019s seniors. We prioritize preventive care while leveraging data and technology through the Clover Assistant, a powerful tool that helps physicians make informed health recommendations. By giving doctors a holistic view of each member\u2019s complete health history, we ensure better care at a lower cost\u2014delivering the highest value to those who need it most. The Medical Director, Utilization Management, will be responsible for evaluating requests for medical appropriateness, with a primary focus on outpatient utilization management . While this role is largely outpatient focused, the physician must be flexible and willing to support inpatient reviews and other utilization management needs as business priorities evolve. The physician will use Local and National Medicare Coverage Determinations, Milliman Care Criteria, and Clover Health\u2019s medical policies to determine medical necessity and whether an alternate treatment plan is appropriate for our members. As a Medical Director, Utilization Management, you will: Participate in and support Clover Health\u2019s Utilization Management processes. Support quality improvement initiatives for Clover members. Review Utilization Management authorization requests for medical necessity, primarily for outpatient care. Evaluate outpatient authorizations within established timelines, with flexibility to review inpatient admissions, post-acute referrals, and pharmacy requests as business needs change. Perform peer-to-peer discussions and build collaborative relationships with community and hospital providers. Provide mentoring and coaching to UM nurses to strengthen Utilization Management effectiveness. Support the ongoing development of Clover Health\u2019s clinical guidelines and policies. Maintain credentials as required for employment with Clover Health. Success in this role looks like: First 90 days: Complete required training, build familiarity with Clover\u2019s policies and UM processes, and begin independently reviewing outpatient cases. First 6 months: Consistently meet productivity and quality expectations, provide clear clinical rationales, and collaborate effectively with providers and the UM team. Long term: Sustain strong performance, contribute to process improvements and team development, and adapt to inpatient reviews and other UM responsibilities as business needs evolve. You should get in touch if: You have an MD or DO degree. You have Board Certification in Internal Medicine, Family Medicine, Emergency Medicine, or a related specialty. You have a valid, unrestricted license to practice medicine in a U.S. state. You have a minimum of five years of clinical experience. You have at least one year of experience as a Utilization Management reviewer. You have Medicare Advantage experience. You are comfortable in a largely outpatient-focused role and willing to take on inpatient reviews and other utilization management responsibilities as business needs change. You are dedicated to improving members\u2019 quality of life by providing superior, personalized, patient-centered care. You have a genuine interest in using technology to improve care and address healthcare challenges. Benefits Overview : Financial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions. Physical Well-Being : We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage. Your health matters to us, and we invest in ensuring you have access to quality healthcare. Mental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location. Professional Development : Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews. Additional Perks: Employee Stock Purchase Plan (ESPP) offering discounted equity opportunities Reimbursement for office setup expenses Monthly cell phone & internet stipend Remote-first culture, enabling collaboration with global teams Paid parental leave for all new parents And much more! About Clover: We are reinventing health insurance by combining the power of data with human empathy to keep our members healthier. We believe the healthcare system is broken, so we've created custom software and analytics to empower our clinical staff to intervene and provide personalized care to the people who need it most. We always put our members first, and our success as a team is measured by the quality of life of the people we serve. Those who work at Clover are passionate and mission-driven individuals with diverse areas of expertise, working together to solve the most complicated problem in the world: healthcare. From Clover\u2019s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one\u2019s identity. All of our employee\u2019s points of view are key to our success, and inclusion is everyone's responsibility. #LI-REMOTE Pursuant to th",
-  "attribution": "Clover Health careers",
-  "usajobs_series": "",
-  "id": "27a346ae9ec887c4",
-  "lanes": {
-   "payer-ops": 1.0,
-   "quality": 0.5
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 69,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions aging, disabilit, quality improvement",
-   "remote"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "cloverhealth:8469696",
-  "title": "Medical Director, Utilization Management (Inpatient)",
-  "company": "Clover Health",
-  "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469696",
-  "apply_url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8469696",
-  "location": "Remote - USA",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "remote",
-  "employment": "unknown",
-  "seniority": "director",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-12-10T19:53:52+00:00",
-  "closes_at": "",
-  "description": "At Clover Health, we are committed to providing high-quality, affordable, and easy-to-understand healthcare plans for America\u2019s seniors. We prioritize preventive care while leveraging data and technology through the Clover Assistant, a powerful tool that helps physicians make informed health recommendations. By giving doctors a holistic view of each member\u2019s complete health history, we ensure better care at a lower cost\u2014delivering the highest value to those who need it most. The Medical Director, Utilization Management, will be responsible for evaluating requests for medical appropriateness, with a primary focus on inpatient utilization management . While this role is largely inpatient focused, the physician must be flexible and willing to support outpatient reviews and other utilization management needs as business priorities evolve. The physician will use Local and National Medicare Coverage Determinations, Milliman Care Criteria, and Clover Health\u2019s medical policies to determine medical necessity and whether an alternate treatment plan is appropriate for our members. As a Medical Director, Utilization Management, you will: Participate in and support Clover Health\u2019s Utilization Management processes. Support quality improvement initiatives for Clover members. Review Utilization Management authorization requests for medical necessity, primarily for inpatient care. Evaluate inpatient authorizations within established timelines, with flexibility to review outpatient referrals, post-acute referrals, and pharmacy requests as business needs change. Perform peer-to-peer discussions and build collaborative relationships with community and hospital providers. Provide mentoring and coaching to UM nurses to strengthen Utilization Management effectiveness. Support the ongoing development of Clover Health\u2019s clinical guidelines and policies. Maintain credentials as required for employment with Clover Health. Success in this role looks like: First 90 days: Complete required training, build familiarity with Clover\u2019s policies and UM processes, and begin independently reviewing inpatient cases. First 6 months: Consistently meet productivity and quality expectations, provide clear clinical rationales, and collaborate effectively with providers and the UM team. Long term: Sustain strong performance, contribute to process improvements and team development, and adapt to outpatient reviews and other UM responsibilities as business needs evolve. You should get in touch if: You have an MD or DO degree. You have Board Certification in Internal Medicine, Family Medicine, Emergency Medicine, or a related specialty. You have a valid, unrestricted license to practice medicine in a U.S. state. You have a minimum of five years of clinical experience. You have at least one year of experience as a Utilization Management reviewer. You have Medicare Advantage experience. You are comfortable in a largely inpatient-focused role and willing to take on outpatient reviews and other utilization management responsibilities as business needs change. You are dedicated to improving members\u2019 quality of life by providing superior, personalized, patient-centered care. You have a genuine interest in using technology to improve care and address healthcare challenges. Benefits Overview : Financial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions. Physical Well-Being : We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage. Your health matters to us, and we invest in ensuring you have access to quality healthcare. Mental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location. Professional Development : Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews. Additional Perks: Employee Stock Purchase Plan (ESPP) offering discounted equity opportunities Reimbursement for office setup expenses Monthly cell phone & internet stipend Remote-first culture, enabling collaboration with global teams Paid parental leave for all new parents And much more! About Clover: We are reinventing health insurance by combining the power of data with human empathy to keep our members healthier. We believe the healthcare system is broken, so we've created custom software and analytics to empower our clinical staff to intervene and provide personalized care to the people who need it most. We always put our members first, and our success as a team is measured by the quality of life of the people we serve. Those who work at Clover are passionate and mission-driven individuals with diverse areas of expertise, working together to solve the most complicated problem in the world: healthcare. From Clover\u2019s inception, Diversity & Inclusion have always been key to our success. We are an Equal Opportunity Employer and our employees are people with different strengths, experiences, perspectives, opinions, and backgrounds, who share a passion for improving people's lives. Diversity not only includes race and gender identity, but also age, disability status, veteran status, sexual orientation, religion and many other parts of one\u2019s identity. All of our employee\u2019s points of view are key to our success, and inclusion is everyone's responsibility. #LI-REMOTE Pursuant to the S",
-  "attribution": "Clover Health careers",
-  "usajobs_series": "",
-  "id": "4433d97970597010",
-  "lanes": {
-   "payer-ops": 1.0,
-   "quality": 0.5
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 69,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions aging, disabilit, quality improvement",
-   "remote"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6125,7 +5508,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6170,7 +5553,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6213,50 +5596,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "oscar:8281718",
-  "title": "Senior Director, Actuarial - Risk Adjustment",
-  "company": "Oscar Health",
-  "url": "https://oscarhealth.com/careers/jobs?gh_jid=8281718",
-  "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8281718",
-  "location": "Remote",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "remote",
-  "employment": "unknown",
-  "seniority": "director",
-  "salary_min": 218592.0,
-  "salary_max": 286902.0,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-10-16T20:19:15+00:00",
-  "closes_at": "",
-  "description": "Hi, we're Oscar. We're hiring a Senior Director, Actuarial - Risk Adjustment to join our Actuarial team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. About the role: The Senior Director, Actuarial \u2013 Risk Adjustment leads Oscar's ACA risk adjustment actuarial function, with responsibility for financial reporting, forecasting, and strategic analysis. You manage a team and partners across Finance, Market P&L, Risk Adjustment Operations, Medical Economics, and Data Science to inform business strategy and financial disclosures. You will translate risk adjustment performance, market dynamics, and financial implications into clear, actionable insights for senior leadership. You will report to the Vice President, Corporate Actuarial. Work Location: This position is fully remote and open to candidates residing in the U.S., excluding Alaska; Delaware; Hawaii; Louisiana; Montana; North Dakota; Oklahoma; West Virginia; Wyoming; and U.S. Territories. Daily work is completed from your home office, with occasional travel required for team meetings and company events. #LI-Remote Pay Transparency: The base pay for this role in the states of California, Connecticut, New Jersey, New York, and Washington is: $218,592 - $286,902 per year. The base pay for this role in all other locations is: $196,733 - $258,212 per year.. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, company equity grants and annual performance bonuses. Responsibilities: ACA Risk Adjustment Financial Reporting & Forecasting: Lead financial reporting and forecasting for ACA risk adjustment, including monthly close, external audits, regulatory reviews, and other finance-related activities. Oscar Risk Score Analysis & Projection: Develop strategic insights and projections regarding Oscar's ultimate risk scores and risk adjustment performance. Market Morbidity Analysis & Projection: Analyze market morbidity drivers and their financial implications, coordinating with key external stakeholders including industry consultants. Executive Advising & Reporting: Lead executive-facing reporting by managing key financial forecasts and delivering presentations that translate complex actuarial insights into actionable strategic recommendations for senior leadership. Cross-Functional Leadership: Build strategic partnerships across key business units (e.g., Finance, Risk Adjustment Operations, Market P&L) and represent the Actuarial function in executive forums. Advanced Analytics & Growth: Direct advanced analytics initiatives, leveraging key findings to shape enterprise-wide decision-making regarding pricing, strategic business growth, and network strategies. Team Management & Development: Lead and develop a team of actuarial professionals, providing coaching, mentorship and professional development to foster continuous growth across the Actuarial team . Other duties as assigned. Requirements: Bachelor's degree in a STEM field, or 4 years commensurate experience. 12+ years of quantitative analysis in the healthcare industry. 5+ years of collaborating and influencing an Executive Leadership Committee. Proven experience in a pricing role, or a related analytics-driven leadership role. Strong government programs risk adjustment subject matter expertise, preferably in ACA Marketplace. Bonus points: Extensive experience leading actuarial financial reporting, including claims reserving and risk adjustment. Qualified (or willing to become qualified) to serve as appointed actuary for insurance companies the American Academy of Actuaries\u2019 Specific qualification standard. Excellent communication, collaboration, and relationship-building skills. Strong process management skills, with experience streamlining workflows and driving operational efficiency. Collaborative and influential leadership style, with experience partnering across multiple teams and stakeholders. Strong familiarity with ACA-specific healthcare laws, regulations, and compliance requirements. Fellow of the Society of Actuaries (SOA), or on the track to become one. About Oscar Health, Inc. : Oscar Health, Inc. (NYSE: OSCR) is a leading consumer health company that gives people power over their healthcare. Oscar Health serves millions of consumers, employers, brokers, and partners through Oscar Insurance , Lucie Health Marketplace , and Trove Group . Together these businesses deliver exceptional lifestyle products and technology platforms that make healthcare easy to choose, use, and experience. At Oscar Health, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to give people power over their healthcare -- an experience made whole by our unique backgrounds and perspectives. Pay Transparency: Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements. Artificial Intelligence (AI): Our AI Guidelines outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts. Reasonable Accommodation: Oscar Health applicants are considered solely based on their qualifications, without regard to applicant\u2019s disability or need for accommodation. Any Oscar Health applicant who requires reasonable accommodations during the application process should conta",
-  "attribution": "Oscar Health careers",
-  "usajobs_series": "",
-  "id": "3419464b52e54b4f",
-  "lanes": {
-   "payer-ops": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 69,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions aging, claims, disabilit",
-   "remote"
-  ],
-  "flags": [
-   "stale"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6300,7 +5640,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6343,7 +5683,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6388,7 +5728,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6434,52 +5774,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/senior-applied-ai-engineer-patient-experience",
-  "title": "Senior Applied AI Engineer, Patient Experience",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/senior-applied-ai-engineer-patient-experience",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/senior-applied-ai-engineer-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "senior",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:40:56+00:00",
-  "closes_at": "2027-01-15T06:31:26+00:00",
-  "description": "About Bask Health Bask Health is a software platform that enables entrepreneurs, doctors, and healthcare businesses to launch, manage, and grow direct-to-consumer telehealth businesses. Our platform brings together patient experiences, clinical workflows, pharmacy operations, and commerce tools in one place. We're an entrepreneurial, product-focused engineering team that values ownership, technical excellence, and building software that solves real problems. Engineers work closely with product teams and company leadership, take features from idea to production, and have a direct role in shaping the platform. Engineering at Bask is AI-first and builder-led. We use tools like Cursor and Claude Code throughout development while maintaining high standards for reliability, testing, and software quality. About the Role We're looking for a Senior Applied AI Engineer, Patient Experience to design, build, and ship AI-powered capabilities that improve how patients interact with Bask Health 's telehealth platform. This is a hands-on engineering role focused on bringing large language models, intelligent automation, and machine learning into real patient-facing product experiences. You'll work on practical AI features that help patients understand platform workflows, complete onboarding, navigate treatment-related information, and interact with digital healthcare services more effectively. You'll collaborate closely with product managers, frontend engineers, backend engineers, and clinical stakeholders to identify where AI can simplify complicated experiences without introducing unnecessary risk or friction. The work goes beyond building prototypes or connecting an application to an LLM API. You'll be responsible for production-ready implementations, including model selection, retrieval systems, tool integrations, evaluation, monitoring, and reliable fallback behavior. Because these systems operate in a healthcare environment, you'll need to think carefully about accuracy, privacy, sensitive information, and the boundaries between helpful AI assistance and decisions that require qualified clinical professionals. You'll have meaningful ownership over technical decisions and will help establish reusable patterns for delivering dependable AI features across patient-facing applications. We're looking for someone who enjoys shipping software, experimenting with new AI capabilities, and solving complex engineering problems while maintaining strong standards for product quality and reliability. What You'll Do Design, develop, and deploy AI-powered features across Bask Health 's patient-facing applications. Build intelligent experiences that help patients navigate onboarding, questionnaires, and digital care workflows. Develop AI-assisted interfaces that simplify complex patient interactions. Integrate large language models into existing frontend and backend applications. Build production services that support patient-facing AI features. Design retrieval-augmented generation systems using approved, relevant knowledge sources. Implement structured outputs, tool calling, and workflow orchestration for AI applications. Develop AI-assisted patient support and information experiences within approved boundaries. Collaborate with clinical and product stakeholders to define safe AI behavior and escalation requirements. Ensure AI-generated content does not independently replace clinical judgment or prescribing decisions. Create safeguards for inaccurate, unsupported, or inappropriate AI-generated responses. Build mechanisms for uncertainty handling, human review, and escalation when appropriate. Design evaluation datasets and testing procedures for patient-facing AI features. Measure response accuracy, relevance, latency, reliability, and user experience. Implement monitoring and observability for production AI applications. Investigate model failures, unexpected outputs, and performance issues. Optimize prompts, retrieval pipelines, and application logic to improve output quality. Evaluate AI models and providers based on performance, cost, reliability, and operational requirements. Develop secure integrations between AI services and existing Bask platform APIs. Work with engineering teams to ensure appropriate authentication, authorization, and data access controls. Support privacy-conscious handling of patient information and sensitive application data. Collaborate with frontend engineers to deliver responsive, intuitive AI-powered interfaces. Build reusable components and backend services for future patient-facing AI features. Write maintainable, well-tested code and participate in technical design reviews. Contribute to architecture discussions and help establish applied AI engineering standards. Mentor other engineers and share practical knowledge about production AI development. Use experimentation and product feedback to improve AI-assisted patient workflows. Own features from technical design through deployment, monitoring, and iteration. Requirements 5+ years of professional software engineering experience, including substantial experience building AI-powered applications. Demonstrated experience shipping LLM-powered or machine learning features into production. Strong programming skills in Python, TypeScript, JavaScript, or comparable languages. Experience integrating large language models through production APIs. Strong understanding of modern LLM application architecture. Hands-on experience with prompt engineering, structured outputs, and model integration patterns. Experience building retrieval-augmented generation systems or similar knowledge-grounded AI applications. Familiarity with embeddings, semantic retrieval, and search infrastructure. Experience implementing tool calling, workflow orchestration, or multi-step AI processes. Strong backend engineering skills, including API design and service integrations. Experience working with databases, application state, and production data systems. Underst",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "d064c30fbe45b582",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 68,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions patient experience",
-   "senior-level: a step past coordinator",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -6519,7 +5814,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6563,7 +5858,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -6605,7 +5900,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6649,7 +5944,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6694,7 +5989,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6738,7 +6033,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6784,7 +6079,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6826,7 +6121,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6868,7 +6163,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -6913,7 +6208,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -6957,7 +6252,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7002,7 +6297,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7048,7 +6343,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7092,7 +6387,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "remoteok",
@@ -7137,7 +6432,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T00:48:37+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7182,7 +6477,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7224,95 +6519,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "cloverhealth:8355493",
-  "title": "Lead Medical Director, Utilization Management",
-  "company": "Clover Health",
-  "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8355493",
-  "apply_url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8355493",
-  "location": "Remote - USA",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "remote",
-  "employment": "unknown",
-  "seniority": "director",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-05T16:31:16+00:00",
-  "closes_at": "",
-  "description": "At Clover Health, we are committed to providing high-quality, affordable, and easy-to-understand healthcare plans for America\u2019s seniors. We prioritize preventive care while leveraging data and technology through the Clover Assistant, a powerful tool that helps physicians make informed health recommendations. By giving doctors a holistic view of each member\u2019s complete health history, we ensure better care at a lower cost\u2014delivering the highest value to those who need it most. The Utilization Management team supports access to appropriate care through timely, evidence-based medical necessity decisions and clear clinical policies. The Lead Medical Director, Utilization Management, will be responsible for the evaluation of all outpatient referrals and inpatient direct admissions for medical appropriateness. The Lead will utilize Local and National Medicare Coverage Determinations, Milliman Care Criteria, Clover Health\u2019s medical policies reviews to determine medical necessity or if an alternate treatment plan is required for our members. As a Lead Medical Director, you will: Complete assigned prior authorization, concurrent, retrospective, and other UM cases with sound clinical judgment and within established turnaround expectations. Ensure clinical decisions are consistent with applicable medical necessity criteria and support the clinical integrity of UM reviews. Manage a team of Utilization Managerment Medical Directors. Review complex or escalated cases and obtain appropriate specialty consultation when needed. Develop, review, and maintain clinical policies, pharmacy policies, medical necessity criteria, and UM procedures with clinical experts and operational teams; monitor emerging evidence and recommend updates. Chair the Utilization Management Committee by setting agendas, presenting policy recommendations and utilization trends, documenting decisions, and following through on committee actions. Serve on the Credentialing Committee and provide physician input on credentialing matters, provider qualifications, and clinical concerns. Contribute to the Quality Committee by identifying trends in care quality, access, and outcomes and recommending opportunities for improvement. Participate in peer-to-peer discussions, appeals, and provider education as needed, communicating clinical decisions clearly and respectfully. Use audit findings, case reviews, appeals, complaints, and UM performance data to identify variation and improve policies, clinical practice, and workflows. Partner with care management, quality, compliance, network, pharmacy, and operations teams on issues that cross clinical programs. Support regulatory and accreditation readiness through appropriate clinical documentation, committee records, and corrective actions within the role\u2019s scope. Advise organizational leaders on UM strategy, clinical risks, and opportunities to improve the member and provider experience. Success in this role looks like: In the first 90 days, learn UM policies, workflows, committee processes, and documentation expectations, and begin completing assigned reviews. In the first 6 months, complete reviews consistently and on time, contribute to committee work, and identify relevant case or policy trends. Over time, support clear and current policies, consistent clinical decisions, effective committee follow-through, and measurable improvements in quality, access, or outcomes. You should get in touch if: You have an MD or DO degree and an active, unrestricted medical license. You are board certified in a relevant clinical specialty. You have at least 5 years of clinical practice experience in utilization management or medical necessity review. You have at least 5 years of leadership experience directly managing a clinical team. You understand evidence-based guidelines, coverage policy, quality improvement, and applicable regulatory and accreditation requirements. You bring strong clinical judgment, clear communication, sound conflict resolution, and the ability to contribute effectively in committees. Benefits Overview : Financial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions. Physical Well-Being : We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage. Your health matters to us, and we invest in ensuring you have access to quality healthcare. Mental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location. Professional Development : Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews. Additional Perks: Employee Stock Purchase Plan (ESPP) offering discounted equity opportunities Reimbursement for office setup expenses Monthly cell phone & internet stipend Remote-first culture, enabling collaboration with global teams Paid parental leave for all new parents And much more! About Clover: We are reinventing health insurance by combining the power of data with human empathy to keep our members healthier. We believe the healthcare system is broken, so we've created custom software and analytics to empower our clinical staff to intervene and provide personalized care to the people who need it most. We always put our members first, and our success as a team is measured by the quality of life of the peop",
-  "attribution": "Clover Health careers",
-  "usajobs_series": "",
-  "id": "bdd13d7562015c70",
-  "lanes": {
-   "payer-ops": 1.0,
-   "quality": 0.5
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 65,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions aging, quality improvement",
-   "remote"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "cloverhealth:8259777",
-  "title": "Medical Director, Utilization Management (Home Health, Acute & Post-Acute)",
-  "company": "Clover Health",
-  "url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8259777",
-  "apply_url": "https://job-boards.greenhouse.io/cloverhealth/jobs/8259777",
-  "location": "Remote - USA",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "remote",
-  "employment": "unknown",
-  "seniority": "director",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-10-28T20:24:50+00:00",
-  "closes_at": "",
-  "description": "At Clover Health, we are committed to providing high-quality, affordable, and easy-to-understand healthcare plans for America\u2019s seniors. We prioritize preventive care while leveraging data and technology through the Clover Assistant, a powerful tool that helps physicians make informed health recommendations. By giving doctors a holistic view of each member\u2019s complete health history, we ensure better care at a lower cost\u2014delivering the highest value to those who need it most. The Medical Director, Utilization Management (Home Health, Acute & Post-Acute), will be responsible for the evaluation of all outpatient referrals and inpatient direct admissions for medical appropriateness. The physician will utilize Local and National Medicare Coverage Determinations, Milliman Care Criteria, Clover Health\u2019s medical policies reviews to determine medical necessity or if an alternate treatment plan is required for our members. As a Medical Director, Utilization Management (Home Health, Acute & Post-Acute), you will: Participate and support the Clover Health Utilization Management processes. Support Quality improvement initiatives for Clover members. Review Utilization Management authorization request for medical necessity. Evaluate authorizations for outpatient referral, inpatient direct admissions, post-acute referral, and pharmacy within established timelines. Perform peer to peer discussions and build collaborative relationships with community and hospital Providers. Provide mentoring and coaching to UM nurses to strengthen Utilization Management effectiveness. Support the ongoing development of Clover Health\u2019s clinical guidelines and policies. Maintain credentials as required for employment with Clover Health. Success in this role looks like: How is success measured in the first 90 days? Successfully completes all required new hire training modules and certifications Demonstrates a foundational understanding of Clover Health's medical policies, guidelines, and utilization management processes Begins to independently review cases with increasing efficiency and accuracy, requiring minimal oversight Establishes positive working relationships with team members and key stakeholders How is success measured in the first 6 months? Consistently meets or exceeds productivity targets for case reviews and determinations. Maintains a high level of accuracy in medical necessity determinations and documentation. Actively participates in team meetings and contributes to process improvement discussions. Demonstrates a comprehensive understanding of complex medical cases and escalates issues appropriately. Provides clear and concise rationales for medical decisions, adhering to regulatory and compliance standards. How will success be measured in the future? Sustained high performance in productivity, accuracy, and adherence to medical policies and guidelines. Proactive identification of opportunities to improve utilization management processes and patient outcomes. Mentorship and support of junior medical directors or clinical staff. Contribution to the development and refinement of medical policies and clinical programs. Ongoing professional development and maintenance of medical licensure and board certifications. Positive feedback from internal and external stakeholders regarding clinical judgment and collaboration. You should get in touch if: You have an MD or DO degree. You have Board Certification in Internal Medicine, Family Medicine, Emergency Medicine, or a related specialty. You have a valid, unrestricted license to practice medicine in a U.S. state. You have a minimum of five years of clinical experience. You have at least one year of experience as a Utilization Management reviewer. You have Medicare Advantage experience. You are dedicated to improving members\u2019 quality of life by providing superior, personalized, patient-centered care. You have a genuine interest in leveraging technology to help people and maintain a positive attitude toward tackling important industry challenges. Benefits Overview : Financial Well-Being : Our commitment to attracting and retaining top talent begins with a competitive base salary and equity opportunities. Additionally, we offer a performance-based bonus program, 401k matching, and regular compensation reviews to recognize and reward exceptional contributions. Physical Well-Being : We prioritize the health and well-being of our employees and their families by providing comprehensive medical, dental, and vision coverage. Your health matters to us, and we invest in ensuring you have access to quality healthcare. Mental Well-Being : We understand the importance of mental health in fostering productivity and maintaining work-life balance. To support this, we offer initiatives such as No-Meeting Fridays, monthly company holidays, access to mental health resources, and a generous flexible time-off policy. Additionally, we embrace a remote-first culture that supports collaboration and flexibility, allowing our team members to thrive from any location. Professional Development : Developing internal talent is a priority for Clover. We offer learning programs, mentorship, professional development funding, and regular performance feedback and reviews. Additional Perks: Employee Stock Purchase Plan (ESPP) offering discounted equity opportunities Reimbursement for office setup expenses Monthly cell phone & internet stipend Remote-first culture, enabling collaboration with global teams Paid parental leave for all new parents And much more! About Clover: We are reinventing health insurance by combining the power of data with human empathy to keep our members healthier. We believe the healthcare system is broken, so we've created custom software and analytics to empower our clinical staff to intervene and provide personalized care to the people who need it most. We always put our members first, and our success as a team is measured by the quality of life of the people we serve. Those who",
-  "attribution": "Clover Health careers",
-  "usajobs_series": "",
-  "id": "09e3fe358c7c0304",
-  "lanes": {
-   "payer-ops": 1.0,
-   "quality": 0.5
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 65,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions aging, quality improvement",
-   "remote"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7356,7 +6563,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7397,7 +6604,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7442,7 +6649,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7483,7 +6690,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7528,7 +6735,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7573,7 +6780,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7615,7 +6822,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7657,7 +6864,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7699,7 +6906,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7741,51 +6948,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/frontend-engineer-patient-experience-intakes",
-  "title": "Frontend Engineer, Patient Experience & Intakes",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/frontend-engineer-patient-experience-intakes",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/frontend-engineer-patient-experience-intakes?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "unknown",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:40:56+00:00",
-  "closes_at": "2027-01-15T04:14:02+00:00",
-  "description": "About Bask Health Bask Health is a software platform that enables entrepreneurs, doctors, and healthcare businesses to launch, manage, and grow direct-to-consumer telehealth businesses. Our platform brings together patient experiences, clinical workflows, pharmacy operations, and commerce tools in one place. We're an entrepreneurial, product-focused engineering team that values ownership, technical excellence, and building software that solves real problems. Engineers work closely with product teams and company leadership, take features from idea to production, and have a direct role in shaping the platform. Engineering at Bask is AI-first and builder-led. We use tools like Cursor and Claude Code throughout development while maintaining high standards for reliability, testing, and software quality. About the Role We're looking for a Frontend Engineer, Patient Experience & Intakes to help build and improve the patient-facing experiences that power Bask Health 's telehealth platform. In this role, you'll develop intuitive, responsive, and reliable interfaces that guide patients through important interactions, including intake questionnaires, eligibility screening, product selection, checkout, and other steps in their care journey. You'll work closely with product managers, designers, backend engineers, and other members of the engineering team to turn complex workflows into straightforward digital experiences. You'll contribute to features used across multiple telehealth businesses, balancing flexibility for merchants with consistency, performance, and ease of use for patients. This position requires strong frontend engineering fundamentals, attention to detail, and an understanding of how user experience affects completion rates, accessibility, and overall platform reliability. You'll be involved throughout the development process, from understanding requirements and implementing interfaces to testing, deployment, and ongoing improvements. You'll also help maintain reusable frontend components and identify opportunities to simplify complex patient workflows. We're looking for someone who enjoys building polished products, solving practical problems, and taking ownership of features that directly affect how people interact with software. What You'll Do Build and maintain patient-facing applications using React, Next.js, and TypeScript. Develop intuitive interfaces for patient onboarding, intake questionnaires, and eligibility workflows. Implement dynamic, multi-step forms that adapt to patient responses and product requirements. Build responsive interfaces that work across desktop, tablet, and mobile devices. Develop reusable components for questionnaires, forms, navigation, and patient interactions. Integrate frontend applications with backend APIs and platform services. Implement product selection, checkout, and confirmation experiences. Handle form validation, conditional logic, and error states across complex workflows. Collaborate with designers to translate product requirements and designs into production-ready interfaces. Work with backend engineers to define API requirements and data contracts. Improve frontend performance, page loading, and responsiveness. Identify and resolve usability issues that affect patient completion and navigation. Support accessibility improvements across patient-facing applications. Build consistent loading states, error messages, and recovery experiences. Help improve frontend architecture and maintainability. Write clean, readable, and well-tested application code. Develop and maintain automated tests for critical patient workflows. Troubleshoot frontend bugs and investigate issues reported by internal teams or users. Participate in code reviews and contribute to engineering best practices. Work with product teams to improve questionnaire flexibility and customization. Implement secure handling of sensitive patient information within frontend applications. Help maintain consistent design patterns across patient-facing features. Collaborate on experiments and improvements to patient engagement and workflow completion. Monitor frontend behavior and help identify production issues. Contribute to technical documentation and component development standards. Use AI-assisted development tools to improve productivity while maintaining code quality. Take ownership of assigned features from development through deployment and maintenance. Requirements 3+ years of professional experience in frontend or full-stack software engineering. Strong experience developing web applications with React. Professional experience with JavaScript and TypeScript. Experience with Next.js or comparable modern frontend frameworks. Strong understanding of HTML, CSS, and responsive web development. Experience building complex, interactive user interfaces. Experience developing forms, validation logic, and multi-step user workflows. Familiarity with frontend state management and component architecture. Experience integrating frontend applications with REST APIs or comparable backend services. Understanding of asynchronous JavaScript and client-server communication. Experience building reusable, maintainable UI components. Strong knowledge of responsive design and cross-browser compatibility. Familiarity with web accessibility principles and frontend usability best practices. Experience debugging frontend applications and resolving production issues. Understanding of frontend performance optimization. Experience working with Git and collaborative development workflows. Familiarity with frontend testing tools and automated testing practices. Ability to translate design specifications into functional interfaces. Experience collaborating with designers, product managers, and backend engineers. Understanding of authentication, authorization, and secure frontend development. Strong attention to detail and commitment to delivering polished user experiences. Ability to write clean, maintainable",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "c1ac438022c60590",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 62,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions patient experience",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7831,7 +6994,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7871,7 +7034,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7915,7 +7078,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -7955,7 +7118,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -7999,7 +7162,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -8041,93 +7204,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "oscar:8282065",
-  "title": "Director, Actuarial - Risk Adjustment",
-  "company": "Oscar Health",
-  "url": "https://oscarhealth.com/careers/jobs?gh_jid=8282065",
-  "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8282065",
-  "location": "Remote",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "remote",
-  "employment": "unknown",
-  "seniority": "director",
-  "salary_min": 163944.0,
-  "salary_max": 215177.0,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-10-16T20:10:15+00:00",
-  "closes_at": "",
-  "description": "Hi, we're Oscar. We're hiring a Director, Actuarial - Risk Adjustment to join our Actuarial team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. About the role: The Director, Actuarial - Risk Adjustment will be a key player in helping Oscar to understand the financial implications to the ACA's risk adjustment program. You will support multiple aspects of the actuarial team's risk adjustment work, including supporting monthly financial close, ongoing forecasting, and various other analyses. You will also be leading a small team. This is a very dynamic space, which makes this a great opportunity to work on interesting projects and have a BIG impact. You will report into the VP, Actuarial. Work Location: This position is fully remote and open to candidates residing in the U.S., excluding Alaska; Delaware; Hawaii; Louisiana; Montana; North Dakota; Oklahoma; West Virginia; Wyoming; and U.S. Territories. Daily work is completed from your home office, with occasional travel required for team meetings and company events. #LI-Remote Pay Transparency: The base pay for this role in the states of California, Connecticut, New Jersey, New York, and Washington is: $163,944 - $215,177 per year. The base pay for this role in all other locations is: $147,550 - $193,659 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program and annual performance bonuses. Responsibilities: Live on the cutting edge by developing Oscar's ability to predict Oscar's risk scores and ACA market morbidity, working with a cross functional team of actuaries and data scientists. Showcase resourcefulness and creative thinking in sourcing new data for making Oscar and market level predictions in innovative ways. Maintain and evolve core risk adjustment reporting and forecast models. Conduct research and enhance Oscar's risk adjustment knowledge and capabilities, including views of both Oscar's membership and other carriers in the market. Key contributor in estimated risk adjustment transfer estimates for monthly closes and ongoing financial forecasts. Conduct various risk adjustment related analyses, including analyzing drivers of risk adjustment performance. Lead quarterly audit deliverables and maintain internal control compliance to support accurate financial reporting. Promote and shape Oscar actuarial best practices with respect to automation and documentation. Maintain strong relationships, rapport, and lines of communication with both internal and external stakeholders. Aid in the onboarding of analysts by collaborating and integrating them into existing processes. Compliance with all applicable laws and regulations Other duties as assigned Requirements: College degree or commensurate skills attainment. Associate or Fellow of the Society of Actuaries (SOA). 6+ years of quantitative analysis experience. Bonus points: Strongly prefer ACA Risk Adjustment, ACA Pricing/MedEcon, or Non-ACA Risk Adjustment expertise. Strong understanding of health insurance concepts and nuances. About Oscar Health, Inc. : Oscar Health, Inc. (NYSE: OSCR) is a leading consumer health company that gives people power over their healthcare. Oscar Health serves millions of consumers, employers, brokers, and partners through Oscar Insurance , Lucie Health Marketplace , and Trove Group . Together these businesses deliver exceptional lifestyle products and technology platforms that make healthcare easy to choose, use, and experience. At Oscar Health, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to give people power over their healthcare -- an experience made whole by our unique backgrounds and perspectives. Pay Transparency: Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements. Artificial Intelligence (AI): Our AI Guidelines outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts. Reasonable Accommodation: Oscar Health applicants are considered solely based on their qualifications, without regard to applicant\u2019s disability or need for accommodation. Any Oscar Health applicant who requires reasonable accommodations during the application process should contact the Accommodations Team (accommodations@hioscar.com) to make the need for an accommodation known. California Residents: For information about our collection, use, and disclosure of applicants\u2019 personal information as well as applicants\u2019 rights over their personal information, please see our Privacy Policy .",
-  "attribution": "Oscar Health careers",
-  "usajobs_series": "",
-  "id": "bd3adefb42ade87b",
-  "lanes": {
-   "payer-ops": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 61,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions disabilit",
-   "remote"
-  ],
-  "flags": [
-   "stale"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/mercy/jobs/medical-director-irb",
-  "title": "Medical Director-IRB",
-  "company": "Mercy",
-  "url": "https://himalayas.app/companies/mercy/jobs/medical-director-irb",
-  "apply_url": "https://himalayas.app/companies/mercy/jobs/medical-director-irb?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "part_time",
-  "seniority": "director",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-12-07T16:48:42+00:00",
-  "closes_at": "2027-02-05T16:48:42+00:00",
-  "description": "Find your calling at Mercy ! As the Sisters of Mercy before us, we bring to life the healing ministry of Jesus through our compassionate care and exceptional service. Position Details: Position Summary The Institutional Review Board (IRB) Chair provides administrative, ethical, and regulatory leadership for the institution\u2019s human subjects protection program. The Chair oversees the review of all research involving human participants to ensure full compliance with federal regulations, state laws, and institutional policies. This role ensures the protection of the rights, safety, and welfare of human research subjects while facilitating ethical scientific advancement. Core Responsibilities Meeting Leadership: Preside over convened full-board IRB meetings, manage protocol discussions, and facilitate consensus voting on complex ethical issues. Protocol Review: Conduct expedited and exempt reviews, evaluate protocol amendments, and handle standard adverse event or non-compliance reports. Oversee training of designated reviewers and ensure reviewer compliance with Mercy IRB SOPs and other applicable policies. Regulatory Compliance: Interpret and apply federal regulations (e.g., DHHS 45 CFR 46, FDA 21 CFR 50/56), state statutes, and the ethical principles of the Belmont Report. Committee Oversight: Mentor and train IRB members and administrative staff on evolving regulatory updates and ethical review standards. Researcher Liaison: Advise investigators on protocol design, consent form requirements, and human subject risk mitigation strategies. Corrective Action: Authorize the suspension or termination of research approvals when required to protect participant safety. Qualifications Education: Advanced degree in a relevant scientific, medical, or legal discipline. Expertise: Demonstrated deep understanding of human subjects research regulations, the Common Rule, and bioethics. Skills: Exceptionally strong interpersonal, conflict-resolution, and clear written communication skills Why Mercy ? From day one, Mercy offers outstanding benefits - including medical, dental, and vision coverage, paid time off, tuition support, and matched retirement plans for team members working 32+ hours per pay period. Join a caring, collaborative team where your voice matters. At Mercy , you'll help shape the future of healthcare through innovation, technology, and compassion. As we grow, you'll grow with us. Originally posted on Himalayas",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "b3eb3c5168dd8762",
-  "lanes": {
-   "research": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 60,
-  "fit_reasons": [
-   "Research coordination & human subjects",
-   "mentions human subjects, irb",
-   "remote"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8170,7 +7247,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8214,7 +7291,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "jobicy",
@@ -8258,7 +7335,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8302,7 +7379,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8343,50 +7420,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "greenhouse",
-  "source_id": "oscar:8083703",
-  "title": "Senior Data Scientist, Risk Adjustment",
-  "company": "Oscar Health",
-  "url": "https://oscarhealth.com/careers/jobs?gh_jid=8083703",
-  "apply_url": "https://oscarhealth.com/careers/jobs?gh_jid=8083703",
-  "location": "New York, New York, United States",
-  "city": "",
-  "state": "",
-  "country": "",
-  "work_mode": "hybrid",
-  "employment": "unknown",
-  "seniority": "senior",
-  "salary_min": 163944.0,
-  "salary_max": 215176.0,
-  "salary_period": "year",
-  "salary_estimated": false,
-  "posted_at": "2026-07-24T19:18:53+00:00",
-  "closes_at": "",
-  "description": "Hi, we're Oscar. We're hiring a Senior Data Scientist to join our Data Team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. About the role: Oscar's data team is focused on pushing our understanding of the complex landscape of the healthcare and insurance business. Insurance companies sit on a trove of data that is both broad and deep\u2014spanning financial claims, clinical medical records, and rich product interaction data from our members. The Risk Adjustment Data Science team turns that data into the models, pipelines, and systems that quantify Oscar's clinical risk and power our risk adjustment submissions\u2014work that directly impacts Oscar's financial performance and strategic decision-making. As a Senior Data Scientist on this team, you will design, build, and maintain systems that automate manual business processes across the risk adjustment space. Our Actuarial team will be your core stakeholders, and you will also partner with our internal Risk Adjustment team and other business functions. You will work closely with these stakeholders to understand their processes, then bring those workflows into our data science infrastructure\u2014re-engineering them to be more robust, accurate, and feature-rich. This is a builder-focused role: the ideal candidate is energized by taking an ambiguous, manual process and turning it into well-engineered, validated, and maintainable production systems. You will own projects end-to-end\u2014scoping problems with stakeholders, designing the technical approach, implementing pipelines and models, validating outputs against existing processes, and iterating after launch. Beyond individual projects, you will help shape the technical direction of the team's risk adjustment models and infrastructure, and provide informal mentorship to junior data scientists. You will report to the Senior Manager, Data Science on the Risk Adjustment team. Work Location: This position is based in our New York City office, requiring a hybrid work schedule with 3 days of in-office work per week. Thursdays are a required in-office day for team meetings and events, while your other two office days are flexible to suit your schedule. #LI-Hybrid Pay Transparency: The base pay for this role is: $163,944 - $215,176.50 per year. You are also eligible for employee benefits, participation in Oscar's unlimited vacation program, company equity grants, and annual performance bonuses. Responsibilities: Designs, builds, and maintains production data pipelines, and analytical systems supporting Oscar's clinical risk adjustment quantification and submissions processes Partners closely with business stakeholders including the Actuarial and Risk Adjustment teams\u2014to translate manual processes into automated, validated, and feature-rich systems Owns projects end-to-end, including problem definition, technical design, implementation, validation against existing processes, and post-launch iteration Interacts and collaborates closely with data and business counterparts across functional areas Works with team and manager to impact longer term strategies and roadmap Provides informal mentorship to junior data scientists Compliance with all applicable laws and regulations Other duties as assigned Requirements: 4+ years of industry or other quantitative technical fields (which may include academia). 3+ years of work experience working with SQL and Python to query, manipulate, and analyze data 3+ years experience building data models, using more advanced analytics methods, statistical modeling, and/or data processing Experience designing, building, and maintaining production data pipelines or systems, applying software engineering best practices such as version control, code review, and testing Bonus points: Advanced degree in a quantitative or technical field Experience in the healthcare, finance and/or insurance industries Experience with risk adjustment, actuarial processes, or health insurance financial modeling Experience converting manual or spreadsheet-based analytical processes into automated production systems Experience with modern data and orchestration tooling (e.g., BigQuery, dbt, Dataflow) and cloud platforms About Oscar Health, Inc. : Oscar Health, Inc. (NYSE: OSCR) is a leading consumer health company that gives people power over their healthcare. Oscar Health serves millions of consumers, employers, brokers, and partners through Oscar Insurance , Lucie Health Marketplace , and Trove Group . Together these businesses deliver exceptional lifestyle products and technology platforms that make healthcare easy to choose, use, and experience. At Oscar Health, being an Equal Opportunity Employer means more than upholding discrimination-free hiring practices. It means that we cultivate an environment where people can be their most authentic selves and find both belonging and support. We're on a mission to give people power over their healthcare -- an experience made whole by our unique backgrounds and perspectives. Pay Transparency: Final offer amounts, within the base pay set forth above, are determined by factors including your relevant skills, education, and experience. Full-time employees are eligible for benefits including: medical, dental, and vision benefits, 11 paid holidays, paid sick time, paid parental leave, 401(k) plan participation, life and disability insurance, and paid wellness time and reimbursements. Artificial Intelligence (AI): Our AI Guidelines outline the acceptable use of artificial intelligence for candidates and detail how we use AI to support our recruiting efforts. Reasonable Accommodation: Oscar Health applicants are considered solely based on their qualifications, without regard to applicant\u2019s disability or need for accommodation. Any Oscar Health app",
-  "attribution": "Oscar Health careers",
-  "usajobs_series": "",
-  "id": "8544a6a828694f28",
-  "lanes": {
-   "payer-ops": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": false,
-  "fit": 59,
-  "fit_reasons": [
-   "Payer operations",
-   "mentions claims, disabilit",
-   "senior-level: a step past coordinator"
-  ],
-  "flags": [
-   "stale"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8426,7 +7460,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "greenhouse",
@@ -8470,7 +7504,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8516,7 +7550,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8561,7 +7595,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8604,7 +7638,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8647,7 +7681,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8689,7 +7723,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  },
  {
   "source": "himalayas",
@@ -8731,50 +7765,6 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
- },
- {
-  "source": "himalayas",
-  "source_id": "https://himalayas.app/companies/bask-health/jobs/applied-ai-engineer-patient-experience",
-  "title": "Applied AI Engineer, Patient Experience",
-  "company": "Bask Health",
-  "url": "https://himalayas.app/companies/bask-health/jobs/applied-ai-engineer-patient-experience",
-  "apply_url": "https://himalayas.app/companies/bask-health/jobs/applied-ai-engineer-patient-experience?utm_source=api",
-  "location": "Remote (United States)",
-  "city": "",
-  "state": "",
-  "country": "US",
-  "work_mode": "remote",
-  "employment": "permanent",
-  "seniority": "unknown",
-  "salary_min": null,
-  "salary_max": null,
-  "salary_period": "",
-  "salary_estimated": false,
-  "posted_at": "2026-11-19T16:40:56+00:00",
-  "closes_at": "2027-01-15T13:08:15+00:00",
-  "description": "About Bask Health Bask Health is a software platform that enables entrepreneurs, doctors, and healthcare businesses to launch, manage, and grow direct-to-consumer telehealth businesses. Our platform brings together patient experiences, clinical workflows, pharmacy operations, and commerce tools in one place. We're an entrepreneurial, product-focused engineering team that values ownership, technical excellence, and building software that solves real problems. Engineers work closely with product teams and company leadership, take features from idea to production, and have a direct role in shaping the platform. Engineering at Bask is AI-first and builder-led. We use tools like Cursor and Claude Code throughout development while maintaining high standards for reliability, testing, and software quality. About the Role We're looking for an Applied AI Engineer, Patient Experience to help build intelligent, reliable, and intuitive AI-powered features across Bask Health 's patient-facing applications. Bask Health supports the technology behind direct-to-consumer telehealth businesses, including patient onboarding, questionnaires, treatment workflows, messaging, pharmacy coordination, and ongoing patient experiences. You'll help develop AI capabilities that make these interactions easier to navigate while maintaining appropriate privacy, reliability, and clinical safeguards. This is a hands-on product engineering role focused on applying existing AI models and modern development tools to real software problems. You'll work with large language models, model APIs, retrieval systems, backend services, and application interfaces to build features that integrate directly into Bask's platform. Your work may include AI-assisted patient navigation, intelligent explanations of administrative workflows, contextual help, information retrieval, and automation that reduces repetitive steps for patients and internal teams. You'll collaborate with product managers, frontend engineers, backend engineers, and senior AI engineers to turn product requirements into working features. You'll contribute to technical design, write production code, test model behavior, investigate failures, and improve applications based on real usage. Because Bask operates in healthcare-related environments, you'll need to understand the importance of accuracy, privacy, and appropriate human oversight. AI features must operate within approved workflows and should not independently diagnose conditions, prescribe medications, or replace licensed clinical judgment. We're looking for an engineer who enjoys building useful products, learns quickly, takes ownership of their work, and understands that successful AI features require thoughtful software engineering\u2014not just connecting an application to a model API. What You'll Do Build and maintain AI-powered features across Bask Health 's patient-facing applications. Integrate large language models into existing patient workflows and software services. Develop AI-assisted experiences that help patients navigate onboarding and account-related processes. Build contextual assistance features for questionnaires, patient portals, and other approved workflows. Implement AI-powered information retrieval and knowledge-grounded responses. Develop backend services and APIs that support patient-facing AI functionality. Work with frontend engineers to integrate AI capabilities into intuitive application interfaces. Implement prompt templates, structured outputs, and model interaction logic. Develop retrieval-augmented generation pipelines for approved informational use cases. Connect AI applications to internal services and approved data sources. Build tool-calling functionality with appropriate permissions and validation. Implement safeguards that prevent AI systems from performing unauthorized actions. Develop automated tests for AI features and supporting application logic. Evaluate model outputs for accuracy, relevance, consistency, and usefulness. Investigate hallucinations, incorrect responses, and unexpected model behavior. Improve prompts, retrieval configurations, and application logic based on evaluation results. Work with senior engineers to select appropriate models and integration approaches. Implement logging, tracing, and monitoring for AI-powered services. Help improve response latency, reliability, and operational efficiency. Handle model API failures, timeouts, retries, and fallback behavior. Support privacy-conscious handling of sensitive patient information. Collaborate with product and clinical stakeholders to understand workflow requirements. Ensure patient-facing AI features respect approved clinical and operational boundaries. Participate in code reviews, technical discussions, and architecture planning. Use AI-assisted development tools to improve engineering productivity while reviewing generated code carefully. Troubleshoot production issues and implement reliable fixes. Contribute to reusable AI components, libraries, and internal engineering tools. Own assigned features from implementation through testing, deployment, and ongoing improvement. Requirements 3+ years of professional software engineering experience, preferably including applied AI or machine learning application development. Experience building and deploying production software applications. Strong programming skills in TypeScript, JavaScript, Python, or comparable languages used in AI application development. Experience integrating third-party APIs into production applications. Familiarity with large language models and modern generative AI capabilities. Hands-on experience developing AI-powered features or applications. Understanding of prompt engineering and structured model outputs. Familiarity with model APIs and common LLM integration patterns. Experience developing backend services and REST or comparable APIs. Understanding of asynchronous programming and external service integrations. Familiarity with relati",
-  "attribution": "Himalayas",
-  "usajobs_series": "",
-  "id": "e0302e8c47eeaee6",
-  "lanes": {
-   "quality": 1.0
-  },
-  "near_home": false,
-  "staffing_agency": false,
-  "requires_license": true,
-  "fit": 46,
-  "fit_reasons": [
-   "Healthcare quality & patient experience",
-   "mentions aging, patient experience",
-   "remote",
-   "permanent"
-  ],
-  "flags": [
-   "no-salary"
-  ],
-  "also_on": [],
-  "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-11T01:03:41+00:00"
+  "last_seen": "2026-12-11T01:07:13+00:00"
  }
 ]
