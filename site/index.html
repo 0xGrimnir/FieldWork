@@ -47,7 +47,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 .mast{font:600 15px/20px var(--sans);letter-spacing:.22em;text-transform:uppercase}
 .edition{font:400 13px/20px var(--mono);color:var(--ink-2);text-align:right}
 nav.views{grid-column:1/-1;display:flex;gap:32px;border-bottom:1px solid var(--ink);margin-top:20px}
-nav.views button{background:none;border:0;padding:0 0 10px;cursor:pointer;font:500 15px/20px var(--sans);
+nav.views button{background:none;border:0;padding:0 0 10px;cursor:pointer;white-space:nowrap;font:500 15px/20px var(--sans);
   color:var(--ink-2);border-bottom:3px solid transparent;margin-bottom:-2px}
 nav.views button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--ink)}
 nav.views button:hover{color:var(--ink)}
@@ -175,6 +175,24 @@ td.s{text-align:left;font:500 13px/20px var(--sans)}
 .boards b{display:block;font:600 16px/24px var(--serif)}
 .boards span{font:400 14px/21px var(--sans);color:var(--ink-2)}
 
+/* ---------- research ---------- */
+.page.wide{max-width:1100px}
+.kinds{display:flex;flex-wrap:wrap;gap:8px 24px;padding:12px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);margin-bottom:8px}
+.opp-group{margin:40px 0 0;font:600 13px/20px var(--sans);letter-spacing:.14em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:8px}
+.opp{display:grid;grid-template-columns:152px 1fr;column-gap:32px;padding:24px 0;border-bottom:1px solid var(--rule)}
+.due{font:400 20px/26px var(--mono);font-variant-numeric:tabular-nums}
+.due small{display:block;font:500 11px/18px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.due.soon{color:var(--accent)}
+.opp .kind{font:500 12px/20px var(--mono);letter-spacing:.08em;color:var(--accent);margin-right:10px}
+.opp h3{display:inline;margin:0;font:500 21px/28px var(--serif)}
+.opp h3 a{text-decoration:none}.opp h3 a:hover{text-decoration:underline}
+.opp .who{margin:4px 0 0}
+.opp dl{display:grid;grid-template-columns:96px 1fr;gap:2px 16px;margin:10px 0 0;font:400 15px/22px var(--serif)}
+.opp dt{font:500 11px/22px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.opp dd{margin:0}
+.opp .sum{margin:10px 0 0;font:400 15px/22px var(--serif);color:var(--ink-2);max-width:72ch}
+@media (max-width:640px){.opp{grid-template-columns:1fr}.due{margin-bottom:8px}.opp dl{grid-template-columns:1fr}}
+
 footer{max-width:1520px;margin:0 auto;padding:24px 32px 48px;border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr auto;gap:16px;font:400 13px/20px var(--sans);color:var(--ink-2)}
 footer a{color:var(--ink-2)}
 
@@ -221,6 +239,7 @@ details.book>summary::-webkit-details-marker{display:none}
   <nav class="views" role="tablist" aria-label="Views">
     <button role="tab" data-to="segments" aria-selected="true">Coded segments</button>
     <button role="tab" data-to="matrix" aria-selected="false">Matrix</button>
+    <button role="tab" data-to="research" aria-selected="false">Research</button>
     <button role="tab" data-to="memos" aria-selected="false">Memos</button>
     <button role="tab" data-to="sources" aria-selected="false">Sources</button>
   </nav>
@@ -291,6 +310,16 @@ details.book>summary::-webkit-details-marker{display:none}
     <p class="matrix-note" id="matrix-note"></p>
   </section>
 
+  <!-- Research opportunities -->
+  <section data-view="research">
+    <div class="page wide">
+      <h2>Research opportunities</h2>
+      <p class="lede">Field schools and methods training, grants and fellowships open to individuals, calls for papers, and volunteer research in the anthropology lane. Earliest deadline first; past deadlines drop off. No degree or certificate programs.</p>
+      <div class="kinds" id="opp-kinds"></div>
+      <div id="opps"></div>
+    </div>
+  </section>
+
   <!-- Memos -->
   <section data-view="memos">
     <div class="page">
@@ -332,6 +361,7 @@ details.book>summary::-webkit-details-marker{display:none}
 const DATA = JSON.parse(document.getElementById("fw-data").textContent);
 const JOBS = DATA.jobs || [], MARKET = DATA.market || {}, RUN = DATA.run || {}, HISTORY = DATA.history || [];
 const BOOK = MARKET.codebook || [];
+const OPPS = DATA.opportunities || [];
 const ORDER = BOOK.map(c => c.id);
 const CODE = Object.fromEntries(BOOK.map(c => [c.id, c]));
 const FLOOR_DEFAULT = (MARKET.settings && MARKET.settings.salary_floor) || 55000;
@@ -367,7 +397,7 @@ function h(tag, attrs, ...kids) {
     if (k === "class") el.className = v; else if (k === "text") el.textContent = v;
     else if (k.startsWith("on")) el.addEventListener(k.slice(2), v); else el.setAttribute(k, v === true ? "" : v);
   }
-  for (const k of kids.flat()) if (k != null && k !== false) el.append(k instanceof Node ? k : document.createTextNode(String(k)));
+  for (const k of kids.flat(Infinity)) if (k != null && k !== false) el.append(k instanceof Node ? k : document.createTextNode(String(k)));
   return el;
 }
 const safeUrl = u => (typeof u === "string" && /^https:\/\//i.test(u)) ? u : null;
@@ -648,6 +678,64 @@ function spark(vals) {
   svg.append(p, c); return svg;
 }
 
+/* ---------- research opportunities ---------- */
+const KIND = { training: ["FLD", "Field schools & methods training"], grant: ["GRT", "Grants & fellowships"],
+  call: ["CFP", "Calls for papers & panels"], volunteer: ["VOL", "Volunteer research"] };
+const OPP_CREDIT = { grantsgov: ["Grants.gov", "https://www.grants.gov/"], aaa: ["AAA events calendar", "https://americananthro.org/calendar/"],
+  zooniverse: ["Zooniverse", "https://www.zooniverse.org/"], curated: ["hand-checked list", ""] };
+let OF = Object.assign({ kinds: Object.keys(KIND), hideStudents: false }, store.get("fieldwork.research.v1", {}));
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const dshort = d => d ? Number(d.slice(8, 10)) + " " + MONTHS[Number(d.slice(5, 7)) - 1] + " " + d.slice(0, 4) : "";
+function span(a, b) {
+  if (!a) return ""; if (!b || a === b) return dshort(a);
+  return a.slice(0, 7) === b.slice(0, 7) ? Number(a.slice(8)) + "–" + dshort(b) : dshort(a) + " – " + dshort(b);
+}
+function renderResearch() {
+  const kinds = document.getElementById("opp-kinds"); kinds.textContent = "";
+  const base = OPPS.filter(o => !(OF.hideStudents && o.flags.includes("students-only")));
+  for (const k of Object.keys(KIND)) {
+    kinds.append(opt("k-" + k, KIND[k][1], OF.kinds.includes(k), base.filter(o => o.kind === k).length,
+      e => { toggle(OF.kinds, k, e.target.checked); store.set("fieldwork.research.v1", OF); renderResearch(); }));
+  }
+  kinds.append(opt("k-students", "Hide students-only", OF.hideStudents, null, e => { OF.hideStudents = e.target.checked; store.set("fieldwork.research.v1", OF); renderResearch(); }));
+  const list = base.filter(o => OF.kinds.includes(o.kind));
+  const box = document.getElementById("opps"); box.textContent = "";
+  if (!OPPS.length) { box.append(h("p", { class: "empty" }, "No research opportunities in this edition. The next daily run will look again.")); return; }
+  if (!list.length) { box.append(h("p", { class: "empty" }, "Nothing matches the kinds you selected.")); return; }
+  const dated = list.filter(o => o.deadline), open = list.filter(o => !o.deadline);
+  if (dated.length) { box.append(h("h3", { class: "opp-group" }, "By deadline")); dated.forEach(o => box.append(oppRow(o))); }
+  if (open.length) { box.append(h("h3", { class: "opp-group" }, "No deadline posted")); open.forEach(o => box.append(oppRow(o))); }
+}
+function oppRow(o) {
+  const url = safeUrl(o.url), memoId = "opp:" + o.id, memo = MEMOS[memoId];
+  const days = o.deadline ? Math.round((Date.parse(o.deadline) - Date.now()) / 864e5) : null;
+  const due = h("div", { class: "due" + (days != null && days <= 21 ? " soon" : "") },
+    o.deadline ? [dshort(o.deadline), h("small", {}, (days <= 0 ? "due today" : "due in " + days + (days === 1 ? " day" : " days")))]
+    : o.kind === "volunteer" ? ["Ongoing", h("small", {}, "join any time")]
+    : o.starts ? [dshort(o.starts), h("small", {}, "starts · no deadline posted")]
+    : ["—", h("small", {}, "no deadline posted")]);
+  const credit = OPP_CREDIT[o.source] || [o.source, ""];
+  const facts = [];
+  if (o.starts) facts.push(["Dates", span(o.starts, o.ends)]);
+  if (o.cost) facts.push(["Cost", o.cost]);
+  if (o.eligibility) facts.push(["Who", o.eligibility]);
+  if (o.deadline_note) facts.push(["Deadline", o.deadline_note]);
+  const fake = { id: memoId, title: o.title, company: o.host, apply_url: o.url, url: o.url };
+  return h("article", { class: "opp" }, due,
+    h("div", {},
+      h("span", { class: "kind", title: KIND[o.kind][1] }, KIND[o.kind][0]),
+      h("h3", {}, url ? h("a", { href: url, target: "_blank", rel: "noopener" }, o.title) : o.title),
+      h("p", { class: "who" }, [o.host, o.location, o.mode && !String(o.location).toLowerCase().includes(o.mode) ? o.mode : ""].filter(Boolean).join(" · ")),
+      facts.length ? h("dl", {}, facts.map(([k, v]) => [h("dt", {}, k), h("dd", {}, v)])) : null,
+      o.summary ? h("p", { class: "sum" }, o.summary) : null,
+      o.flags.includes("students-only") ? h("p", { class: "flags" }, h("span", {}, "students only")) : null,
+      h("div", { class: "foot" },
+        h("select", { "aria-label": "Status for " + o.title, onchange: e => saveMemo(fake, { status: e.target.value }) },
+          STATUSES.map(s => h("option", { value: s, selected: (memo && memo.status || "") === s }, s || "Not marked"))),
+        h("span", {}, "via ", credit[1] ? h("a", { href: credit[1], target: "_blank", rel: "noopener" }, credit[0]) : credit[0],
+          o.attribution && o.source === "curated" ? " · " + o.attribution : ""))));
+}
+
 /* ---------- sources ---------- */
 function renderSources() {
   const t = document.getElementById("runs"); t.textContent = "";
@@ -659,6 +747,12 @@ function renderSources() {
       h("td", {}, fmt(kept[base] || 0)),
       h("td", { class: "t" }, c[1] ? h("a", { href: c[1], target: "_blank", rel: "noopener" }, c[0]) : c[0])));
   }
+  for (const [name, status] of Object.entries((RUN.opportunities || {}).sources || {})) {
+    const c = OPP_CREDIT[name] || [name, ""];
+    tb.append(h("tr", {}, h("td", { class: "s" }, name + " (research)"), h("td", { class: "t" }, status),
+      h("td", {}, fmt(OPPS.filter(o => o.source === name).length)),
+      h("td", { class: "t" }, c[1] ? h("a", { href: c[1], target: "_blank", rel: "noopener" }, c[0]) : c[0])));
+  }
   t.append(tb);
   const cr = document.getElementById("credits"); cr.textContent = "";
   const named = Object.keys(kept).filter(s => CREDIT[s] && CREDIT[s][1]);
@@ -668,10 +762,12 @@ function renderSources() {
 /* ---------- views & wiring ---------- */
 function show(view) {
   document.querySelectorAll("section[data-view]").forEach(s => s.classList.toggle("on", s.dataset.view === view));
+  document.querySelector(".answer").hidden = view !== "segments";
   document.querySelectorAll("nav.views button").forEach(b => b.setAttribute("aria-selected", String(b.dataset.to === view)));
   if (view === "memos") renderMemos();
   if (view === "matrix") renderMatrix();
   if (view === "sources") renderSources();
+  if (view === "research") renderResearch();
 }
 document.querySelectorAll("nav.views button").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.to); show(b.dataset.to); }));
 document.querySelectorAll(".sorts button").forEach(b => b.addEventListener("click", () => {

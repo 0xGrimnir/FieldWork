@@ -78,7 +78,8 @@ def specimen_jobs():
 def main(out="data_specimen"):
     out = Path(out)
     cfg = pipeline.load_config(Path(__file__).resolve().parent.parent / "config.toml")
-    cfg = {**cfg, "sources": {"enabled": ["specimen"]}, "employers": []}
+    cfg = {**cfg, "sources": {"enabled": ["specimen"]}, "employers": [],
+           "opportunities": {**cfg["opportunities"], "enabled": []}}   # hand-checked list only, no network
     with mock.patch.dict(pipeline.SOURCES, {"specimen": lambda c: specimen_jobs()}):
         pipeline.run(cfg, out)
     run = json.loads((out / "run.json").read_text())

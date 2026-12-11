@@ -124,6 +124,11 @@ class ConfigWiring(unittest.TestCase):
             for entry in CFG.get("employers", []):
                 with self.subTest(employer=entry["slug"]):
                     self.assertIsInstance(ats.fetch_employer(entry), list)
+        from fieldwork import opportunities as opps
+        with mock.patch.object(opps, "get_json", lambda *a, **k: {"data": {"oppHits": []}, "projects": []}):
+            for name in ("grantsgov", "zooniverse"):
+                with self.subTest(opportunity_source=name):
+                    self.assertIsInstance(opps.SOURCES[name](CFG), list)
         self.assertTrue(CFG["search"]["terms"])
         self.assertTrue(CFG.get("employers"))
         self.assertTrue(any("himalayas" in u for u in calls))
@@ -148,6 +153,7 @@ class Pipeline(unittest.TestCase):
             "fetch_himalayas": apis.parse_himalayas(fx("himalayas.json")),
         }
         cfg = {**CFG, "sources": {"enabled": ["usajobs", "adzuna", "himalayas"]}, "employers": []}
+        cfg.pop("opportunities", None)
         with tempfile.TemporaryDirectory() as d, mock.patch.dict(
                 pipeline.SOURCES, {k.replace("fetch_", ""): (lambda c, v=v: list(v)) for k, v in payloads.items()}):
             info = pipeline.run(cfg, Path(d))
@@ -165,6 +171,56 @@ class Pipeline(unittest.TestCase):
             again = json.loads((Path(d) / "jobs.json").read_text())
             self.assertTrue(all(first[j["id"]] == j["first_seen"] for j in again))
             self.assertFalse(any("reposted" in j["flags"] for j in again))
+
+
+class Opportunities(unittest.TestCase):
+    ICS = ("BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nSUMMARY:SLA27: Linguistic Anthropology Conference\r\n"
+           "DTSTART;VALUE=DATE:20270603\r\nDTEND;VALUE=DATE:20270606\r\nURL:https://americananthro.org/event/sla27/\r\n"
+           "LOCATION:Austin\\, TX\r\nDESCRIPTION:Submissions are due January 15\\, 2027. Early registration close\r\n s March 31\\, 2027.\r\n"
+           "END:VEVENT\r\nBEGIN:VEVENT\r\nSUMMARY:Webinar: Reviewing the year\r\nDTSTART:20261217T140000\r\n"
+           "URL:https://americananthro.org/event/x/\r\nDESCRIPTION:Join us.\r\nEND:VEVENT\r\n"
+           "BEGIN:VEVENT\r\nSUMMARY:Field School in Ethnography\r\nDTSTART;VALUE=DATE:20270601\r\n"
+           "URL:https://americananthro.org/event/y/\r\nLOCATION:Oaxaca\\, Mexico\r\nDESCRIPTION:Applications due March 1\\, 2027.\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n")
+
+    def test_ics_calls_and_deadlines(self):
+        from fieldwork.opportunities import parse_aaa_calendar, screen
+        got = parse_aaa_calendar(self.ICS, "2026-12-10")
+        self.assertEqual([o.title for o in got], ["SLA27: Linguistic Anthropology Conference", "Field School in Ethnography"])
+        sla = got[0]
+        self.assertEqual((sla.kind, sla.deadline, sla.starts, sla.location), ("call", "2027-01-15", "2027-06-03", "Austin, TX"))
+        self.assertEqual(got[1].kind, "training")
+        self.assertIsNone(screen(got[1], "2026-12-10"))            # field school abroad
+        self.assertIsNotNone(screen(sla, "2026-12-10"))
+        self.assertIsNone(screen(parse_aaa_calendar(self.ICS, "2026-12-10")[0], "2027-02-01"))  # deadline passed
+
+    def test_no_degrees_or_certificates(self):
+        from fieldwork.opportunities import Opportunity, screen
+        mk = lambda t, s="": Opportunity(kind="grant", title=t, host="", url="u", source="x", summary=s, deadline="2027-03-01")
+        self.assertIsNone(screen(mk("Master's Program in Applied Anthropology"), "2026-12-10"))
+        self.assertIsNone(screen(mk("Graduate Certificate in Qualitative Methods"), "2026-12-10"))
+        kept = screen(mk("Field School", "Certificate of completion; 6 credits"), "2026-12-10")
+        self.assertIsNotNone(kept)
+        flagged = screen(mk("Research Award", "Doctoral candidates only"), "2026-12-10")
+        self.assertIn("students-only", flagged.flags)
+
+    def test_grants_gov(self):
+        from fieldwork.opportunities import parse_grants_gov
+        o = parse_grants_gov({"data": {"oppHits": [{"id": 351234, "number": "20270101-FEL", "title": "Public Scholars",
+                                                     "agency": "National Endowment for the Humanities", "closeDate": "04/15/2027"}]}})[0]
+        self.assertEqual((o.deadline, o.host, o.url), ("2027-04-15", "National Endowment for the Humanities",
+                                                       "https://www.grants.gov/search-results-detail/351234"))
+
+    def test_zooniverse(self):
+        from fieldwork.opportunities import parse_zooniverse
+        got = parse_zooniverse({"projects": [
+            {"display_name": "Letters of a Medical Mission", "slug": "a/letters", "description": "Transcribe archival letters", "live": True},
+            {"display_name": "Galaxy Zoo", "slug": "z/gz", "description": "Classify galaxies", "live": True}]})
+        self.assertEqual([o.title for o in got], ["Letters of a Medical Mission"])
+
+    def test_curated_file_loads(self):
+        from fieldwork.opportunities import load_curated
+        xs = load_curated(Path(__file__).resolve().parent.parent / "opportunities.toml")
+        self.assertTrue(xs and all(o.url.startswith("https://") for o in xs))
 
 
 if __name__ == "__main__":

@@ -25,3 +25,15 @@ back to every source, and never resubmits listings to other job boards or search
 | Indeed | API access is for employers and integration partners, granted case by case; the site terms bind any access, including automated access |
 | LinkedIn, Glassdoor, ZipRecruiter, Monster | No public job-search API; their terms prohibit scraping |
 | AAA Anthropology Careers & Employment, AHIMA Career Assist, ASA Job Bank | No public feed confirmed. Linked from the app as saved searches until a feed or permission is confirmed |
+
+## Research opportunities (anthropology lane)
+
+| Source | Access | What it adds |
+|---|---|---|
+| [Grants.gov](https://grants.gov/api/api-guide) `search2` | Public POST, no key | Federal grants and fellowships open to individuals (eligibility code 21), by keyword |
+| [AAA events calendar](https://americananthro.org/calendar/) | Public iCalendar export | Anthropology conferences and workshops whose listings carry a call or application; deadlines are read from the listing text |
+| [Zooniverse](https://www.zooniverse.org/) projects API | Public, no key | Live volunteer research projects in history, archives, health and the social sciences |
+| `opportunities.toml` | Hand-checked | Field schools and methods training, and grants with no feed; each entry carries the date it was checked |
+
+Degree and certificate programs are excluded by rule. Field schools are limited to
+ethnographic and medical-anthropology programs in the United States or online.

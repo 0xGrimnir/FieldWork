@@ -48,3 +48,11 @@ ats = "greenhouse"
 slug = "cloverhealth"
 name = "Clover Health"
 
+
+[opportunities]
+# Research opportunities in the anthropology lane (see fieldwork/opportunities.py).
+enabled = ["grantsgov", "aaa", "zooniverse"]
+curated_file = "opportunities.toml"
+# Grants.gov keyword searches, limited to opportunities individuals may apply for.
+grant_terms = ["anthropology", "ethnography", "oral history", "health literacy", "informed consent",
+               "medical humanities", "qualitative research", "public scholar", "humanities research"]

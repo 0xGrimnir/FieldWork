@@ -32,7 +32,7 @@ def main(data_dir="data", out_dir="_site"):
     hist_path = data / "history.jsonl"
     history = [json.loads(l) for l in hist_path.read_text().splitlines() if l.strip()] if hist_path.exists() else []
     payload = {"jobs": slim, "market": load(data / "market.json", {}), "run": load(data / "run.json", {}),
-               "history": history[-120:]}
+               "history": history[-120:], "opportunities": load(data / "opportunities.json", [])}
     blob = json.dumps(payload, separators=(",", ":")).replace("<", "\\u003c")
     page = (HERE / "index.html").read_text().replace(
         "<!--FIELDWORK_DATA-->", f'<script type="application/json" id="fw-data">{blob}</script>')
