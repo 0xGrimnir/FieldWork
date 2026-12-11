@@ -13,8 +13,8 @@ back to every source, and never resubmits listings to other job boards or search
 | Himalayas | Open, no key | Show only on your own site; use the API's `applicationLink` for Apply; visible credit linking to himalayas.app; never pass listings on to other boards, aggregators, Google Jobs or LinkedIn Jobs; drop expired jobs | Remote roles |
 | Remotive | Open, no key | Link to the Remotive URL and name Remotive; never gate a listing behind a signup; listings arrive 24 h late by design | Remote roles |
 | Remote OK | Open, no key | Name Remote OK and link to its job page with a normal (followed) link | Remote roles; mostly technical, little overlap |
-| Jobicy | Open, no key | Credit Jobicy and link back | Remote roles |
-| The Muse | Public API (key optional) | Credit and link back | Mixed; verify on first live run, the API has changed recently |
+| Jobicy | Open, no key (`/api/jobs`) | Credit Jobicy and link back; mark closed jobs unavailable | Remote roles from the last 7 days |
+| The Muse | Off | — | Its public jobs API returned HTTP 404 on 10 Dec 2026; the adapter stays in the code in case it returns |
 | Jooble | Free key on request, small quota | Optional; off without a key | Broad aggregator |
 | Employer boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workable) | Public read-only postings endpoints the platforms publish for career sites | Read only; never touch the apply endpoints | Whichever employers are listed in `config.toml` |
 

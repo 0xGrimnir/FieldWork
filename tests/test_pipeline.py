@@ -99,6 +99,32 @@ class Parsers(unittest.TestCase):
         self.assertIsNone(ats.detect("https://example.com/careers"))
 
 
+class ConfigWiring(unittest.TestCase):
+    """Every fetcher must run against the real config.toml. Catches keys that
+    land in the wrong TOML table, which a parser-only test cannot see."""
+
+    def test_every_source_reads_its_config(self):
+        env = {"USAJOBS_API_KEY": "k", "USAJOBS_EMAIL": "e@x", "ADZUNA_APP_ID": "i",
+               "ADZUNA_APP_KEY": "k", "JOOBLE_API_KEY": "k"}
+        calls = []
+
+        def fake(url, params=None, headers=None, body=None, timeout=25.0):
+            calls.append(url)
+            return [] if "remoteok" in url else {"jobs": [], "results": [], "content": [], "page_count": 0}
+
+        with mock.patch.dict("os.environ", env), mock.patch.object(apis, "get_json", fake), \
+                mock.patch.object(ats, "get_json", fake):
+            for name, fetch in pipeline.SOURCES.items():
+                with self.subTest(source=name):
+                    self.assertIsInstance(fetch(CFG), list)
+            for entry in CFG.get("employers", []):
+                with self.subTest(employer=entry["slug"]):
+                    self.assertIsInstance(ats.fetch_employer(entry), list)
+        self.assertTrue(CFG["search"]["terms"])
+        self.assertTrue(CFG.get("employers"))
+        self.assertTrue(any("himalayas" in u for u in calls))
+
+
 class Pipeline(unittest.TestCase):
     def test_dedup_prefers_employer_board(self):
         a = Job("adzuna", "1", "Medicaid Program Manager", "Acme Health Inc", "u", city="Indianapolis")

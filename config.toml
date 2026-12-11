@@ -1,23 +1,25 @@
 # Fieldwork configuration. Keys never live here: set them as environment
-# variables (locally) or repository secrets (GitHub Actions). See README.
+# variables (locally) or repository secrets (GitHub Actions). See SETUP.md.
 
 [home]
 label = "Indianapolis, IN"
 adzuna_where = "Indianapolis, Indiana"
 radius_km = 60
-themuse_location = "Indianapolis, IN"
 
 [profile]
-# Jobs whose top of range annualizes below this are flagged "below-floor".
+# Default for the pay-floor filter; jobs whose top of range annualizes below it
+# are flagged "below-floor".
 salary_floor = 55000
 
 [sources]
 # Remove a name to turn a source off. jooble only runs if JOOBLE_API_KEY is set.
-enabled = ["usajobs", "adzuna", "themuse", "himalayas", "remotive", "jobicy", "remoteok", "jooble"]
+# The Muse is off: its public jobs API returned 404 in December 2026.
+enabled = ["usajobs", "adzuna", "himalayas", "remotive", "jobicy", "remoteok", "jooble"]
 
+[search]
 # Free-text searches for keyword sources (Adzuna, Himalayas, Remotive, Jooble).
 # Every result still has to pass the taxonomy, so broad terms are safe.
-search_terms = [
+terms = [
   "medicaid", "managed care", "LTSS", "health plan operations", "claims operations",
   "provider data", "enrollment specialist", "appeals and grievances",
   "health information management", "data integrity healthcare", "data governance healthcare",
@@ -26,14 +28,42 @@ search_terms = [
   "anthropology", "ethnographic", "sociology", "survey research", "program evaluation",
   "health literacy", "health equity", "healthcare operations manager",
 ]
-usajobs_keywords = ["Medicaid", "health literacy", "informed consent"]
-themuse_categories = ["Healthcare", "Data and Analytics", "Project Management", "Science and Engineering"]
-jobicy_tags = ["healthcare", "medicaid", "research", "data"]
+himalayas_pages = 2
+usajobs_keywords = ["Medicaid", "health literacy", "informed consent", "health system specialist"]
+# Jobicy keyword search: commas mean OR.
+jobicy_tag = "medicaid,healthcare,health plan,claims,research coordinator,patient experience,health equity,anthropology,sociology,data governance"
 jooble_max_terms = 6
 
 # Employer boards, read straight from their applicant tracking system.
-# Paste a careers URL into `python -m fieldwork.add <url>` to get the line.
-# Verify each slug resolves before relying on it.
-employers = [
-  # { ats = "greenhouse", slug = "example", name = "Example Health" },
-]
+# `python -m fieldwork.add <careers url> "Name"` prints a block to paste here.
+# Greenhouse boards report their own name, so a wrong slug can't mislabel jobs.
+# These are candidates: run.json shows which resolved; delete any that error.
+[[employers]]
+ats = "greenhouse"
+slug = "oscar"
+name = "Oscar Health"
+
+[[employers]]
+ats = "greenhouse"
+slug = "cityblockhealth"
+name = "Cityblock Health"
+
+[[employers]]
+ats = "greenhouse"
+slug = "cloverhealth"
+name = "Clover Health"
+
+[[employers]]
+ats = "greenhouse"
+slug = "devotedhealth"
+name = "Devoted Health"
+
+[[employers]]
+ats = "greenhouse"
+slug = "includedhealth"
+name = "Included Health"
+
+[[employers]]
+ats = "greenhouse"
+slug = "alignmenthealth"
+name = "Alignment Health"

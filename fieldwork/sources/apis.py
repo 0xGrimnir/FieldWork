@@ -73,7 +73,7 @@ def fetch_usajobs(cfg: dict) -> list[Job]:
     headers = {"Host": "data.usajobs.gov", "User-Agent": email, "Authorization-Key": key}
     jobs: list[Job] = []
     queries = [{"JobCategoryCode": ";".join(ALL_USAJOBS_SERIES)}]
-    queries += [{"Keyword": k} for k in cfg.get("usajobs_keywords", [])]
+    queries += [{"Keyword": k} for k in cfg["search"].get("usajobs_keywords", [])]
     for q in queries:
         for page in range(1, 6):
             payload = get_json("https://data.usajobs.gov/api/search", {**q, "ResultsPerPage": 500,
@@ -117,7 +117,7 @@ def fetch_adzuna(cfg: dict) -> list[Job]:
         raise FetchError("adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY")
     jobs: list[Job] = []
     base = {"app_id": app_id, "app_key": app_key, "results_per_page": 50, "max_days_old": 30}
-    for term in cfg["search_terms"]:
+    for term in cfg["search"]["terms"]:
         jobs += parse_adzuna(get_json("https://api.adzuna.com/v1/api/jobs/us/search/1",
                                       {**base, "what": term}))
         jobs += parse_adzuna(get_json("https://api.adzuna.com/v1/api/jobs/us/search/1",
@@ -148,8 +148,8 @@ def parse_themuse(payload: dict) -> list[Job]:
 
 def fetch_themuse(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
-    params = {"category": cfg.get("themuse_categories", []),
-              "location": [cfg["home"]["themuse_location"], "Flexible / Remote"]}
+    params = {"category": cfg["search"].get("themuse_categories", []),
+              "location": [cfg["home"].get("themuse_location", "Indianapolis, IN"), "Flexible / Remote"]}
     if os.environ.get("THEMUSE_API_KEY"):
         params["api_key"] = os.environ["THEMUSE_API_KEY"]
     for page in range(0, 10):
@@ -176,7 +176,8 @@ def parse_himalayas(payload: dict) -> list[Job]:
             location=f"Remote ({restr})", country="US" if "United States" in restr else "",
             work_mode="remote", employment=infer_employment(r.get("title", ""), body, r.get("employmentType", "")),
             salary_min=r.get("minSalary"), salary_max=r.get("maxSalary"),
-            salary_period="year" if r.get("minSalary") else "",
+            salary_period=("hour" if "hour" in str(r.get("salaryPeriod", "")).lower() else "year")
+            if r.get("minSalary") else "",
             posted_at=iso(r.get("pubDate")), closes_at=iso(r.get("expiryDate")),
             description=body, attribution=ATTRIBUTION["himalayas"],
         ))
@@ -185,9 +186,13 @@ def parse_himalayas(payload: dict) -> list[Job]:
 
 def fetch_himalayas(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
-    for term in cfg["search_terms"]:
-        jobs += parse_himalayas(get_json("https://himalayas.app/jobs/api/search",
-                                         {"q": term, "country": "US", "sort": "recent"}))
+    for term in cfg["search"]["terms"]:
+        for page in range(1, cfg["search"].get("himalayas_pages", 2) + 1):
+            batch = parse_himalayas(get_json("https://himalayas.app/jobs/api/search",
+                                             {"q": term, "country": "US", "sort": "recent", "page": page}))
+            jobs += batch
+            if len(batch) < 20:
+                break
     return jobs
 
 
@@ -214,7 +219,7 @@ def parse_remotive(payload: dict) -> list[Job]:
 
 def fetch_remotive(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
-    for term in cfg["search_terms"]:
+    for term in cfg["search"]["terms"]:
         jobs += parse_remotive(get_json("https://remotive.com/api/remote-jobs", {"search": term}))
     return jobs
 
@@ -256,8 +261,10 @@ def parse_jobicy(payload: dict) -> list[Job]:
             company=r.get("companyName", ""), url=r.get("url", ""), apply_url=r.get("url", ""),
             location=f"Remote ({r.get('jobGeo') or 'Anywhere'})", work_mode="remote",
             employment=infer_employment(r.get("jobTitle", ""), body, " ".join(r.get("jobType") or [])),
-            salary_min=r.get("annualSalaryMin"), salary_max=r.get("annualSalaryMax"),
-            salary_period="year" if r.get("annualSalaryMin") else "",
+            salary_min=r.get("salaryMin") or r.get("annualSalaryMin"),
+            salary_max=r.get("salaryMax") or r.get("annualSalaryMax"),
+            salary_period=("hour" if "hour" in str(r.get("salaryPeriod", "")).lower() else "year")
+            if (r.get("salaryMin") or r.get("annualSalaryMin")) else "",
             posted_at=iso(r.get("pubDate")), description=body, attribution=ATTRIBUTION["jobicy"],
         ))
     return out
@@ -265,9 +272,14 @@ def parse_jobicy(payload: dict) -> list[Job]:
 
 def fetch_jobicy(cfg: dict) -> list[Job]:
     jobs: list[Job] = []
-    for term in cfg.get("jobicy_tags", []):
-        jobs += parse_jobicy(get_json("https://jobicy.com/api/v2/remote-jobs",
-                                      {"count": 50, "geo": "usa", "tag": term}))
+    # One OR-query over all tags; the feed covers the last 7 days.
+    params = {"count": 100, "geo": "usa", "tag": cfg["search"]["jobicy_tag"]}
+    for _ in range(5):
+        payload = get_json("https://jobicy.com/api/jobs", params)
+        jobs += parse_jobicy(payload)
+        if not payload.get("hasMore") or not payload.get("nextCursor"):
+            break
+        params["cursor"] = payload["nextCursor"]
     return jobs
 
 
@@ -294,7 +306,7 @@ def fetch_jooble(cfg: dict) -> list[Job]:
     if not key:
         raise FetchError("jooble: no JOOBLE_API_KEY (optional source)")
     jobs: list[Job] = []
-    for term in cfg["search_terms"][: cfg.get("jooble_max_terms", 6)]:
+    for term in cfg["search"]["terms"][: cfg["search"].get("jooble_max_terms", 6)]:
         jobs += parse_jooble(get_json(f"https://jooble.org/api/{key}",
                                       body={"keywords": term, "location": cfg["home"]["adzuna_where"]}))
     return jobs

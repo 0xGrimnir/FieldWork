@@ -128,5 +128,10 @@ ENDPOINTS = {
 
 def fetch_employer(entry: dict) -> list[Job]:
     url, params, parse = ENDPOINTS[entry["ats"]]
+    name = entry.get("name") or entry["slug"]
+    if entry["ats"] == "greenhouse":
+        # Use the name the board reports, so a mistaken slug can't mislabel jobs.
+        meta = get_json(f"https://boards-api.greenhouse.io/v1/boards/{entry['slug']}")
+        name = meta.get("name") or name
     payload = get_json(url.format(slug=entry["slug"]), params)
-    return parse(payload, entry.get("name") or entry["slug"], entry["slug"])
+    return parse(payload, name, entry["slug"])

@@ -1,7 +1,7 @@
 name: refresh
 
 # Daily: fetch and score listings, commit the data, publish the site.
-# On a push: rebuild and publish the site from the data already committed.
+# A push does the same, so a code change is tested against live sources at once.
 on:
   schedule:
     - cron: "41 10 * * *"     # 05:41 Eastern standard time (06:41 during daylight time)
@@ -42,7 +42,6 @@ jobs:
         run: python -m unittest discover -s tests -t .
 
       - name: Fetch and score
-        if: github.event_name != 'push'
         env:
           FIELDWORK_CONTACT: ${{ secrets.FIELDWORK_CONTACT }}
           USAJOBS_EMAIL: ${{ secrets.USAJOBS_EMAIL }}
@@ -54,7 +53,6 @@ jobs:
         run: python -m fieldwork.pipeline
 
       - name: Commit data
-        if: github.event_name != 'push'
         run: |
           git config user.name "fieldwork-bot"
           git config user.email "fieldwork-bot@users.noreply.github.com"
