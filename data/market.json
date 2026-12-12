@@ -1,29 +1,33 @@
 {
- "generated_at": "2026-12-11T03:33:45+00:00",
- "total": 178,
+ "generated_at": "2026-12-12T03:47:43+00:00",
+ "total": 198,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 26,
+   "count": 32,
    "work_mode": {
-    "remote": 26
+    "remote": 32
    },
    "near_home": 0,
-   "permanent": 23,
-   "step_up": 8,
-   "salary_disclosed": 17,
-   "salary_median": 98894,
+   "permanent": 28,
+   "step_up": 11,
+   "salary_disclosed": 24,
+   "salary_median": 120629,
    "top_employers": [
     [
      "Molina Healthcare",
      4
     ],
     [
-     "Humana",
+     "Waymark",
      2
     ],
     [
-     "EnableComp",
+     "Centene Corporation",
+     2
+    ],
+    [
+     "Humana",
      2
     ],
     [
@@ -31,34 +35,30 @@
      2
     ],
     [
-     "Waymark",
-     1
-    ],
-    [
-     "Charlie Health",
+     "Accenture",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 101,
+   "count": 109,
    "work_mode": {
-    "remote": 90,
+    "remote": 98,
     "hybrid": 11
    },
    "near_home": 0,
-   "permanent": 73,
-   "step_up": 32,
-   "salary_disclosed": 74,
-   "salary_median": 115912,
+   "permanent": 80,
+   "step_up": 37,
+   "salary_disclosed": 84,
+   "salary_median": 120314,
    "top_employers": [
     [
      "Oscar Health",
-     19
+     20
     ],
     [
-     "Navitus Health Solutions",
+     "Molina Healthcare",
      5
     ],
     [
@@ -66,7 +66,7 @@
      4
     ],
     [
-     "Molina Healthcare",
+     "Navitus Health Solutions",
      4
     ],
     [
@@ -74,34 +74,30 @@
      3
     ],
     [
-     "HealthEdge",
+     "Waymark",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 30,
+   "count": 29,
    "work_mode": {
-    "remote": 28,
+    "remote": 27,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 25,
+   "permanent": 22,
    "step_up": 9,
-   "salary_disclosed": 17,
-   "salary_median": 72500,
+   "salary_disclosed": 19,
+   "salary_median": 75000,
    "top_employers": [
     [
+     "Oscar Health",
+     3
+    ],
+    [
      "Humana",
-     2
-    ],
-    [
-     "EnableComp",
-     2
-    ],
-    [
-     "Lifelancer",
      2
     ],
     [
@@ -109,27 +105,31 @@
      2
     ],
     [
-     "Oscar Health",
-     2
+     "Allara Health",
+     1
     ],
     [
-     "Allara Health",
+     "Blue Zones Health",
+     1
+    ],
+    [
+     "Penn Mutual",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 40,
+   "count": 46,
    "work_mode": {
-    "remote": 37,
+    "remote": 43,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 34,
-   "step_up": 16,
-   "salary_disclosed": 28,
-   "salary_median": 137020,
+   "permanent": 40,
+   "step_up": 20,
+   "salary_disclosed": 33,
+   "salary_median": 132040,
    "top_employers": [
     [
      "Bask Health",
@@ -148,25 +148,25 @@
      2
     ],
     [
-     "Institute for Healthcare Improvement",
+     "Molina Healthcare",
      2
     ],
     [
-     "Dane Street",
+     "Institute for Healthcare Improvement",
      2
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 39,
+   "count": 38,
    "work_mode": {
-    "remote": 39
+    "remote": 38
    },
    "near_home": 0,
-   "permanent": 36,
-   "step_up": 29,
-   "salary_disclosed": 33,
+   "permanent": 35,
+   "step_up": 28,
+   "salary_disclosed": 31,
    "salary_median": 193000,
    "top_employers": [
     [
@@ -197,12 +197,12 @@
   },
   "anthropology": {
    "label": "Anthropology",
-   "count": 8,
+   "count": 7,
    "work_mode": {
-    "remote": 8
+    "remote": 7
    },
    "near_home": 0,
-   "permanent": 4,
+   "permanent": 3,
    "step_up": 4,
    "salary_disclosed": 4,
    "salary_median": 142600,
@@ -220,15 +220,15 @@
      1
     ],
     [
-     "Allegiance Mobile Health",
-     1
-    ],
-    [
      "EXP",
      1
     ],
     [
      "Invisible Technologies",
+     1
+    ],
+    [
+     "Northampton Community College",
      1
     ]
    ]
@@ -273,16 +273,16 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 30,
+   "count": 39,
    "work_mode": {
-    "remote": 28,
+    "remote": 37,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 26,
-   "step_up": 23,
-   "salary_disclosed": 24,
-   "salary_median": 136086,
+   "permanent": 35,
+   "step_up": 32,
+   "salary_disclosed": 32,
+   "salary_median": 153705,
    "top_employers": [
     [
      "SCAN",
@@ -293,19 +293,19 @@
      3
     ],
     [
+     "Centene Corporation",
+     2
+    ],
+    [
      "Institute for Healthcare Improvement",
      2
     ],
     [
+     "Appen Butler Hill Inc",
+     2
+    ],
+    [
      "Aurora Healthcare",
-     1
-    ],
-    [
-     "HealthEdge",
-     1
-    ],
-    [
-     "Humana",
      1
     ]
    ]
@@ -346,9 +346,9 @@
   }
  },
  "sources": {
-  "himalayas": 147,
-  "jobicy": 9,
-  "greenhouse": 21,
+  "himalayas": 164,
+  "jobicy": 11,
+  "greenhouse": 22,
   "remoteok": 1
  },
  "codebook": [
