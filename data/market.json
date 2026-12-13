@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:47:43+00:00",
+ "generated_at": "2026-12-13T02:22:22+00:00",
  "total": 198,
  "lanes": {
   "medicaid": {
@@ -9,22 +9,14 @@
     "remote": 32
    },
    "near_home": 0,
-   "permanent": 28,
-   "step_up": 11,
-   "salary_disclosed": 24,
+   "permanent": 27,
+   "step_up": 8,
+   "salary_disclosed": 22,
    "salary_median": 120629,
    "top_employers": [
     [
      "Molina Healthcare",
-     4
-    ],
-    [
-     "Waymark",
-     2
-    ],
-    [
-     "Centene Corporation",
-     2
+     5
     ],
     [
      "Humana",
@@ -35,22 +27,30 @@
      2
     ],
     [
+     "CareSource",
+     2
+    ],
+    [
      "Accenture",
+     1
+    ],
+    [
+     "Peraton",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 109,
+   "count": 106,
    "work_mode": {
-    "remote": 98,
+    "remote": 95,
     "hybrid": 11
    },
    "near_home": 0,
-   "permanent": 80,
-   "step_up": 37,
-   "salary_disclosed": 84,
+   "permanent": 76,
+   "step_up": 34,
+   "salary_disclosed": 80,
    "salary_median": 120314,
    "top_employers": [
     [
@@ -59,7 +59,7 @@
     ],
     [
      "Molina Healthcare",
-     5
+     6
     ],
     [
      "SCAN",
@@ -67,30 +67,30 @@
     ],
     [
      "Navitus Health Solutions",
-     4
-    ],
-    [
-     "Oscar",
      3
     ],
     [
-     "Waymark",
+     "HealthEdge",
+     2
+    ],
+    [
+     "Lyra Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 29,
+   "count": 26,
    "work_mode": {
-    "remote": 27,
+    "remote": 24,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 22,
-   "step_up": 9,
-   "salary_disclosed": 19,
-   "salary_median": 75000,
+   "permanent": 19,
+   "step_up": 8,
+   "salary_disclosed": 16,
+   "salary_median": 105000,
    "top_employers": [
     [
      "Oscar Health",
@@ -98,10 +98,6 @@
     ],
     [
      "Humana",
-     2
-    ],
-    [
-     "Datavant",
      2
     ],
     [
@@ -115,20 +111,24 @@
     [
      "Penn Mutual",
      1
+    ],
+    [
+     "Precision Medicine Group",
+     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 46,
+   "count": 42,
    "work_mode": {
-    "remote": 43,
+    "remote": 39,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 40,
-   "step_up": 20,
-   "salary_disclosed": 33,
+   "permanent": 36,
+   "step_up": 16,
+   "salary_disclosed": 29,
    "salary_median": 132040,
    "top_employers": [
     [
@@ -152,19 +152,19 @@
      2
     ],
     [
-     "Institute for Healthcare Improvement",
+     "Dane Street",
      2
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 38,
+   "count": 39,
    "work_mode": {
-    "remote": 38
+    "remote": 39
    },
    "near_home": 0,
-   "permanent": 35,
+   "permanent": 36,
    "step_up": 28,
    "salary_disclosed": 31,
    "salary_median": 193000,
@@ -235,15 +235,15 @@
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 8,
+   "count": 10,
    "work_mode": {
-    "remote": 8
+    "remote": 10
    },
    "near_home": 0,
-   "permanent": 4,
-   "step_up": 6,
-   "salary_disclosed": 1,
-   "salary_median": 202850,
+   "permanent": 5,
+   "step_up": 7,
+   "salary_disclosed": 2,
+   "salary_median": 138925,
    "top_employers": [
     [
      "IMS Legal Strategies",
@@ -254,6 +254,10 @@
      2
     ],
     [
+     "MCD Global Health",
+     1
+    ],
+    [
      "ICF",
      1
     ],
@@ -262,26 +266,22 @@
      1
     ],
     [
-     "Gwinnett Technical College",
-     1
-    ],
-    [
-     "Handshake",
+     "American Institutes for Research",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 39,
+   "count": 42,
    "work_mode": {
-    "remote": 37,
+    "remote": 40,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 35,
-   "step_up": 32,
-   "salary_disclosed": 32,
+   "permanent": 38,
+   "step_up": 34,
+   "salary_disclosed": 34,
    "salary_median": 153705,
    "top_employers": [
     [
@@ -293,16 +293,16 @@
      3
     ],
     [
-     "Centene Corporation",
-     2
-    ],
-    [
-     "Institute for Healthcare Improvement",
-     2
-    ],
-    [
      "Appen Butler Hill Inc",
+     3
+    ],
+    [
+     "Lyra Health",
      2
+    ],
+    [
+     "MCD Global Health",
+     1
     ],
     [
      "Aurora Healthcare",
@@ -346,8 +346,8 @@
   }
  },
  "sources": {
-  "himalayas": 164,
-  "jobicy": 11,
+  "himalayas": 167,
+  "jobicy": 8,
   "greenhouse": 22,
   "remoteok": 1
  },
