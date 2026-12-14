@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-13T02:22:22+00:00",
- "total": 198,
+ "generated_at": "2026-12-14T02:14:09+00:00",
+ "total": 209,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
@@ -11,7 +11,7 @@
    "near_home": 0,
    "permanent": 27,
    "step_up": 8,
-   "salary_disclosed": 22,
+   "salary_disclosed": 20,
    "salary_median": 120629,
    "top_employers": [
     [
@@ -20,6 +20,10 @@
     ],
     [
      "Humana",
+     3
+    ],
+    [
+     "Bamboo Health",
      2
     ],
     [
@@ -33,25 +37,21 @@
     [
      "Accenture",
      1
-    ],
-    [
-     "Peraton",
-     1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 106,
+   "count": 111,
    "work_mode": {
-    "remote": 95,
+    "remote": 100,
     "hybrid": 11
    },
    "near_home": 0,
-   "permanent": 76,
-   "step_up": 34,
-   "salary_disclosed": 80,
-   "salary_median": 120314,
+   "permanent": 80,
+   "step_up": 37,
+   "salary_disclosed": 82,
+   "salary_median": 119350,
    "top_employers": [
     [
      "Oscar Health",
@@ -63,18 +63,18 @@
     ],
     [
      "SCAN",
-     4
+     5
     ],
     [
      "Navitus Health Solutions",
      3
     ],
     [
-     "HealthEdge",
-     2
+     "Humana",
+     3
     ],
     [
-     "Lyra Health",
+     "HealthEdge",
      2
     ]
    ]
@@ -89,8 +89,8 @@
    "near_home": 0,
    "permanent": 19,
    "step_up": 8,
-   "salary_disclosed": 16,
-   "salary_median": 105000,
+   "salary_disclosed": 17,
+   "salary_median": 100000,
    "top_employers": [
     [
      "Oscar Health",
@@ -120,15 +120,15 @@
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 42,
+   "count": 44,
    "work_mode": {
-    "remote": 39,
+    "remote": 41,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 36,
+   "permanent": 38,
    "step_up": 16,
-   "salary_disclosed": 29,
+   "salary_disclosed": 31,
    "salary_median": 132040,
    "top_employers": [
     [
@@ -159,14 +159,14 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 39,
+   "count": 41,
    "work_mode": {
-    "remote": 39
+    "remote": 41
    },
    "near_home": 0,
-   "permanent": 36,
-   "step_up": 28,
-   "salary_disclosed": 31,
+   "permanent": 38,
+   "step_up": 29,
+   "salary_disclosed": 33,
    "salary_median": 193000,
    "top_employers": [
     [
@@ -197,15 +197,15 @@
   },
   "anthropology": {
    "label": "Anthropology",
-   "count": 7,
+   "count": 9,
    "work_mode": {
-    "remote": 7
+    "remote": 9
    },
    "near_home": 0,
-   "permanent": 3,
-   "step_up": 4,
-   "salary_disclosed": 4,
-   "salary_median": 142600,
+   "permanent": 5,
+   "step_up": 5,
+   "salary_disclosed": 5,
+   "salary_median": 150000,
    "top_employers": [
     [
      "SME Careers",
@@ -216,37 +216,41 @@
      1
     ],
     [
+     "Synergy Healthcare Services",
+     1
+    ],
+    [
      "AECOM",
      1
     ],
     [
+     "American Institutes for Research",
+     1
+    ],
+    [
      "EXP",
-     1
-    ],
-    [
-     "Invisible Technologies",
-     1
-    ],
-    [
-     "Northampton Community College",
      1
     ]
    ]
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 10,
+   "count": 12,
    "work_mode": {
-    "remote": 10
+    "remote": 12
    },
    "near_home": 0,
-   "permanent": 5,
-   "step_up": 7,
-   "salary_disclosed": 2,
-   "salary_median": 138925,
+   "permanent": 7,
+   "step_up": 8,
+   "salary_disclosed": 4,
+   "salary_median": 112500,
    "top_employers": [
     [
      "IMS Legal Strategies",
+     2
+    ],
+    [
+     "American Institutes for Research",
      2
     ],
     [
@@ -264,10 +268,6 @@
     [
      "ThinkGen",
      1
-    ],
-    [
-     "American Institutes for Research",
-     1
     ]
    ]
   },
@@ -279,17 +279,13 @@
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 38,
-   "step_up": 34,
-   "salary_disclosed": 34,
-   "salary_median": 153705,
+   "permanent": 36,
+   "step_up": 36,
+   "salary_disclosed": 33,
+   "salary_median": 154318,
    "top_employers": [
     [
      "SCAN",
-     3
-    ],
-    [
-     "Oscar Health",
      3
     ],
     [
@@ -297,7 +293,11 @@
      3
     ],
     [
-     "Lyra Health",
+     "Oscar Health",
+     3
+    ],
+    [
+     "Coinbase",
      2
     ],
     [
@@ -312,14 +312,14 @@
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 5,
+   "count": 7,
    "work_mode": {
-    "remote": 5
+    "remote": 7
    },
    "near_home": 0,
-   "permanent": 4,
+   "permanent": 6,
    "step_up": 0,
-   "salary_disclosed": 3,
+   "salary_disclosed": 5,
    "salary_median": 198700,
    "top_employers": [
     [
@@ -339,17 +339,21 @@
      1
     ],
     [
-     "Lifelancer",
+     "Epita",
+     1
+    ],
+    [
+     "Boston Medical Center",
      1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 167,
-  "jobicy": 8,
+  "himalayas": 177,
+  "jobicy": 7,
   "greenhouse": 22,
-  "remoteok": 1
+  "remoteok": 3
  },
  "codebook": [
   {
