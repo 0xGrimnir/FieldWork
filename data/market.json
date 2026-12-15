@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-14T02:14:09+00:00",
- "total": 209,
+ "generated_at": "2026-12-15T07:59:33+00:00",
+ "total": 194,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 32,
+   "count": 39,
    "work_mode": {
-    "remote": 32
+    "remote": 39
    },
    "near_home": 0,
-   "permanent": 27,
-   "step_up": 8,
-   "salary_disclosed": 20,
-   "salary_median": 120629,
+   "permanent": 33,
+   "step_up": 9,
+   "salary_disclosed": 25,
+   "salary_median": 118700,
    "top_employers": [
     [
      "Molina Healthcare",
@@ -20,7 +20,7 @@
     ],
     [
      "Humana",
-     3
+     5
     ],
     [
      "Bamboo Health",
@@ -31,31 +31,35 @@
      2
     ],
     [
-     "CareSource",
-     2
+     "Accenture",
+     1
     ],
     [
-     "Accenture",
+     "Peraton",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 111,
+   "count": 113,
    "work_mode": {
-    "remote": 100,
+    "remote": 102,
     "hybrid": 11
    },
    "near_home": 0,
-   "permanent": 80,
-   "step_up": 37,
-   "salary_disclosed": 82,
-   "salary_median": 119350,
+   "permanent": 84,
+   "step_up": 36,
+   "salary_disclosed": 83,
+   "salary_median": 120629,
    "top_employers": [
     [
      "Oscar Health",
-     20
+     18
+    ],
+    [
+     "Humana",
+     6
     ],
     [
      "Molina Healthcare",
@@ -70,70 +74,66 @@
      3
     ],
     [
-     "Humana",
-     3
-    ],
-    [
-     "HealthEdge",
+     "Lyra Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 26,
+   "count": 25,
    "work_mode": {
-    "remote": 24,
+    "remote": 23,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 19,
+   "permanent": 20,
    "step_up": 8,
-   "salary_disclosed": 17,
-   "salary_median": 100000,
+   "salary_disclosed": 18,
+   "salary_median": 68550,
    "top_employers": [
     [
-     "Oscar Health",
-     3
-    ],
-    [
      "Humana",
+     6
+    ],
+    [
+     "Oscar Health",
      2
-    ],
-    [
-     "Allara Health",
-     1
-    ],
-    [
-     "Blue Zones Health",
-     1
     ],
     [
      "Penn Mutual",
      1
     ],
     [
+     "EnableComp",
+     1
+    ],
+    [
      "Precision Medicine Group",
+     1
+    ],
+    [
+     "AlphaHire",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 44,
+   "count": 39,
    "work_mode": {
-    "remote": 41,
+    "remote": 36,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 38,
-   "step_up": 16,
-   "salary_disclosed": 31,
-   "salary_median": 132040,
+   "permanent": 34,
+   "step_up": 15,
+   "salary_disclosed": 26,
+   "salary_median": 132020,
    "top_employers": [
     [
      "Bask Health",
-     4
+     5
     ],
     [
      "Oscar Health",
@@ -159,22 +159,22 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 41,
+   "count": 34,
    "work_mode": {
-    "remote": 41
+    "remote": 34
    },
    "near_home": 0,
-   "permanent": 38,
-   "step_up": 29,
-   "salary_disclosed": 33,
-   "salary_median": 193000,
+   "permanent": 32,
+   "step_up": 23,
+   "salary_disclosed": 30,
+   "salary_median": 178050,
    "top_employers": [
     [
      "Lifelancer",
-     17
+     11
     ],
     [
-     "IMS Legal Strategies",
+     "Johns Hopkins University",
      2
     ],
     [
@@ -186,11 +186,11 @@
      1
     ],
     [
-     "Johns Hopkins University",
+     "UNAVAILABLE",
      1
     ],
     [
-     "UNAVAILABLE",
+     "Candel Therapeutics",
      1
     ]
    ]
@@ -204,8 +204,8 @@
    "near_home": 0,
    "permanent": 5,
    "step_up": 5,
-   "salary_disclosed": 5,
-   "salary_median": 150000,
+   "salary_disclosed": 6,
+   "salary_median": 142600,
    "top_employers": [
     [
      "SME Careers",
@@ -213,10 +213,6 @@
     ],
     [
      "ICF",
-     1
-    ],
-    [
-     "Synergy Healthcare Services",
      1
     ],
     [
@@ -228,6 +224,10 @@
      1
     ],
     [
+     "St. Charles Health System",
+     1
+    ],
+    [
      "EXP",
      1
     ]
@@ -235,23 +235,19 @@
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 12,
+   "count": 10,
    "work_mode": {
-    "remote": 12
+    "remote": 10
    },
    "near_home": 0,
-   "permanent": 7,
-   "step_up": 8,
-   "salary_disclosed": 4,
-   "salary_median": 112500,
+   "permanent": 5,
+   "step_up": 5,
+   "salary_disclosed": 5,
+   "salary_median": 150000,
    "top_employers": [
     [
-     "IMS Legal Strategies",
-     2
-    ],
-    [
      "American Institutes for Research",
-     2
+     3
     ],
     [
      "SME Careers",
@@ -266,30 +262,30 @@
      1
     ],
     [
-     "ThinkGen",
+     "Boston Medical Center",
+     1
+    ],
+    [
+     "Gwinnett Technical College",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 42,
+   "count": 40,
    "work_mode": {
-    "remote": 40,
+    "remote": 38,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 36,
-   "step_up": 36,
-   "salary_disclosed": 33,
-   "salary_median": 154318,
+   "permanent": 35,
+   "step_up": 33,
+   "salary_disclosed": 30,
+   "salary_median": 144500,
    "top_employers": [
     [
      "SCAN",
-     3
-    ],
-    [
-     "Appen Butler Hill Inc",
      3
     ],
     [
@@ -297,7 +293,11 @@
      3
     ],
     [
-     "Coinbase",
+     "Lyra Health",
+     2
+    ],
+    [
+     "Rocket Money",
      2
     ],
     [
@@ -319,11 +319,15 @@
    "near_home": 0,
    "permanent": 6,
    "step_up": 0,
-   "salary_disclosed": 5,
-   "salary_median": 198700,
+   "salary_disclosed": 4,
+   "salary_median": 176850,
    "top_employers": [
     [
      "AlphaHire",
+     1
+    ],
+    [
+     "Machinify",
      1
     ],
     [
@@ -339,10 +343,6 @@
      1
     ],
     [
-     "Epita",
-     1
-    ],
-    [
      "Boston Medical Center",
      1
     ]
@@ -350,10 +350,10 @@
   }
  },
  "sources": {
-  "himalayas": 177,
-  "jobicy": 7,
-  "greenhouse": 22,
-  "remoteok": 3
+  "himalayas": 167,
+  "jobicy": 6,
+  "greenhouse": 20,
+  "remoteok": 1
  },
  "codebook": [
   {
