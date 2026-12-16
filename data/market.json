@@ -1,33 +1,33 @@
 {
- "generated_at": "2026-12-15T07:59:33+00:00",
- "total": 194,
+ "generated_at": "2026-12-16T04:54:04+00:00",
+ "total": 189,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 39,
+   "count": 33,
    "work_mode": {
-    "remote": 39
+    "remote": 33
    },
    "near_home": 0,
-   "permanent": 33,
+   "permanent": 29,
    "step_up": 9,
-   "salary_disclosed": 25,
-   "salary_median": 118700,
+   "salary_disclosed": 21,
+   "salary_median": 97800,
    "top_employers": [
     [
      "Molina Healthcare",
      5
     ],
     [
-     "Humana",
-     5
+     "Peraton",
+     2
     ],
     [
      "Bamboo Health",
      2
     ],
     [
-     "Oscar Health",
+     "Humana",
      2
     ],
     [
@@ -35,31 +35,27 @@
      1
     ],
     [
-     "Peraton",
+     "Arcadia",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 113,
+   "count": 102,
    "work_mode": {
-    "remote": 102,
-    "hybrid": 11
+    "remote": 94,
+    "hybrid": 8
    },
    "near_home": 0,
-   "permanent": 84,
-   "step_up": 36,
-   "salary_disclosed": 83,
-   "salary_median": 120629,
+   "permanent": 76,
+   "step_up": 37,
+   "salary_disclosed": 73,
+   "salary_median": 123006,
    "top_employers": [
     [
      "Oscar Health",
-     18
-    ],
-    [
-     "Humana",
-     6
+     15
     ],
     [
      "Molina Healthcare",
@@ -76,33 +72,33 @@
     [
      "Lyra Health",
      2
+    ],
+    [
+     "Bamboo Health",
+     2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 25,
+   "count": 23,
    "work_mode": {
-    "remote": 23,
-    "hybrid": 2
+    "remote": 20,
+    "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 20,
-   "step_up": 8,
-   "salary_disclosed": 18,
-   "salary_median": 68550,
+   "permanent": 17,
+   "step_up": 7,
+   "salary_disclosed": 15,
+   "salary_median": 95900,
    "top_employers": [
     [
      "Humana",
-     6
+     3
     ],
     [
      "Oscar Health",
-     2
-    ],
-    [
-     "Penn Mutual",
-     1
+     3
     ],
     [
      "EnableComp",
@@ -115,21 +111,25 @@
     [
      "AlphaHire",
      1
+    ],
+    [
+     "SIHO Insurance Services",
+     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 39,
+   "count": 38,
    "work_mode": {
-    "remote": 36,
+    "remote": 35,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 34,
-   "step_up": 15,
-   "salary_disclosed": 26,
-   "salary_median": 132020,
+   "permanent": 33,
+   "step_up": 14,
+   "salary_disclosed": 25,
+   "salary_median": 132040,
    "top_employers": [
     [
      "Bask Health",
@@ -159,26 +159,22 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 34,
+   "count": 32,
    "work_mode": {
-    "remote": 34
+    "remote": 32
    },
    "near_home": 0,
-   "permanent": 32,
+   "permanent": 29,
    "step_up": 23,
    "salary_disclosed": 30,
-   "salary_median": 178050,
+   "salary_median": 186500,
    "top_employers": [
     [
      "Lifelancer",
-     11
+     12
     ],
     [
      "Johns Hopkins University",
-     2
-    ],
-    [
-     "Mass General Brigham",
      2
     ],
     [
@@ -191,6 +187,10 @@
     ],
     [
      "Candel Therapeutics",
+     1
+    ],
+    [
+     "Yale University",
      1
     ]
    ]
@@ -235,19 +235,19 @@
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 10,
+   "count": 8,
    "work_mode": {
-    "remote": 10
+    "remote": 8
    },
    "near_home": 0,
-   "permanent": 5,
+   "permanent": 3,
    "step_up": 5,
-   "salary_disclosed": 5,
+   "salary_disclosed": 3,
    "salary_median": 150000,
    "top_employers": [
     [
      "American Institutes for Research",
-     3
+     2
     ],
     [
      "SME Careers",
@@ -262,27 +262,27 @@
      1
     ],
     [
-     "Boston Medical Center",
+     "Gwinnett Technical College",
      1
     ],
     [
-     "Gwinnett Technical College",
+     "Handshake",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 40,
+   "count": 45,
    "work_mode": {
-    "remote": 38,
+    "remote": 43,
     "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 35,
-   "step_up": 33,
-   "salary_disclosed": 30,
-   "salary_median": 144500,
+   "permanent": 40,
+   "step_up": 38,
+   "salary_disclosed": 33,
+   "salary_median": 146000,
    "top_employers": [
     [
      "SCAN",
@@ -297,30 +297,30 @@
      2
     ],
     [
+     "Centene Corporation",
+     2
+    ],
+    [
      "Rocket Money",
      2
     ],
     [
-     "MCD Global Health",
-     1
-    ],
-    [
-     "Aurora Healthcare",
-     1
+     "Lifelancer",
+     2
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 7,
+   "count": 6,
    "work_mode": {
-    "remote": 7
+    "remote": 6
    },
    "near_home": 0,
-   "permanent": 6,
+   "permanent": 5,
    "step_up": 0,
-   "salary_disclosed": 4,
-   "salary_median": 176850,
+   "salary_disclosed": 3,
+   "salary_median": 198700,
    "top_employers": [
     [
      "AlphaHire",
@@ -343,17 +343,17 @@
      1
     ],
     [
-     "Boston Medical Center",
+     "Lifelancer",
      1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 167,
-  "jobicy": 6,
-  "greenhouse": 20,
-  "remoteok": 1
+  "himalayas": 162,
+  "jobicy": 7,
+  "greenhouse": 17,
+  "remoteok": 3
  },
  "codebook": [
   {
