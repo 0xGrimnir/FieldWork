@@ -1,22 +1,26 @@
 {
- "generated_at": "2026-12-16T04:54:04+00:00",
- "total": 189,
+ "generated_at": "2026-12-16T20:04:36+00:00",
+ "total": 198,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 33,
+   "count": 36,
    "work_mode": {
-    "remote": 33
+    "remote": 36
    },
    "near_home": 0,
-   "permanent": 29,
-   "step_up": 9,
-   "salary_disclosed": 21,
+   "permanent": 32,
+   "step_up": 10,
+   "salary_disclosed": 23,
    "salary_median": 97800,
    "top_employers": [
     [
      "Molina Healthcare",
-     5
+     6
+    ],
+    [
+     "Humana",
+     3
     ],
     [
      "Peraton",
@@ -24,10 +28,6 @@
     ],
     [
      "Bamboo Health",
-     2
-    ],
-    [
-     "Humana",
      2
     ],
     [
@@ -42,16 +42,16 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 102,
+   "count": 107,
    "work_mode": {
-    "remote": 94,
+    "remote": 99,
     "hybrid": 8
    },
    "near_home": 0,
-   "permanent": 76,
-   "step_up": 37,
-   "salary_disclosed": 73,
-   "salary_median": 123006,
+   "permanent": 82,
+   "step_up": 38,
+   "salary_disclosed": 78,
+   "salary_median": 120629,
    "top_employers": [
     [
      "Oscar Health",
@@ -59,7 +59,7 @@
     ],
     [
      "Molina Healthcare",
-     6
+     7
     ],
     [
      "SCAN",
@@ -70,30 +70,34 @@
      3
     ],
     [
-     "Lyra Health",
-     2
+     "Humana",
+     3
     ],
     [
-     "Bamboo Health",
+     "Lyra Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 23,
+   "count": 25,
    "work_mode": {
-    "remote": 20,
+    "remote": 22,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 17,
-   "step_up": 7,
-   "salary_disclosed": 15,
-   "salary_median": 95900,
+   "permanent": 18,
+   "step_up": 8,
+   "salary_disclosed": 16,
+   "salary_median": 94750,
    "top_employers": [
     [
      "Humana",
+     3
+    ],
+    [
+     "CorroHealth",
      3
     ],
     [
@@ -111,25 +115,21 @@
     [
      "AlphaHire",
      1
-    ],
-    [
-     "SIHO Insurance Services",
-     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 38,
+   "count": 41,
    "work_mode": {
-    "remote": 35,
+    "remote": 38,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 33,
+   "permanent": 35,
    "step_up": 14,
-   "salary_disclosed": 25,
-   "salary_median": 132040,
+   "salary_disclosed": 27,
+   "salary_median": 132000,
    "top_employers": [
     [
      "Bask Health",
@@ -138,10 +138,6 @@
     [
      "Oscar Health",
      3
-    ],
-    [
-     "Centene Corporation",
-     2
     ],
     [
      "Qualtrics",
@@ -154,20 +150,24 @@
     [
      "Dane Street",
      2
+    ],
+    [
+     "Accenture",
+     1
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 32,
+   "count": 34,
    "work_mode": {
-    "remote": 32
+    "remote": 34
    },
    "near_home": 0,
-   "permanent": 29,
-   "step_up": 23,
-   "salary_disclosed": 30,
-   "salary_median": 186500,
+   "permanent": 31,
+   "step_up": 25,
+   "salary_disclosed": 31,
+   "salary_median": 193000,
    "top_employers": [
     [
      "Lifelancer",
@@ -235,15 +235,15 @@
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 8,
+   "count": 7,
    "work_mode": {
-    "remote": 8
+    "remote": 7
    },
    "near_home": 0,
-   "permanent": 3,
-   "step_up": 5,
-   "salary_disclosed": 3,
-   "salary_median": 150000,
+   "permanent": 2,
+   "step_up": 4,
+   "salary_disclosed": 2,
+   "salary_median": 176425,
    "top_employers": [
     [
      "American Institutes for Research",
@@ -252,10 +252,6 @@
     [
      "SME Careers",
      2
-    ],
-    [
-     "MCD Global Health",
-     1
     ],
     [
      "ICF",
@@ -273,23 +269,23 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 45,
+   "count": 44,
    "work_mode": {
-    "remote": 43,
-    "hybrid": 2
+    "remote": 41,
+    "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 40,
-   "step_up": 38,
+   "permanent": 39,
+   "step_up": 36,
    "salary_disclosed": 33,
-   "salary_median": 146000,
+   "salary_median": 143000,
    "top_employers": [
     [
-     "SCAN",
-     3
+     "Oscar Health",
+     4
     ],
     [
-     "Oscar Health",
+     "SCAN",
      3
     ],
     [
@@ -301,12 +297,12 @@
      2
     ],
     [
-     "Rocket Money",
+     "Lifelancer",
      2
     ],
     [
-     "Lifelancer",
-     2
+     "Aurora Healthcare",
+     1
     ]
    ]
   },
@@ -350,10 +346,10 @@
   }
  },
  "sources": {
-  "himalayas": 162,
-  "jobicy": 7,
-  "greenhouse": 17,
-  "remoteok": 3
+  "himalayas": 169,
+  "jobicy": 9,
+  "greenhouse": 18,
+  "remoteok": 2
  },
  "codebook": [
   {
