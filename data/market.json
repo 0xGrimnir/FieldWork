@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-16T20:04:36+00:00",
- "total": 198,
+ "generated_at": "2026-12-17T16:58:34+00:00",
+ "total": 201,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 36,
+   "count": 35,
    "work_mode": {
-    "remote": 36
+    "remote": 35
    },
    "near_home": 0,
-   "permanent": 32,
-   "step_up": 10,
+   "permanent": 31,
+   "step_up": 8,
    "salary_disclosed": 23,
-   "salary_median": 97800,
+   "salary_median": 82000,
    "top_employers": [
     [
      "Molina Healthcare",
-     6
+     5
     ],
     [
      "Humana",
@@ -27,31 +27,31 @@
      2
     ],
     [
-     "Bamboo Health",
-     2
-    ],
-    [
      "Accenture",
      1
     ],
     [
      "Arcadia",
      1
+    ],
+    [
+     "EnableComp",
+     1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 107,
+   "count": 110,
    "work_mode": {
-    "remote": 99,
+    "remote": 102,
     "hybrid": 8
    },
    "near_home": 0,
-   "permanent": 82,
-   "step_up": 38,
-   "salary_disclosed": 78,
-   "salary_median": 120629,
+   "permanent": 85,
+   "step_up": 39,
+   "salary_disclosed": 82,
+   "salary_median": 115262,
    "top_employers": [
     [
      "Oscar Health",
@@ -59,42 +59,42 @@
     ],
     [
      "Molina Healthcare",
-     7
+     6
     ],
     [
      "SCAN",
      5
     ],
     [
-     "Navitus Health Solutions",
-     3
-    ],
-    [
      "Humana",
-     3
+     5
     ],
     [
      "Lyra Health",
+     2
+    ],
+    [
+     "N-Power Medicine",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 25,
+   "count": 31,
    "work_mode": {
-    "remote": 22,
+    "remote": 28,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 18,
+   "permanent": 23,
    "step_up": 8,
-   "salary_disclosed": 16,
-   "salary_median": 94750,
+   "salary_disclosed": 21,
+   "salary_median": 90000,
    "top_employers": [
     [
      "Humana",
-     3
+     4
     ],
     [
      "CorroHealth",
@@ -105,35 +105,39 @@
      3
     ],
     [
+     "Maven Clinic",
+     1
+    ],
+    [
      "EnableComp",
      1
     ],
     [
      "Precision Medicine Group",
      1
-    ],
-    [
-     "AlphaHire",
-     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 41,
+   "count": 40,
    "work_mode": {
-    "remote": 38,
+    "remote": 37,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 35,
+   "permanent": 34,
    "step_up": 14,
-   "salary_disclosed": 27,
-   "salary_median": 132000,
+   "salary_disclosed": 26,
+   "salary_median": 132020,
    "top_employers": [
     [
      "Bask Health",
      5
+    ],
+    [
+     "Molina Healthcare",
+     3
     ],
     [
      "Oscar Health",
@@ -144,37 +148,37 @@
      2
     ],
     [
-     "Molina Healthcare",
+     "OCHIN",
      2
     ],
     [
      "Dane Street",
      2
-    ],
-    [
-     "Accenture",
-     1
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 34,
+   "count": 35,
    "work_mode": {
-    "remote": 34
+    "remote": 35
    },
    "near_home": 0,
    "permanent": 31,
-   "step_up": 25,
+   "step_up": 23,
    "salary_disclosed": 31,
-   "salary_median": 193000,
+   "salary_median": 180000,
    "top_employers": [
     [
      "Lifelancer",
-     12
+     11
     ],
     [
      "Johns Hopkins University",
+     3
+    ],
+    [
+     "N-Power Medicine",
      2
     ],
     [
@@ -188,24 +192,20 @@
     [
      "Candel Therapeutics",
      1
-    ],
-    [
-     "Yale University",
-     1
     ]
    ]
   },
   "anthropology": {
    "label": "Anthropology",
-   "count": 9,
+   "count": 8,
    "work_mode": {
-    "remote": 9
+    "remote": 8
    },
    "near_home": 0,
-   "permanent": 5,
+   "permanent": 4,
    "step_up": 5,
-   "salary_disclosed": 6,
-   "salary_median": 142600,
+   "salary_disclosed": 5,
+   "salary_median": 150000,
    "top_employers": [
     [
      "SME Careers",
@@ -228,7 +228,7 @@
      1
     ],
     [
-     "EXP",
+     "Invisible Technologies",
      1
     ]
    ]
@@ -269,15 +269,15 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 44,
+   "count": 43,
    "work_mode": {
-    "remote": 41,
+    "remote": 40,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 39,
-   "step_up": 36,
-   "salary_disclosed": 33,
+   "step_up": 34,
+   "salary_disclosed": 31,
    "salary_median": 143000,
    "top_employers": [
     [
@@ -293,12 +293,12 @@
      2
     ],
     [
-     "Centene Corporation",
+     "Lifelancer",
      2
     ],
     [
-     "Lifelancer",
-     2
+     "Maven Clinic",
+     1
     ],
     [
      "Aurora Healthcare",
@@ -308,12 +308,12 @@
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 6,
+   "count": 7,
    "work_mode": {
-    "remote": 6
+    "remote": 7
    },
    "near_home": 0,
-   "permanent": 5,
+   "permanent": 6,
    "step_up": 0,
    "salary_disclosed": 3,
    "salary_median": 198700,
@@ -335,19 +335,19 @@
      1
     ],
     [
-     "Astrana Health",
+     "NationsBenefits, LLC",
      1
     ],
     [
-     "Lifelancer",
+     "Astrana Health",
      1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 169,
-  "jobicy": 9,
+  "himalayas": 171,
+  "jobicy": 10,
   "greenhouse": 18,
   "remoteok": 2
  },
