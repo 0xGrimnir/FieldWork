@@ -1,8 +1,8 @@
 {
- "ran_at": "2026-12-18T19:57:31+00:00",
- "fetched": 1827,
- "in_scope": 222,
- "unique": 191,
+ "ran_at": "2026-12-18T20:08:52+00:00",
+ "fetched": 1828,
+ "in_scope": 219,
+ "unique": 188,
  "sources": {
   "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
   "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
@@ -11,7 +11,7 @@
   "jobicy": "ok 500",
   "remoteok": "ok 100",
   "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-  "greenhouse:oscar": "ok 166",
+  "greenhouse:oscar": "ok 167",
   "greenhouse:cloverhealth": "ok 53"
  },
  "opportunities": {
@@ -33,10 +33,10 @@
  },
  "partners": {
   "orgs": 11,
-  "prospects": 0,
+  "prospects": 40,
   "sources": {
    "curated": "ok 11",
-   "propublica": "skipped: FetchError: projects.propublica.org: HTTP 404"
+   "propublica": "ok 40"
   }
  }
 }

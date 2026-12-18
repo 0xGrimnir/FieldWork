@@ -1,57 +1,57 @@
 {
- "generated_at": "2026-12-18T19:57:35+00:00",
- "total": 191,
+ "generated_at": "2026-12-18T20:08:56+00:00",
+ "total": 188,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 33,
+   "count": 31,
    "work_mode": {
-    "remote": 33
+    "remote": 31
    },
    "near_home": 0,
-   "permanent": 29,
-   "step_up": 8,
-   "salary_disclosed": 21,
-   "salary_median": 82000,
+   "permanent": 27,
+   "step_up": 7,
+   "salary_disclosed": 19,
+   "salary_median": 75000,
    "top_employers": [
     [
      "Molina Healthcare",
      5
     ],
     [
-     "General Dynamics Information Technology",
-     2
-    ],
-    [
-     "Humana",
-     2
+     "Peraton",
+     1
     ],
     [
      "Accenture",
      1
     ],
     [
-     "Peraton",
+     "General Dynamics Information Technology",
      1
     ],
     [
-     "Minnesota Autism Center",
+     "Long Tail Health Solutions, Inc.",
+     1
+    ],
+    [
+     "CommonSpirit Health",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 110,
+   "count": 109,
    "work_mode": {
-    "remote": 92,
+    "remote": 91,
     "hybrid": 18
    },
    "near_home": 0,
-   "permanent": 75,
+   "permanent": 74,
    "step_up": 36,
-   "salary_disclosed": 87,
-   "salary_median": 120000,
+   "salary_disclosed": 86,
+   "salary_median": 118934,
    "top_employers": [
     [
      "Oscar Health",
@@ -66,36 +66,32 @@
      5
     ],
     [
-     "Humana",
-     3
-    ],
-    [
      "OCHIN",
      2
     ],
     [
-     "Peak Health",
+     "Humana",
+     2
+    ],
+    [
+     "N-Power Medicine",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 33,
+   "count": 31,
    "work_mode": {
-    "remote": 30,
+    "remote": 28,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 23,
-   "step_up": 11,
-   "salary_disclosed": 24,
-   "salary_median": 93122,
+   "permanent": 21,
+   "step_up": 10,
+   "salary_disclosed": 22,
+   "salary_median": 91322,
    "top_employers": [
-    [
-     "Humana",
-     3
-    ],
     [
      "CommonSpirit Health",
      3
@@ -105,11 +101,15 @@
      3
     ],
     [
+     "Humana",
+     2
+    ],
+    [
      "CorroHealth",
      2
     ],
     [
-     "General Dynamics Information Technology",
+     "Long Tail Health Solutions, Inc.",
      1
     ],
     [
@@ -144,11 +144,11 @@
      3
     ],
     [
-     "Qualtrics",
+     "OCHIN",
      2
     ],
     [
-     "OCHIN",
+     "Qualtrics",
      2
     ],
     [
@@ -182,31 +182,31 @@
      2
     ],
     [
-     "Edwards Lifesciences",
-     1
-    ],
-    [
      "Precision Medicine Group",
      1
     ],
     [
-     "UNAVAILABLE",
+     "Candel Therapeutics",
+     1
+    ],
+    [
+     "Abbott",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 37,
+   "count": 36,
    "work_mode": {
-    "remote": 33,
+    "remote": 32,
     "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 30,
-   "step_up": 29,
-   "salary_disclosed": 28,
-   "salary_median": 142834,
+   "permanent": 29,
+   "step_up": 28,
+   "salary_disclosed": 27,
+   "salary_median": 143000,
    "top_employers": [
     [
      "Oscar Health",
@@ -221,15 +221,15 @@
      2
     ],
     [
-     "Rocket Money",
+     "Maven Clinic",
      1
     ],
     [
-     "Lightship",
+     "Madaket Health",
      1
     ],
     [
-     "United-Biosource-Corporation",
+     "Pathways 2 Solutions, Inc.",
      1
     ]
    ]
@@ -255,11 +255,11 @@
      1
     ],
     [
-     "Abbott",
+     "Sharp HealthCare",
      1
     ],
     [
-     "Sharp HealthCare",
+     "Abbott",
      1
     ],
     [
@@ -274,10 +274,10 @@
   }
  },
  "sources": {
-  "himalayas": 152,
+  "himalayas": 149,
   "greenhouse": 29,
-  "remoteok": 2,
-  "jobicy": 8
+  "jobicy": 8,
+  "remoteok": 2
  },
  "codebook": [
   {
