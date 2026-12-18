@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T16:32:05+00:00",
- "total": 197,
+ "generated_at": "2026-12-18T19:10:23+00:00",
+ "total": 181,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
@@ -42,14 +42,14 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 104,
+   "count": 102,
    "work_mode": {
-    "remote": 92,
+    "remote": 90,
     "hybrid": 12
    },
    "near_home": 0,
-   "permanent": 74,
-   "step_up": 35,
+   "permanent": 73,
+   "step_up": 34,
    "salary_disclosed": 79,
    "salary_median": 120000,
    "top_employers": [
@@ -81,13 +81,13 @@
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 32,
+   "count": 31,
    "work_mode": {
-    "remote": 29,
+    "remote": 28,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 22,
+   "permanent": 21,
    "step_up": 11,
    "salary_disclosed": 23,
    "salary_median": 93600,
@@ -159,15 +159,15 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 39,
+   "count": 36,
    "work_mode": {
-    "remote": 39
+    "remote": 36
    },
    "near_home": 0,
-   "permanent": 33,
-   "step_up": 24,
-   "salary_disclosed": 35,
-   "salary_median": 166100,
+   "permanent": 31,
+   "step_up": 22,
+   "salary_disclosed": 32,
+   "salary_median": 161664,
    "top_employers": [
     [
      "Lifelancer",
@@ -182,107 +182,31 @@
      2
     ],
     [
-     "ICF",
-     1
-    ],
-    [
      "UNAVAILABLE",
      1
     ],
     [
      "Candel Therapeutics",
      1
-    ]
-   ]
-  },
-  "anthropology": {
-   "label": "Anthropology",
-   "count": 9,
-   "work_mode": {
-    "remote": 9
-   },
-   "near_home": 0,
-   "permanent": 4,
-   "step_up": 5,
-   "salary_disclosed": 5,
-   "salary_median": 150000,
-   "top_employers": [
-    [
-     "SME Careers",
-     2
     ],
     [
-     "ICF",
-     1
-    ],
-    [
-     "AECOM",
-     1
-    ],
-    [
-     "Sevita",
-     1
-    ],
-    [
-     "American Institutes for Research",
-     1
-    ],
-    [
-     "Synectics for Management Decisions Inc",
-     1
-    ]
-   ]
-  },
-  "sociology": {
-   "label": "Sociology & social research",
-   "count": 8,
-   "work_mode": {
-    "remote": 8
-   },
-   "near_home": 0,
-   "permanent": 2,
-   "step_up": 4,
-   "salary_disclosed": 3,
-   "salary_median": 150000,
-   "top_employers": [
-    [
-     "American Institutes for Research",
-     2
-    ],
-    [
-     "SME Careers",
-     2
-    ],
-    [
-     "ICF",
-     1
-    ],
-    [
-     "Synectics for Management Decisions Inc",
-     1
-    ],
-    [
-     "Gwinnett Technical College",
-     1
-    ],
-    [
-     "Handshake",
+     "Yale University",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 39,
+   "count": 36,
    "work_mode": {
-    "remote": 35,
+    "remote": 32,
     "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 33,
-   "step_up": 31,
-   "salary_disclosed": 29,
-   "salary_median": 142667,
+   "permanent": 30,
+   "step_up": 29,
+   "salary_disclosed": 28,
+   "salary_median": 142834,
    "top_employers": [
     [
      "Oscar Health",
@@ -350,7 +274,7 @@
   }
  },
  "sources": {
-  "himalayas": 164,
+  "himalayas": 148,
   "jobicy": 8,
   "greenhouse": 23,
   "remoteok": 2
@@ -411,34 +335,6 @@
    "exclude": "Laboratory bench science.",
    "series": [
     "0601"
-   ]
-  },
-  {
-   "id": "anthropology",
-   "code": "ANT",
-   "label": "Anthropology",
-   "weight": 0.8,
-   "definition": "Applied, medical and cultural anthropology, ethnography and museum work.",
-   "include": "Title names anthropology, ethnography, archaeology, cultural resources, a museum, curator, collections or registrar, or qualitative research.",
-   "exclude": "Nothing beyond the global exclusions.",
-   "series": [
-    "0190",
-    "0193",
-    "1015",
-    "1016"
-   ]
-  },
-  {
-   "id": "sociology",
-   "code": "SOC",
-   "label": "Sociology & social research",
-   "weight": 0.75,
-   "definition": "Social research: surveys, demography, evaluation and mixed methods.",
-   "include": "Title names sociology, social science, demography, survey research, social research, program evaluation or mixed methods, or the federal series is 0184 or 0101.",
-   "exclude": "Nothing beyond the global exclusions.",
-   "series": [
-    "0184",
-    "0101"
    ]
   },
   {
