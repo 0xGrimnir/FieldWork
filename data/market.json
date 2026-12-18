@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T20:08:56+00:00",
- "total": 188,
+ "generated_at": "2026-12-18T20:28:54+00:00",
+ "total": 189,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
@@ -81,16 +81,16 @@
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 31,
+   "count": 32,
    "work_mode": {
-    "remote": 28,
+    "remote": 29,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 21,
    "step_up": 10,
-   "salary_disclosed": 22,
-   "salary_median": 91322,
+   "salary_disclosed": 23,
+   "salary_median": 90000,
    "top_employers": [
     [
      "CommonSpirit Health",
@@ -159,15 +159,15 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 36,
+   "count": 37,
    "work_mode": {
-    "remote": 36
+    "remote": 37
    },
    "near_home": 0,
    "permanent": 31,
    "step_up": 22,
-   "salary_disclosed": 32,
-   "salary_median": 161664,
+   "salary_disclosed": 33,
+   "salary_median": 157227,
    "top_employers": [
     [
      "Lifelancer",
@@ -274,7 +274,7 @@
   }
  },
  "sources": {
-  "himalayas": 149,
+  "himalayas": 150,
   "greenhouse": 29,
   "jobicy": 8,
   "remoteok": 2
