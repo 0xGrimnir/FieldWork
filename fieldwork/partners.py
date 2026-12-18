@@ -38,10 +38,13 @@ NTEE_FIT = {"P81": 28, "P8": 20, "B92": 26, "E3": 18, "E": 12, "P": 10, "R": 8, 
 # Names that suggest a payer or an HCBS provider her team may authorize.
 CONFLICT_NAME = [
     (re.compile(r"health plan|insurance|\bhmo\b|managed care", re.I), "high",
-     "Looks like a payer; any plan is a likely conflict with her contract."),
+     "Looks like a payer; any plan is a likely conflict with your contract."),
     (re.compile(r"home (health|care)|in-home|homemaker|attendant|personal care|hospice|assisted living|"
                 r"nursing|adult day|home services", re.I), "medium",
-     "Looks like an HCBS or care provider; her team may review its authorizations. Check before contacting."),
+     "Looks like an HCBS or care provider; your team may review its authorizations. Check before contacting."),
+    (re.compile(r"senior (citizens )?services|council on aging|senior center", re.I), "medium",
+     "Many county aging agencies also deliver waiver services such as attendant care or homemaker, which your plan "
+     "authorizes. Ask whether it is a PathWays provider before going further."),
 ]
 
 
@@ -103,7 +106,7 @@ def assess_nonprofit(name: str, ntee: str, city: str, revenue: float | None) -> 
     ntee = (ntee or "").upper()
     ntee_pts = max([v for k, v in NTEE_FIT.items() if ntee.startswith(k)] or [0])
     fit_raw = max(topic_pts, ntee_pts) + (6 if topic_pts and ntee_pts else 0)
-    fit = 1 + min(4, fit_raw // 8)
+    fit = 1 + min(3, fit_raw // 8)          # unresearched, so it tops out below the hand-checked list
     feas = 2
     if revenue is not None:
         if 500_000 <= revenue <= 60_000_000:

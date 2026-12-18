@@ -416,8 +416,8 @@ class Partners(unittest.TestCase):
         self.assertEqual(parse_org({"organization": {"revenue_amount": 36360238}}), 36360238.0)
         self.assertEqual(parse_org({"organization": {}, "filings_with_data": [{"totrevenue": 900}]}), 900.0)
         fit, feas, conflict, _, topic = assess_nonprofit("Central Indiana Senior Services", "P81", "Indianapolis", 2_000_000)
-        self.assertEqual((topic, conflict), ("aging and LTSS", "low"))
-        self.assertGreaterEqual(fit, 4)
+        self.assertEqual((topic, conflict), ("aging and LTSS", "medium"))
+        self.assertEqual(fit, 4)
         self.assertEqual(feas, 5)
         self.assertEqual(assess_nonprofit("Hoosier Home Care Services", "P81", "Muncie", None)[2], "medium")
 
