@@ -12,9 +12,15 @@
 current_level = "coordinator"
 step_up_levels = ["specialist", "senior", "lead", "manager"]
 stretch_levels = ["director"]
+# The lanes she has said she wants to grow in (healthcare data administration,
+# data integrity and governance, Medicaid operations leadership, healthcare
+# quality). The roadmap's plan favors moves that open jobs in these lanes.
+focus_lanes = ["health-data", "medicaid", "payer-ops", "quality", "health-admin"]
 # Total years in health-plan and health-system administrative work, used when a
 # posting asks for years of "healthcare experience" without naming a domain.
 health_admin_years = 6.1
+# All professional work since 2015, including retail management and teaching.
+total_professional_years = 11.0
 degrees = ["MBA", "BA Anthropology", "BA Sociology"]
 degree_in_progress = "DBA, Healthcare Administration (expected 2029)"
 

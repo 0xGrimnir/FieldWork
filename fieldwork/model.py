@@ -48,6 +48,7 @@ class Job:
     gaps: list = field(default_factory=list)            # plain-language gaps against her record
     credentials_held: list = field(default_factory=list)
     degree_note: str = ""
+    roadmap: dict = field(default_factory=dict)         # fieldwork/roadmap.py: the hiring roadmap
     flags: list = field(default_factory=list)
     also_on: list = field(default_factory=list)
     first_seen: str = ""
@@ -63,14 +64,19 @@ _TAG = re.compile(r"<[^>]+>")
 _WS = re.compile(r"\s+")
 
 
-def plain(text: str | None, limit: int = 6000) -> str:
-    """HTML (possibly entity-escaped twice, as Greenhouse sends it) to plain text."""
+def plain(text: str | None, limit: int = 12000) -> str:
+    """HTML (possibly entity-escaped twice, as Greenhouse sends it) to plain text.
+
+    Line breaks from paragraphs, list items and headings are kept, because the
+    hiring roadmap reads requirement lists line by line.
+    """
     if not text:
         return ""
     text = html.unescape(html.unescape(text))
-    text = re.sub(r"<(br|/p|/li|/h\d)[^>]*>", "\n", text, flags=re.I)
+    text = re.sub(r"<(br|/p|/li|/h\d|/div|/tr|/ul|/ol)[^>]*>|<li[^>]*>", "\n", text, flags=re.I)
     text = _TAG.sub(" ", text)
-    text = _WS.sub(" ", text).strip()
+    text = re.sub(r"[ \t\r\f\v\u00a0]+", " ", text)
+    text = re.sub(r" *\n[ \n]*", "\n", text).strip()
     return text[:limit]
 
 

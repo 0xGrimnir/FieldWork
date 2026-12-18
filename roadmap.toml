@@ -1,0 +1,1120 @@
+# Roadmap to hire: the knowledge the roadmap engine (fieldwork/roadmap.py) reasons with.
+#
+# Everything about her here comes from her public LinkedIn record, like
+# profile.toml. Statuses are judgments against that record:
+#   have     her record clearly shows it
+#   partial  her record shows something adjacent; it needs framing or a small step
+#   sitting  a credential she is already scheduled to sit
+#   missing  her record doesn't show it; there is a way to get it
+#   blocker  needs a licence or degree that is a different career path
+#
+# Effort for actions: reframe (today, on the application) | quick (up to about a
+# month) | medium (one to six months) | long (six months or more) | blocker.
+# Times are estimates for part-time effort alongside a full-time job.
+
+# ================================================================ requirements she may meet
+
+# ---- licences and clinical degrees
+[[skill]]
+id = "rn"
+label = "Nursing licence (RN or LPN)"
+kind = "licence"
+pattern = '\b(rn|lpn|lvn)\b|registered nurse|nursing licen[cs]e|licensed (practical|vocational) nurse|board of (registered )?nursing'
+status = "blocker"
+action = "clinical-licence"
+
+[[skill]]
+id = "social-work"
+label = "Social work or counselling licence"
+kind = "licence"
+pattern = '\b(lcsw|lsw|lmsw|lmhc|lpc|lmft)\b|licensed (clinical )?social worker|licensed (mental health )?counselor'
+status = "blocker"
+action = "clinical-licence"
+
+[[skill]]
+id = "nursing-degree"
+label = "Nursing degree"
+kind = "degree"
+pattern = '\b(bsn|msn|adn)\b|degree in nursing|nursing degree|school of nursing'
+status = "blocker"
+action = "clinical-licence"
+or_ok = true
+
+# ---- education
+[[skill]]
+id = "doctorate"
+label = "Doctorate"
+kind = "degree"
+pattern = 'doctora(te|l degree)|\bph\.?d\b|\bdba\b|\bdhsc\b|\bdrph\b'
+status = "partial"
+evidence = "DBA in Healthcare Administration in progress at Indiana Wesleyan (expected 2029)"
+action = "doctorate-in-progress"
+
+[[skill]]
+id = "masters"
+label = "Master's degree"
+kind = "degree"
+pattern = "master'?s|\\bmba\\b|\\bmha\\b|\\bmph\\b|graduate degree|advanced degree"
+status = "have"
+evidence = "MBA, Indiana Wesleyan University, 4.0 GPA"
+
+[[skill]]
+id = "bachelors"
+label = "Bachelor's degree"
+kind = "degree"
+pattern = "bachelor'?s|\\bb\\.?[as]\\.?\\b|\\bbs/ba\\b|\\bba/bs\\b|4[- ]year (university |college )?degree|university degree|undergraduate degree|college degree"
+status = "have"
+evidence = "BA in Anthropology and BA in Sociology, IU Indianapolis, plus an MBA"
+
+[[skill]]
+id = "associate"
+label = "Associate degree or high school diploma"
+kind = "degree"
+pattern = "associate'?s degree|high school (diploma|graduate)|\\bged\\b|hs diploma"
+status = "have"
+evidence = "Exceeds it with two bachelor's degrees and an MBA"
+
+# ---- credentials
+[[skill]]
+id = "cphq"
+label = "CPHQ"
+kind = "cert"
+pattern = '\bcphq\b|certified professional in healthcare quality'
+status = "sitting"
+evidence = "Sitting the CPHQ in Q1 2027"
+action = "cphq"
+
+[[skill]]
+id = "cpxp"
+label = "CPXP"
+kind = "cert"
+pattern = '\bcpxp\b|certified patient experience professional'
+status = "sitting"
+evidence = "Registered for the CPXP exam in April 2027"
+action = "cpxp"
+
+[[skill]]
+id = "lean-cert"
+label = "Lean or Six Sigma certification"
+kind = "cert"
+pattern = 'six sigma|green belt|lean certification|lean (practitioner|leader)|\blssgb\b'
+status = "have"
+evidence = "Lean Six Sigma Green/A3 Thinking (2016) and Lean Bronze (2018), Simpler Consulting (an IBM company)"
+
+[[skill]]
+id = "black-belt"
+label = "Six Sigma Black Belt"
+kind = "cert"
+pattern = 'black belt'
+status = "missing"
+action = "black-belt"
+
+[[skill]]
+id = "pmp"
+label = "PMP"
+kind = "cert"
+pattern = '\bpmp\b|project management professional'
+status = "missing"
+action = "pmp"
+
+[[skill]]
+id = "coding-cert"
+label = "Medical coding certification"
+kind = "cert"
+pattern = '\b(cpc|ccs|cca|crc|coc)\b|certified (professional )?coder|coding certification|certified risk adjustment coder'
+status = "missing"
+action = "coding"
+
+[[skill]]
+id = "him-cert"
+label = "RHIA or RHIT"
+kind = "cert"
+pattern = '\b(rhia|rhit)\b|registered health information'
+status = "missing"
+action = "him-cert"
+
+[[skill]]
+id = "chda"
+label = "CHDA"
+kind = "cert"
+pattern = '\bchda\b|certified health data analyst'
+status = "missing"
+action = "chda"
+
+[[skill]]
+id = "credentialing-cert"
+label = "CPCS or CPMSM"
+kind = "cert"
+pattern = '\b(cpcs|cpmsm)\b|certified provider credentialing'
+status = "missing"
+action = "cpcs"
+
+[[skill]]
+id = "ccm"
+label = "Certified Case Manager"
+kind = "cert"
+pattern = '\bccm\b|certified case manager|certification in case management'
+status = "missing"
+action = "ccm"
+
+[[skill]]
+id = "compliance-cert"
+label = "Compliance certification (CHC or CHPC)"
+kind = "cert"
+pattern = '\b(chc|chpc|crcmp)\b|certified in healthcare (compliance|privacy)'
+status = "missing"
+action = "chc"
+
+[[skill]]
+id = "research-cert"
+label = "Clinical research certification (CCRP, CCRC or CIP)"
+kind = "cert"
+pattern = '\b(ccrp|ccrc|ccra|cip|acrp|socra)\b'
+status = "missing"
+action = "research-cert"
+
+[[skill]]
+id = "gcp"
+label = "Good Clinical Practice training"
+kind = "cert"
+pattern = '\bgcp\b|good clinical practice|\bich\b'
+status = "partial"
+evidence = "CITI human subjects research (2012) and CITI institutional courses (2026)"
+action = "gcp"
+
+[[skill]]
+id = "prior-auth-cert"
+label = "Prior authorization certification"
+kind = "cert"
+pattern = 'prior authori[sz]ation certification|\bcpas\b|\bcpar\b'
+status = "partial"
+evidence = "Supports a UM review team on prior authorization intake, re-authorizations and outcomes"
+action = "prior-auth-cert"
+
+# ---- tools and systems
+[[skill]]
+id = "ms-office"
+label = "Microsoft Office"
+kind = "tool"
+pattern = 'microsoft office|ms office|office 365|microsoft 365|\bword\b,|\boutlook\b|powerpoint|microsoft teams'
+status = "have"
+evidence = "Microsoft Office, Teams, Outlook and Microsoft 365 Copilot in daily use"
+
+[[skill]]
+id = "excel"
+label = "Excel"
+kind = "tool"
+pattern = '\bexcel\b|spreadsheets?'
+status = "have"
+evidence = "Excel and Access for provider, contracting and reimbursement data at IU Health Plans"
+
+[[skill]]
+id = "excel-advanced"
+label = "Advanced Excel"
+kind = "tool"
+pattern = 'advanced (proficiency in |knowledge of |skills in )?(microsoft )?excel|excel \((pivot|vlookup|macros)|pivot tables?|vlookup|xlookup|power query|macros'
+status = "partial"
+evidence = "Daily Excel and Access work; advanced functions not shown on the record"
+action = "excel-advanced"
+
+[[skill]]
+id = "sharepoint-visio"
+label = "SharePoint, Visio and Access"
+kind = "tool"
+pattern = 'sharepoint|\bvisio\b|ms access|microsoft access|\bjira\b'
+status = "have"
+evidence = "Set up a team SharePoint site and documented process flows in Visio; logged test outcomes in JIRA"
+
+[[skill]]
+id = "sql"
+label = "SQL"
+kind = "tool"
+pattern = '\bsql\b'
+status = "missing"
+action = "sql"
+
+[[skill]]
+id = "bi"
+label = "Tableau or Power BI dashboards"
+kind = "tool"
+pattern = '\btableau\b|power ?bi\b|\bqlik\b|dashboards?'
+status = "missing"
+action = "dashboards"
+
+[[skill]]
+id = "stats-software"
+label = "SAS, R, Stata, SPSS or Python"
+kind = "tool"
+pattern = '\b(sas|stata|spss|python)\b|\br\b,|\bR\b\s+(or|and)'
+status = "missing"
+action = "stats-software"
+
+[[skill]]
+id = "salesforce"
+label = "Salesforce"
+kind = "tool"
+pattern = 'salesforce'
+status = "missing"
+action = "salesforce"
+
+[[skill]]
+id = "epic"
+label = "Epic or another EHR"
+kind = "tool"
+pattern = '\bepic\b|\bcerner\b|\boracle health\b|\bmeditech\b|\behr\b|\bemr\b|electronic (health|medical) records?'
+status = "partial"
+evidence = "Electronic health records listed on your record; payer-side systems in depth"
+action = "ehr"
+
+[[skill]]
+id = "core-admin"
+label = "Payer core administration system"
+kind = "tool"
+pattern = '\bfacets\b|\bqnxt\b|healthrules|trizetto|\bamisys\b|\bhealthedge\b|core admin(istration)? (system|platform)|claims (system|platform)'
+status = "partial"
+evidence = "HealthEdge, Portico and MSOW/Apogee at Centene and IU Health Plans"
+action = "core-admin"
+
+[[skill]]
+id = "um-platform"
+label = "Care or UM management platform"
+kind = "tool"
+pattern = 'guidingcare|\bicue\b|\bjiva\b|essette|trucare|zeomega|communitycare|care management platform|utilization management (system|platform)'
+status = "have"
+evidence = "ICUE, CommunityCare, GuidingCare and the OCM authorization portal"
+
+[[skill]]
+id = "credentialing-tools"
+label = "CAQH, NPDB and credentialing systems"
+kind = "tool"
+pattern = '\bcaqh\b|\bnpdb\b|cactus|symplr|verity|credentialing (software|system|database)'
+status = "have"
+evidence = "Prepared credentialing applications at IU Health Plans; CAQH and NPDB on your record"
+
+[[skill]]
+id = "redcap"
+label = "REDCap or survey platforms"
+kind = "tool"
+pattern = 'redcap|qualtrics|survey ?monkey|\bcati\b'
+status = "have"
+evidence = "Cleaned study data in IU REDCap; CATI interviewing on the CDC BRFSS"
+
+# ---- domain knowledge
+[[skill]]
+id = "medicaid"
+label = "Medicaid and managed care"
+kind = "domain"
+pattern = '\bmedicaid\b|managed care|\bmco\b|\bchip\b|state (medicaid|programs?)|government programs'
+status = "have"
+evidence = "Indiana Medicaid managed care at Centene, Humana and UnitedHealthcare, plus the Medicaid line at IU Health Plans"
+
+[[skill]]
+id = "ltss"
+label = "LTSS, HCBS and waivers"
+kind = "domain"
+pattern = '\bltss\b|long[- ]term (services|care)|\bhcbs\b|home and community|\bwaivers?\b|aging (and|&) disability|dual[- ]eligible|\bd-?snp\b'
+status = "have"
+evidence = "Indiana PathWays for Aging: HCBS waiver records, attendant care and homemaker authorizations, incident follow-up"
+
+[[skill]]
+id = "medicare"
+label = "Medicare and Medicare Advantage"
+kind = "domain"
+pattern = '\bmedicare\b|medicare advantage|\bpart [cd]\b|\bma plans?\b'
+status = "partial"
+evidence = "Managed provider data for the Medicare line at IU Health Plans"
+action = "medicare-frame"
+
+[[skill]]
+id = "commercial"
+label = "Commercial and Exchange plans"
+kind = "domain"
+pattern = 'commercial (lines?|plans?|insurance|products?|health|business)|commercial,|commercial and|exchange plans?|health insurance exchange|marketplace (plans?|coverage)|\baca\b|employer[- ]sponsored|\bifp\b|lines of business|\blobs?\b'
+status = "have"
+evidence = "Provider data across Commercial, Exchange, Medicare and Medicaid lines at IU Health Plans"
+
+[[skill]]
+id = "provider-data"
+label = "Provider data, networks and directories"
+kind = "domain"
+pattern = 'provider (data|enrollment|maintenance|network|directory|file|roster|relations)|network (management|development|operations)|provider directory|rosters?'
+status = "have"
+evidence = "About five years as provider data SME at IU Health Plans, plus provider data for Centene's Indiana Medicaid plan"
+
+[[skill]]
+id = "credentialing"
+label = "Credentialing"
+kind = "domain"
+pattern = '\bcredentialing\b|re-?credentialing|primary source verification|\bpsv\b'
+status = "have"
+evidence = "Prepared credentialing applications and supported delegated-credentialing groups at IU Health Plans"
+
+[[skill]]
+id = "um"
+label = "Utilization management and prior authorization"
+kind = "domain"
+pattern = 'utilization (management|review)|prior authori[sz]ation|pre-?authori[sz]ation|medical necessity|\bum\b|authorizations?'
+status = "have"
+evidence = "Supports a UM nurse review team: intake, re-authorizations, requests for information and outcomes"
+
+[[skill]]
+id = "appeals"
+label = "Appeals and grievances"
+kind = "domain"
+pattern = 'appeals?|grievances?|complaints?|state fair hearings?|external review|\bire\b'
+status = "partial"
+evidence = "Drafts and processes NOA and denial letters within CMS and state timelines; incident follow-up for Humana"
+action = "appeals-frame"
+
+[[skill]]
+id = "notices"
+label = "Member notices and correspondence"
+kind = "domain"
+pattern = 'notices? of action|\bnoa\b|denial letters?|correspondence|member (letters|notices|communications)|adverse (benefit )?determination'
+status = "have"
+evidence = "Drafts and processes notice-of-action and denial letters for attendant care and homemaker services"
+
+[[skill]]
+id = "claims"
+label = "Claims"
+kind = "domain"
+pattern = '\bclaims?\b|pends?\b|adjudicat|payment integrity|reimbursement'
+status = "partial"
+evidence = "Resolved data-driven claims issues and updated contracting reimbursement data at IU Health Plans"
+action = "claims-frame"
+
+[[skill]]
+id = "coding"
+label = "CPT, ICD-10 and coding knowledge"
+kind = "domain"
+pattern = '\b(cpt|icd-?10|hcpcs|drg)\b|medical coding|code sets'
+status = "partial"
+evidence = "Medical terminology on your record; no coding work shown"
+action = "coding-basics"
+
+[[skill]]
+id = "hedis"
+label = "HEDIS, NCQA and quality measures"
+kind = "domain"
+pattern = '\bhedis\b|\bncqa\b|quality measures?|quality metrics|\bstars?\b ratings?|\bcahps\b|accreditation'
+status = "have"
+evidence = "Validated HEDIS data in internal audits and supported directory audits at IU Health Plans"
+
+[[skill]]
+id = "stars"
+label = "CMS Star Ratings and CAHPS"
+kind = "domain"
+pattern = '\bstars?\b ratings?|\bcahps\b|\bhos\b survey|star measures'
+status = "partial"
+evidence = "HEDIS validation work and Beryl Institute continuing education on patient experience measures"
+action = "stars"
+
+[[skill]]
+id = "quality"
+label = "Quality improvement"
+kind = "domain"
+pattern = 'quality improvement|performance improvement|\bqi\b|\bpi\b projects?|quality (program|management|initiatives?)|continuous improvement'
+status = "have"
+evidence = "Quality Improvement Coordinator at Humana; HEDIS validation and Lean improvement at IU Health Plans"
+
+[[skill]]
+id = "lean"
+label = "Process improvement and Lean"
+kind = "domain"
+pattern = 'process improvement|\blean\b|six sigma|root cause|workflow|process (mapping|redesign|design)|\bkaizen\b|\bpdsa\b|efficienc'
+status = "have"
+evidence = "Lean Six Sigma Green/A3; led weekly Pareto huddles and mapped workflows in Visio at IU Health Plans"
+
+[[skill]]
+id = "incidents"
+label = "Critical incidents, abuse and neglect reporting"
+kind = "domain"
+pattern = 'critical incidents?|reportable (events|incidents)|incident (reporting|management)|abuse|neglect|exploitation|adverse events?|risk management'
+status = "have"
+evidence = "Followed up reportable and critical incidents for Humana's Indiana PathWays program and reported to the state"
+
+[[skill]]
+id = "fwa"
+label = "Fraud, waste and abuse and program integrity"
+kind = "domain"
+pattern = 'fraud|waste,? (and|&) abuse|\bfwa\b|program integrity|special investigations|\bsiu\b'
+status = "partial"
+evidence = "Followed compliance protocols for reporting fraud, waste and abuse in caregiver services at Humana"
+action = "fwa-frame"
+
+[[skill]]
+id = "compliance"
+label = "Regulatory compliance, HIPAA and CMS rules"
+kind = "domain"
+pattern = '\bhipaa\b|\bcms\b|regulatory|compliance|state (requirements|regulations|contract)|audit(s|ing)?\b'
+status = "have"
+evidence = "Works to CMS, state and HIPAA standards and turnaround times; supported internal HEDIS and directory audits"
+
+[[skill]]
+id = "data-quality"
+label = "Data quality, integrity and governance"
+kind = "domain"
+pattern = 'data (quality|integrity|accuracy|governance|stewardship|validation|reconciliation|migration|management)|master data|data entry'
+status = "have"
+evidence = "Data-quality surveys, data migration testing and keyed-data verification at IU Health Plans"
+
+[[skill]]
+id = "data-analysis"
+label = "Data analysis and reporting"
+kind = "domain"
+pattern = 'data analysis|analy[sz]e (data|trends|metrics)|analytical skills|reporting|reports|metrics|\bkpis?\b|trend analysis|quantitative'
+status = "partial"
+evidence = "Pareto analysis of data-quality issues; MBA financial analysis; project lead on the HeaLSS health literacy study"
+action = "analysis-proof"
+
+[[skill]]
+id = "research"
+label = "Research and human subjects protection"
+kind = "domain"
+pattern = 'human subjects|\birb\b|informed consent|research (protocols?|coordination|studies|design|methods)|qualitative|mixed[- ]methods|literature reviews?|study (coordination|management)'
+status = "have"
+evidence = "CITI-certified; adolescent consent research at the IU School of Medicine; first author of the HeaLSS Insight Tool"
+
+[[skill]]
+id = "clinical-research"
+label = "Clinical trials operations"
+kind = "domain"
+pattern = 'clinical trials?|clinical research|\bcro\b|site (management|monitoring)|regulatory binders?|\bctms\b|trial master file|monitoring visits?'
+status = "partial"
+evidence = "Adapted consent instruments across simulated Phase III trial protocols in the adolescent consent study"
+action = "clinical-research"
+
+[[skill]]
+id = "health-literacy"
+label = "Health literacy and plain language"
+kind = "domain"
+pattern = 'health literacy|plain language|readability|reading level|member education|patient education'
+status = "have"
+evidence = "HeaLSS Insight Tool (Zenodo, 2026); health literacy interviews in the adolescent consent study"
+
+[[skill]]
+id = "experience"
+label = "Patient and member experience"
+kind = "domain"
+pattern = 'patient experience|member experience|customer experience|service recovery|patient satisfaction|\bpx\b'
+status = "partial"
+evidence = "The Beryl Institute member with 29 patient-experience CE courses; CPXP exam in April 2027; member-facing correspondence"
+action = "cpxp"
+
+[[skill]]
+id = "case-mgmt"
+label = "Case or care management"
+kind = "domain"
+pattern = 'case management|care management|care coordination|care plans?|service plans?'
+status = "partial"
+evidence = "Operational support to care coordinators and service care coordinators in PathWays"
+action = "care-frame"
+
+[[skill]]
+id = "pharmacy"
+label = "Pharmacy benefits"
+kind = "domain"
+pattern = 'pharmacy benefits?|\bpbm\b|formulary|specialty pharmacy|copay (assistance|program)'
+status = "missing"
+action = "pharmacy"
+
+[[skill]]
+id = "revenue-cycle"
+label = "Revenue cycle and billing"
+kind = "domain"
+pattern = 'revenue cycle|billing|charge capture|denials management|accounts receivable|collections'
+status = "missing"
+action = "revenue-cycle"
+
+[[skill]]
+id = "value-based"
+label = "Value-based care and contracting"
+kind = "domain"
+pattern = 'value[- ]based|risk contracts?|total cost of care|payer contract|contracting|reimbursement strategy|\baco\b'
+status = "partial"
+evidence = "Updated contracting reimbursement data in Access at IU Health Plans; MBA strategic and financial analysis"
+action = "value-based"
+
+# ---- leadership and ways of working
+[[skill]]
+id = "supervision"
+label = "Supervising staff"
+kind = "leadership"
+pattern = 'supervis(ory|ing|e)|people (leader|management)|direct reports|managing (staff|a team|teams|people)|team leadership|manage (staff|a team|the team)|hiring,? (training|and)|hire,? (train|and develop)|performance (management|reviews?)|leadership (role|experience)|managerial'
+status = "partial"
+evidence = "Assistant Manager over about 20 associates (2019 to 2020); trains colleagues and is the team's intake contact today"
+action = "lead-visible"
+
+[[skill]]
+id = "lead-informal"
+label = "Leading work without a title"
+kind = "leadership"
+pattern = 'lead (projects|initiatives|efforts|workgroups?)|subject matter expert|\bsme\b|mentor|coach|serve as (a )?(resource|lead)|go-to'
+status = "have"
+evidence = "Provider data SME on Provider Relations calls; led weekly Pareto huddles; cross-trains colleagues across two time zones"
+
+[[skill]]
+id = "projects"
+label = "Project and program management"
+kind = "leadership"
+pattern = 'project management|manag(e|ing) (multiple )?projects|program management|project plans?|timelines|deliverables|implementation|initiatives'
+status = "partial"
+evidence = "Oversees special projects for your team; data migration SME with test cases in JIRA; leads your doctoral project"
+action = "project-proof"
+
+[[skill]]
+id = "training"
+label = "Training and facilitation"
+kind = "leadership"
+pattern = 'train(ing|s)? (staff|new|team|others)|facilitat|onboard|educat(e|ion) (staff|teams)|curriculum|instructional|training (programs?|events?|sessions?)'
+status = "have"
+evidence = "Taught healthcare and business courses for Kelly Education (2023 to 2026); cross-trains colleagues on review-team data entry"
+
+[[skill]]
+id = "documentation"
+label = "SOPs, policies and documentation"
+kind = "leadership"
+pattern = '\bsops?\b|standard operating procedures?|policies and procedures|desk (procedures|guides)|job aids?|process documentation|documentation'
+status = "have"
+evidence = "Wrote and maintained technical and functional SOPs, Visio workflows and compliance documentation drafts"
+
+[[skill]]
+id = "stakeholders"
+label = "Cross-functional and stakeholder work"
+kind = "leadership"
+pattern = 'cross[- ]functional|stakeholders?|collaborat|interdepartmental|partner with|business partners'
+status = "have"
+evidence = "Worked with claims, contracting, credentialing and Provider Relations; central intake contact for your review team"
+
+[[skill]]
+id = "communication"
+label = "Written and verbal communication"
+kind = "leadership"
+pattern = '(written|verbal|oral) communication|communication skills|writing skills|present(ation)? skills|presentations?|communicate (clearly|effectively)'
+status = "have"
+evidence = "SOP writing, research posters, academic writing and classroom teaching"
+
+[[skill]]
+id = "consulting"
+label = "Consulting or client-facing work"
+kind = "leadership"
+pattern = 'consulting|client[- ]facing|advisory services|engagements?'
+status = "partial"
+evidence = "Your Applied Doctoral Project is a pro bono consulting engagement; MBA strategy capstone"
+action = "consulting-frame"
+
+[[skill]]
+id = "remote"
+label = "Remote, distributed teamwork"
+kind = "leadership"
+pattern = 'remote|virtual team|distributed team|across time zones|work independently|self-directed'
+status = "have"
+evidence = "Remote contract roles since 2022, most recently across Eastern and Central time-zone teams over Microsoft Teams"
+
+[[skill]]
+id = "volume"
+label = "High-volume, deadline-driven work"
+kind = "leadership"
+pattern = 'high[- ]volume|fast[- ]paced|turnaround|deadlines?|productivity|multiple priorities|backlog'
+status = "have"
+evidence = "Keyed provider submissions within three days; helped clear an incident backlog at Humana; works to CMS turnaround times"
+
+[[skill]]
+id = "strategy"
+label = "Strategic and financial analysis"
+kind = "leadership"
+pattern = 'strategic (planning|analysis)|business cases?|financial analysis|cost[- ]benefit|\broi\b|budget'
+status = "partial"
+evidence = "MBA capstone: ratio and WACC analysis, PESTEL, Five Forces, VRIO and SWOT of Labcorp"
+action = "analysis-proof"
+
+[[skill]]
+id = "soft"
+label = "Organized, accurate and trustworthy with confidential work"
+kind = "soft"
+pattern = 'attention to detail|detail[- ]oriented|organi[sz]ational skills|organized|confidential|sensitive (information|data)|work independently|independently|team player|problem[- ]solving|time management|priorit|multi-?task|adaptab|flexib|professional(ism)?|customer service|interpersonal'
+status = "have"
+evidence = "Handles PHI under HIPAA daily; a former teammate's recommendation notes she was always compliant and helped anyone who needed it"
+
+# ================================================================ actions
+
+[[action]]
+id = "clinical-licence"
+title = "Needs a clinical licence or degree"
+effort = "blocker"
+time = "Years"
+steps = "This asks for a nursing or social work credential, which is a different career path. Skip it, or look for the same team's non-clinical roles (coordinator, analyst, specialist) that support the licensed staff."
+
+[[action]]
+id = "doctorate-in-progress"
+title = "Show the DBA in progress"
+effort = "reframe"
+time = "Today"
+steps = "List 'DBA in Healthcare Administration, Indiana Wesleyan University (expected 2029)' in education. Where a doctorate is preferred rather than required, that line usually satisfies the screener."
+
+[[action]]
+id = "cphq"
+title = "List the CPHQ as in progress"
+effort = "reframe"
+time = "Today, then exam Q1 2027"
+steps = "Add 'CPHQ candidate, exam Q1 2027' under certifications on the application. After you pass, every quality posting that asks for it opens up."
+
+[[action]]
+id = "cpxp"
+title = "List the CPXP as in progress"
+effort = "reframe"
+time = "Today, then exam April 2027"
+steps = "Add 'CPXP candidate, exam April 2027' under certifications, and name The Beryl Institute membership and its continuing education."
+
+[[action]]
+id = "black-belt"
+title = "Six Sigma Black Belt"
+effort = "long"
+time = "6 months or more"
+steps = "Usually needs a completed improvement project with measured results. Your Applied Doctoral Project could double as that project if the partner allows a Lean scope."
+
+[[action]]
+id = "pmp"
+title = "Project management credential"
+effort = "medium"
+time = "2 to 4 months"
+steps = "Check PMI's current eligibility rules. If you can't yet document the project-leadership hours the PMP asks for, the CAPM is PMI's entry credential. Meanwhile, write your special projects and the doctoral project up as projects with scope, timeline and result."
+
+[[action]]
+id = "coding"
+title = "Medical coding certification"
+effort = "long"
+time = "6 months or more"
+steps = "Coding certifications take months of study and, for some roles, coding experience. Only worth it if you want coding-heavy work; otherwise treat these postings as a different track."
+
+[[action]]
+id = "him-cert"
+title = "RHIA or RHIT"
+effort = "long"
+time = "Requires an accredited HIM program"
+steps = "These credentials require an accredited health information management program. Treat postings that require them as a different track."
+
+[[action]]
+id = "chda"
+title = "Certified Health Data Analyst (CHDA)"
+effort = "medium"
+time = "3 to 6 months"
+steps = "Check AHIMA's eligibility rules for your degree and years of health data experience; your provider data years may count. Pair it with SQL so the credential is backed by a skill."
+
+[[action]]
+id = "cpcs"
+title = "Credentialing certification (CPCS)"
+effort = "medium"
+time = "3 to 6 months"
+steps = "Check NAMSS's current eligibility for the CPCS; your credentialing support at IU Health Plans may count toward the experience requirement."
+
+[[action]]
+id = "ccm"
+title = "Certified Case Manager"
+effort = "blocker"
+time = "Requires case management experience and, usually, a licence"
+steps = "The CCM usually needs a licence or a qualifying degree plus supervised case management. Not a near-term path; apply to the coordination and support roles around case management instead."
+
+[[action]]
+id = "chc"
+title = "Compliance certification (CHC)"
+effort = "medium"
+time = "3 to 6 months"
+steps = "Check the Compliance Certification Board's work-hour requirement. Your HIPAA, CMS and incident-reporting work may count toward it."
+
+[[action]]
+id = "research-cert"
+title = "Clinical research certification"
+effort = "long"
+time = "After 1 to 2 years in clinical research"
+steps = "These credentials require documented clinical research hours. Enter through a research coordinator or regulatory role first."
+
+[[action]]
+id = "gcp"
+title = "Add CITI Good Clinical Practice"
+effort = "quick"
+time = "A few hours to a few days"
+steps = "Complete the CITI Good Clinical Practice course alongside your existing CITI record, then list it with its completion date."
+
+[[action]]
+id = "prior-auth-cert"
+title = "Name your prior authorization work"
+effort = "reframe"
+time = "Today"
+steps = "Few hiring managers require the certification when the work is already on the résumé. Describe the UM review-team support concretely: intake, re-authorizations, requests for information and outcome tracking to turnaround standards."
+
+[[action]]
+id = "excel-advanced"
+title = "Prove advanced Excel"
+effort = "quick"
+time = "1 to 2 weeks"
+steps = "Practise pivot tables, XLOOKUP and Power Query, then build a sample data-quality tracker workbook you can describe in an interview."
+
+[[action]]
+id = "sql"
+title = "Learn SQL basics"
+effort = "quick"
+time = "3 to 4 weeks part-time"
+steps = "Work through a free interactive SQL course, then write the queries behind one HeaLSS table and publish them with the HeaLSS repository, so you can point to working SQL."
+
+[[action]]
+id = "dashboards"
+title = "Build one public dashboard"
+effort = "quick"
+time = "2 to 4 weeks"
+steps = "Build a HeaLSS dashboard in Tableau Public or Power BI Desktop (both free) and link it from your ePortfolio."
+
+[[action]]
+id = "stats-software"
+title = "Basic statistical software"
+effort = "medium"
+time = "1 to 3 months"
+steps = "Learn enough R or Python to reproduce one HeaLSS comparison, and publish the script. Your co-author built the pipeline, so you can start from working code."
+
+[[action]]
+id = "salesforce"
+title = "Salesforce basics"
+effort = "quick"
+time = "2 to 3 weeks"
+steps = "Complete Salesforce's free Trailhead modules on the platform basics and Health Cloud, and list the badges."
+
+[[action]]
+id = "ehr"
+title = "Frame your systems range"
+effort = "reframe"
+time = "Today"
+steps = "Employers train staff on Epic themselves. Name the systems you already learned on the job (ICUE, CommunityCare, GuidingCare, HealthEdge, Portico, MSOW) to show you pick platforms up quickly."
+
+[[action]]
+id = "core-admin"
+title = "Map your core-system experience"
+effort = "reframe"
+time = "Today"
+steps = "Say which payer core systems you have used (HealthEdge, Portico, MSOW/Apogee) and what you did in them, so a screener sees the match to Facets or QNXT."
+
+[[action]]
+id = "medicare-frame"
+title = "Name the Medicare line work"
+effort = "reframe"
+time = "Today"
+steps = "State that your IU Health Plans provider data work covered Commercial, Exchange, Medicare and Medicaid lines. If the role is Medicare Advantage-specific, add that you follow CMS Star Ratings through your quality continuing education."
+
+[[action]]
+id = "appeals-frame"
+title = "Frame the adjacent appeals work"
+effort = "reframe"
+time = "Today"
+steps = "Lead with drafting NOA and denial letters within CMS and state timelines and with incident follow-up. Those are the regulatory clock and documentation habits appeals work runs on."
+
+[[action]]
+id = "claims-frame"
+title = "Name your claims touchpoints"
+effort = "reframe"
+time = "Today"
+steps = "Describe resolving data-driven claims issues and maintaining reimbursement data at IU Health Plans. Provider data is upstream of most claims errors, which is worth saying."
+
+[[action]]
+id = "coding-basics"
+title = "Learn coding basics"
+effort = "quick"
+time = "2 to 4 weeks"
+steps = "Work through an introductory CPT, ICD-10 and HCPCS course so you can talk about code sets. Full certification is a separate, longer path."
+
+[[action]]
+id = "stars"
+title = "Learn Star Ratings and CAHPS"
+effort = "quick"
+time = "1 to 2 weeks"
+steps = "Read CMS's current Star Ratings technical notes and take a NAHQ or Beryl session on CAHPS. Name the measures in the cover letter."
+
+[[action]]
+id = "fwa-frame"
+title = "Frame your FWA reporting"
+effort = "reframe"
+time = "Today"
+steps = "Name the fraud, waste and abuse reporting in caregiver services at Humana, and the compliance protocols you followed."
+
+[[action]]
+id = "analysis-proof"
+title = "Show analysis with an artifact"
+effort = "quick"
+time = "2 to 4 weeks"
+steps = "Point to concrete analysis: Pareto analysis that set the provider data team's priorities, the HeaLSS comparison of two national datasets, and the MBA capstone. If a tool is named, close that tool gap too."
+
+[[action]]
+id = "clinical-research"
+title = "Build clinical trials exposure"
+effort = "medium"
+time = "3 to 6 months"
+steps = "Add CITI Good Clinical Practice, and look for an IRB community seat or research volunteer role (see the Press tab) that puts current research operations on your record."
+
+[[action]]
+id = "care-frame"
+title = "Frame your care-team support"
+effort = "reframe"
+time = "Today"
+steps = "Describe the operational support you give care and service coordinators, and the HCBS service records you maintain, without implying you held a care manager role."
+
+[[action]]
+id = "pharmacy"
+title = "Pharmacy benefits"
+effort = "medium"
+time = "2 to 6 months"
+steps = "Pharmacy benefit work is a neighbouring field. Unless you want to move into it, treat these postings as a stretch."
+
+[[action]]
+id = "revenue-cycle"
+title = "Learn provider billing and revenue cycle basics"
+effort = "medium"
+time = "2 to 6 months"
+steps = "Many payer roles (program integrity, claims, medical economics) ask how providers bill. Learn the vocabulary (claim forms, charge capture, denials, A/R, bill types) through an introductory course, and frame your claims-issue resolution at IU Health Plans as the payer view of the same process."
+
+[[action]]
+id = "value-based"
+title = "Value-based contracting"
+effort = "medium"
+time = "2 to 4 months"
+steps = "Read up on value-based contract models and total cost of care, and connect them to your contracting-data and MBA work. A DBA course paper on the topic would put it on the record."
+
+[[action]]
+id = "lead-visible"
+title = "Make your leadership visible"
+effort = "reframe"
+time = "Today, then 3 to 6 months"
+steps = "On the application, lead with the Assistant Manager role (about 20 associates: hiring, scheduling, training and performance) and with the leadership you do now: cross-training, being the team's intake contact, and overseeing special projects. Over the next quarter, ask your manager to name you the team's trainer or lead in writing, so the title catches up with the work."
+
+[[action]]
+id = "project-proof"
+title = "Write your projects up as projects"
+effort = "reframe"
+time = "Today"
+steps = "Give each special project a one-line scope, role and result, along with the data migration test cases and the doctoral project, so screeners see project management rather than tasks."
+
+[[action]]
+id = "consulting-frame"
+title = "Name the consulting you do"
+effort = "reframe"
+time = "Today"
+steps = "Your Applied Doctoral Project is a consulting engagement with a client organization, and your MBA capstone was a full strategic audit. Say so."
+
+[[action]]
+id = "years-short"
+title = "Close the years gap"
+effort = "medium"
+time = "Depends on the gap"
+steps = "First count every year that honestly applies; payer-side work across lines of business often covers more than the job title suggests. If you're still short, apply anyway when you're within about a year and the rest of the posting fits, and say in one sentence what you have done in the time you have."
+
+# ================================================================ résumé lines she can use
+# Each is true to her record. `tags` say which kinds of postings it answers;
+# `level` marks lines written for step-up roles.
+
+[[proof]]
+text = "Served as the provider data subject-matter expert for IU Health Plans for about five years, across Commercial, Exchange, Medicare and Medicaid lines of business."
+tags = ["provider-data", "commercial", "medicare", "medicaid", "lead-informal", "data-quality"]
+level = "any"
+
+[[proof]]
+text = "Led weekly Pareto huddles that set the provider data team's data-quality priorities, and maintained the team's Lean MDI boards."
+tags = ["lean", "quality", "data-quality", "supervision", "lead-informal", "data-analysis"]
+level = "step-up"
+
+[[proof]]
+text = "Built the provider data team's SharePoint site and documented its process flows in Visio, leading the fix for recurring MSOW provider-update issues."
+tags = ["lean", "documentation", "sharepoint-visio", "lead-informal", "provider-data", "projects"]
+level = "step-up"
+
+[[proof]]
+text = "Wrote and maintained the technical and functional SOPs, workflows and compliance documentation the provider data team worked from."
+tags = ["documentation", "compliance", "lean", "training"]
+level = "any"
+
+[[proof]]
+text = "Served as data migration SME, completing test case assessments and logging outcomes in JIRA."
+tags = ["projects", "data-quality", "core-admin", "sharepoint-visio"]
+level = "any"
+
+[[proof]]
+text = "Validated HEDIS data in internal audits and supported online provider directory audits and data quality surveys."
+tags = ["hedis", "quality", "compliance", "data-quality", "provider-data"]
+level = "any"
+
+[[proof]]
+text = "Represented the provider data team on Provider Relations calls and demonstrated provider data entry live for delegated-credentialing groups."
+tags = ["stakeholders", "communication", "credentialing", "provider-data", "lead-informal", "training"]
+level = "any"
+
+[[proof]]
+text = "Cross-trains colleagues across Eastern and Central time zones on review-team data entry and resolves data discrepancies and process errors."
+tags = ["training", "lead-informal", "remote", "data-quality", "supervision"]
+level = "step-up"
+
+[[proof]]
+text = "Serves as the central intake contact for a utilization management review team and oversees its special projects, keeping data entry and provider communications to CMS, HIPAA and turnaround standards."
+tags = ["um", "lead-informal", "projects", "compliance", "volume", "stakeholders"]
+level = "step-up"
+
+[[proof]]
+text = "Drafts and processes notice-of-action and denial letters for HCBS waiver services, and requests information from home health providers for prior authorization."
+tags = ["notices", "um", "ltss", "appeals", "compliance", "medicaid"]
+level = "any"
+
+[[proof]]
+text = "Maintains HCBS waiver member records for Indiana PathWays for Aging and tracks initial intake, re-authorization and review outcomes."
+tags = ["ltss", "medicaid", "um", "data-quality", "case-mgmt"]
+level = "any"
+
+[[proof]]
+text = "Followed up reportable and critical incidents for an Indiana Medicaid plan, documenting safety checks and member interventions and reporting them to the state, and helped clear an existing backlog."
+tags = ["incidents", "compliance", "medicaid", "ltss", "volume", "quality", "fwa"]
+level = "any"
+
+[[proof]]
+text = "Supported a special project on following up member deaths and improving how services are ended at end of life."
+tags = ["quality", "lean", "projects", "experience", "ltss"]
+level = "any"
+
+[[proof]]
+text = "Supervised about 20 associates as Assistant Manager, covering hiring, scheduling, training and performance, through COVID-19 staffing and supply disruptions."
+tags = ["supervision", "training", "volume"]
+level = "step-up"
+
+[[proof]]
+text = "Taught healthcare and business vocational courses to young adults for nearly three years, linking classroom theory to workplace readiness."
+tags = ["training", "communication"]
+level = "any"
+
+[[proof]]
+text = "Led the HeaLSS Insight Tool as first author, setting national measures of health-information confidence and measured literacy side by side (Zenodo, 2026)."
+tags = ["research", "health-literacy", "data-analysis", "projects", "communication"]
+level = "step-up"
+
+[[proof]]
+text = "Helped design and pilot adolescent consent instruments and ran mixed-methods interviews on health literacy at the IU School of Medicine; acknowledged in the resulting 2016 JERHRE paper."
+tags = ["research", "health-literacy", "clinical-research", "redcap"]
+level = "any"
+
+[[proof]]
+text = "Completed an MBA with a 4.0 GPA, with a strategic analysis of Labcorp covering ratios, WACC, PESTEL, Five Forces, VRIO and SWOT."
+tags = ["strategy", "consulting", "data-analysis", "value-based"]
+level = "any"
+
+[[proof]]
+text = "Holds Lean Six Sigma Green/A3 Thinking and Lean Bronze certifications, and is sitting the CPHQ in 2027."
+tags = ["lean", "lean-cert", "quality", "cphq", "hedis"]
+level = "any"
+
+# ================================================================ interview stories
+# Situation-task-action-result seeds from her record. She fills in the numbers.
+
+[[story]]
+title = "Clearing the incident backlog"
+seed = "Humana's critical incident team had a backlog. What was in it, what you changed in how follow-ups were worked, and how the backlog came down while state reporting stayed on time."
+tags = ["incidents", "volume", "compliance", "lean", "quality"]
+
+[[story]]
+title = "Fixing the MSOW provider-update problem"
+seed = "Provider updates kept failing in MSOW. How you traced it across the full process, led the team to the fix, and documented it in Visio and on the SharePoint site you built."
+tags = ["provider-data", "lean", "lead-informal", "documentation", "projects", "core-admin"]
+
+[[story]]
+title = "Running the Pareto huddles"
+seed = "How the weekly Pareto huddles chose which data-quality problems to attack first, one problem they fixed, and what it saved downstream in claims or directory accuracy."
+tags = ["lean", "data-quality", "supervision", "quality", "data-analysis"]
+
+[[story]]
+title = "Testing the data migration"
+seed = "As data migration SME: how you built and ran test cases, what you caught before go-live, and how you logged it in JIRA."
+tags = ["projects", "data-quality", "core-admin"]
+
+[[story]]
+title = "Training across time zones"
+seed = "Bringing colleagues in two time zones up to speed on review-team data entry over Teams: what you taught, how you checked it stuck, and what errors dropped."
+tags = ["training", "supervision", "remote", "lead-informal"]
+
+[[story]]
+title = "Leading a team through COVID-19"
+seed = "Managing about 20 associates through 2020 staffing and supply disruptions: one hard staffing or performance call, and the result."
+tags = ["supervision", "volume"]
+
+[[story]]
+title = "Writing notices members can act on"
+seed = "Drafting NOA and denial letters to deadline: how you keep them accurate and on time, and where health literacy changes what a member understands."
+tags = ["notices", "appeals", "health-literacy", "experience", "um"]
+
+[[story]]
+title = "The HeaLSS study"
+seed = "Why confidence and measured literacy diverge, how you framed the question and comparison, and what the finding means for member materials."
+tags = ["research", "health-literacy", "data-analysis", "projects"]
+
+[[story]]
+title = "Ending services well at end of life"
+seed = "The special project on member deaths and ending services: what was going wrong for families, and the process change you helped shape."
+tags = ["experience", "quality", "projects", "ltss"]
+
+[[story]]
+title = "The live demo for provider groups"
+seed = "Demonstrating provider data entry live on Provider Relations calls for delegated-credentialing groups: what confused providers, and how you made it clear."
+tags = ["stakeholders", "communication", "credentialing", "training"]
+
+# ================================================================ job families
+# How postings group into next-step titles, with the headline she can lead with.
+
+[[family]]
+id = "provider-data"
+label = "Provider data, network and credentialing"
+pattern = 'provider (data|network|enrollment|directory|maintenance)|network (data|operations|management)|credentialing|roster'
+headline = "Provider data SME (about five years, all four lines of business) | Lean Six Sigma Green/A3 | MBA"
+
+[[family]]
+id = "appeals"
+label = "Appeals, grievances and member notices"
+pattern = 'appeals?|grievances?|correspondence|member (advocate|services)'
+headline = "Medicaid LTSS notices and member correspondence | Incident follow-up and state reporting | MBA"
+
+[[family]]
+id = "um"
+label = "Utilization management and authorizations"
+pattern = 'utilization|authori[sz]ation|\bum\b|review'
+headline = "Utilization management operations for an HCBS waiver program | Payer data and process SME | MBA"
+
+[[family]]
+id = "quality"
+label = "Quality, HEDIS and accreditation"
+pattern = 'quality|hedis|ncqa|accreditation|stars?|cahps'
+headline = "Healthcare quality: HEDIS validation, Lean Six Sigma Green/A3, CPHQ candidate (2027) | MBA"
+
+[[family]]
+id = "improvement"
+label = "Process improvement and operations"
+pattern = 'process|improvement|lean|six sigma|operations|workflow'
+headline = "Payer operations process improvement | Lean Six Sigma Green/A3 | SOPs and workflow design | MBA"
+
+[[family]]
+id = "compliance"
+label = "Compliance, incidents and program integrity"
+pattern = 'compliance|incident|integrity|fraud|audit|risk'
+headline = "Medicaid compliance and critical incident reporting | HIPAA and CMS standards | MBA"
+
+[[family]]
+id = "experience"
+label = "Patient and member experience"
+pattern = 'experience|patient|member|navigator|advocate'
+headline = "Member experience in Medicaid LTSS | CPXP candidate (April 2027) | Health literacy researcher"
+
+[[family]]
+id = "data"
+label = "Healthcare data and analysis"
+pattern = 'data|analyst|analytics|reporting|information'
+headline = "Healthcare data integrity: provider and member data across four lines of business | MBA"
+
+[[family]]
+id = "research"
+label = "Research coordination and ethics"
+pattern = 'research|study|irb|consent|clinical trial'
+headline = "Health literacy researcher (HeaLSS, 2026) | Human subjects protection, CITI | MBA, DBA candidate"
+
+[[family]]
+id = "programs"
+label = "Program and project management"
+pattern = 'program|project|manager|coordinator|administrator'
+headline = "Healthcare program operations: Medicaid LTSS, quality and data | MBA, DBA candidate"

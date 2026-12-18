@@ -451,3 +451,88 @@ class Partners(unittest.TestCase):
         with mock.patch.object(partners, "get_json", fake):
             out = partners.fetch_propublica(cfg, set())
         self.assertEqual([p.name for p in out], ["Westside Senior Services"])
+
+
+class Roadmap(unittest.TestCase):
+    ROOT = Path(__file__).resolve().parent.parent
+
+    @classmethod
+    def setUpClass(cls):
+        from fieldwork import fit, roadmap
+        cls.rm = roadmap
+        cls.profile = fit.load_profile(cls.ROOT / "profile.toml")
+        cls.kb = roadmap.load_kb(cls.ROOT / "roadmap.toml", cls.ROOT / "profile.toml")
+
+    def job(self, title, body, seniority="lead"):
+        j = Job("lever", "x", title, "Example Health Plan", "https://example.org/x", description=body,
+                work_mode="remote", employment="permanent", location="Remote (US)")
+        j.seniority, j.lanes = seniority, {"payer-ops": 1.0}
+        return j
+
+    POSTING = ("About the role\nLead the provider data team for our Medicaid plan.\n"
+               "Responsibilities: Manage provider data intake. Coach analysts.\n"
+               "Required Qualifications: Bachelor's degree in business, healthcare administration, or a related field "
+               "3+ years of provider data experience with a health plan 2+ years of supervisory experience "
+               "Proficiency in SQL Experience with Facets\n"
+               "Preferred Qualifications: CPHQ Six Sigma Green Belt\n"
+               "Benefits: medical, dental and 401(k).")
+
+    def test_sections_and_units(self):
+        kinds = [k for k, _ in self.rm.sections(self.POSTING)]
+        self.assertEqual(kinds, ["duties", "duties", "required", "preferred", "stop"])
+        req = dict(self.rm.sections(self.POSTING))["required"]
+        us = self.rm.units(req)
+        self.assertTrue(any(u.startswith("3+ years of provider data") for u in us))
+        self.assertTrue(any(u.startswith("Proficiency in SQL") for u in us))
+
+    def test_roadmap_for_a_lead_role(self):
+        j = self.job("Provider Data Lead", self.POSTING)
+        r = self.rm.analyze(j, self.kb, self.profile.step_up_levels)
+        have = {i["skill"] for i in r["have"]}
+        gaps = {i["skill"]: i for i in r["gaps"]}
+        self.assertIn("years-provider-data", have)               # about 4.8 years against 3
+        self.assertIn("bachelors", have)
+        self.assertEqual(gaps["years-supervision"]["status"], "partial")
+        self.assertEqual(gaps["sql"]["status"], "missing")
+        self.assertEqual(gaps["core-admin"]["status"], "partial")
+        self.assertEqual(gaps["cphq"]["status"], "sitting")
+        self.assertEqual(r["verdict"], "apply-and-close")         # SQL is the slowest required gap, about a month
+        self.assertEqual([m["id"] for m in r["moves"]][:2], ["lead-visible", "core-admin"])
+        self.assertIn("sql", [m["id"] for m in r["moves"]])
+        self.assertEqual(r["position"]["family_id"], "provider-data")
+        self.assertTrue(r["position"]["proofs"])
+        self.assertNotIn("Benefits", " ".join(i["unit"] for i in r["have"] + r["gaps"]))
+
+    def test_blockers_and_alternatives(self):
+        rn = self.rm.analyze(self.job("Quality Analyst", "Requirements: RN license required. 2 years of HEDIS experience."),
+                             self.kb, self.profile.step_up_levels)
+        self.assertEqual(rn["verdict"], "not-your-road")
+        either = self.rm.analyze(self.job("Research Associate", "Requirements: Bachelor's Degree OR Nursing Degree. "
+                                          "Experience with informed consent."), self.kb, self.profile.step_up_levels)
+        self.assertNotIn("nursing-degree", {g["skill"] for g in either["gaps"]})
+        self.assertEqual(either["verdict"], "apply-now")
+
+    def test_unmapped_years_are_flagged_not_guessed(self):
+        r = self.rm.analyze(self.job("Client Success Manager", "Qualifications: 5+ years of experience in account management, "
+                                     "with digital health clients."), self.kb, self.profile.step_up_levels)
+        g = next(g for g in r["gaps"] if g["skill"] == "years-unmapped")
+        self.assertIn("account management", g["label"])
+        self.assertIn("Judge this one yourself", g["evidence"])
+
+    def test_no_requirements_means_read_it(self):
+        r = self.rm.analyze(self.job("Operations Manager", "We are a fast-growing company. Join us."), self.kb,
+                            self.profile.step_up_levels)
+        self.assertEqual(r["verdict"], "unclear")
+
+    def test_plan_across_postings(self):
+        jobs = []
+        for i, body in enumerate([self.POSTING, self.POSTING.replace("Proficiency in SQL", "Power BI required"),
+                                  "Requirements: 3 years of clinical trials experience. Bachelor's degree."]):
+            j = self.job(f"Lead {i}", body)
+            j.roadmap = self.rm.analyze(j, self.kb, self.profile.step_up_levels)
+            jobs.append(j)
+        agg = self.rm.aggregate(jobs, self.kb, self.profile.step_up_levels, self.profile.focus_lanes)
+        self.assertEqual(agg["step_up_total"], 3)
+        self.assertEqual([p["when"] for p in agg["plan"]], ["This week", "Next 30 days", "This quarter", "April 2027"])
+        self.assertIn("ref", agg)
+        self.assertTrue(agg["families"])

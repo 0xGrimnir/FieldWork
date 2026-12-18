@@ -18,7 +18,7 @@ from pathlib import Path
 from .model import (Job, annualize, infer_seniority, infer_work_mode, norm_key, parse_salary,
                     stable_id)
 from .net import FetchError
-from . import fit, opportunities, partners, press
+from . import fit, opportunities, partners, press, roadmap
 from .sources import apis, ats
 from .taxonomy import (INDY_METRO, LANE_BY_ID, REQUIRES_LICENSE, STAFFING_FIRMS,
                        STAFFING_PHRASES, classify, codebook)
@@ -200,11 +200,18 @@ def run(cfg: dict, out: Path, only: set[str] | None = None) -> dict:
     profile = load_profile_for(cfg)
     for j in jobs:
         score(j, cfg, profile)
+    kb = roadmap.load_kb(ROOT / "roadmap.toml", ROOT / cfg.get("profile", {}).get("file", "profile.toml"))
+    for j in jobs:
+        j.roadmap = roadmap.analyze(j, kb, profile.step_up_levels)
+    plan = roadmap.aggregate(jobs, kb, profile.step_up_levels, profile.focus_lanes)
+    for j in jobs:
+        j.roadmap.pop("_gap_actions", None)
     jobs.sort(key=lambda j: j.posted_at or "", reverse=True)
     jobs.sort(key=lambda j: -j.fit)               # stable: newest first within a score
 
     out.mkdir(parents=True, exist_ok=True)
     (out / "jobs.json").write_text(json.dumps([j.to_dict() for j in jobs], indent=1))
+    (out / "roadmap.json").write_text(json.dumps(plan, indent=1))
     mk = market(jobs)
     mk["settings"] = {"salary_floor": cfg.get("profile", {}).get("salary_floor"),
                       "home": cfg.get("home", {}).get("label", "")}

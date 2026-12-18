@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent
 KEEP = ("id", "source", "title", "company", "url", "apply_url", "location", "city", "state",
         "work_mode", "employment", "seniority", "salary_min", "salary_max", "salary_period",
         "salary_estimated", "posted_at", "closes_at", "lanes", "near_home", "staffing_agency",
-        "requires_license", "fit", "fit_reasons", "strengths", "gaps", "credentials_held", "degree_note",
+        "requires_license", "fit", "fit_reasons", "strengths", "gaps", "credentials_held", "degree_note", "roadmap",
         "flags", "also_on", "first_seen", "attribution")
 
 
@@ -35,7 +35,8 @@ def main(data_dir="data", out_dir="_site"):
     payload = {"jobs": slim, "market": load(data / "market.json", {}), "run": load(data / "run.json", {}),
                "history": history[-120:], "opportunities": load(data / "opportunities.json", []),
                "press": load(data / "press.json", []),
-               "partners": load(data / "partners.json", {})}
+               "partners": load(data / "partners.json", {}),
+               "roadmap": load(data / "roadmap.json", {})}
     blob = json.dumps(payload, separators=(",", ":")).replace("<", "\\u003c")
     page = (HERE / "index.html").read_text().replace(
         "<!--FIELDWORK_DATA-->", f'<script type="application/json" id="fw-data">{blob}</script>')

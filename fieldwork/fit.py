@@ -44,6 +44,7 @@ class Profile:
     current_level: str = "coordinator"
     step_up_levels: list = field(default_factory=list)
     stretch_levels: list = field(default_factory=list)
+    focus_lanes: list = field(default_factory=list)
     health_admin_years: float = 0.0
     evidence: list = field(default_factory=list)      # dicts with compiled "rx"
     credentials: list = field(default_factory=list)
@@ -57,6 +58,7 @@ def load_profile(path: Path) -> Profile:
     comp = lambda rows: [{**r, "rx": re.compile(r["pattern"], re.I)} for r in rows]
     return Profile(current_level=p.get("current_level", "coordinator"),
                    step_up_levels=p.get("step_up_levels", []), stretch_levels=p.get("stretch_levels", []),
+                   focus_lanes=p.get("focus_lanes", []),
                    health_admin_years=float(p.get("health_admin_years", 0)),
                    evidence=comp(raw.get("evidence", [])), credentials=comp(raw.get("credential", [])),
                    tool_gaps=comp(raw.get("tool_gap", [])))

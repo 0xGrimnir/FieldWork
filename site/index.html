@@ -134,8 +134,44 @@ fieldset .opts{display:flex;flex-wrap:wrap;gap:4px 20px;grid-column:2}
 .fitwhy ul{margin:8px 0 4px;padding:0 0 0 18px;font:400 14px/21px var(--serif);color:var(--ink-2);max-width:72ch}
 .fitwhy li b{color:var(--ink);text-transform:none;letter-spacing:0;font:500 14px/21px var(--serif);margin-right:4px}
 .gaps{margin:6px 0 0;font:400 14px/21px var(--serif);color:var(--ink-2)}
-.stepup{display:inline-block;margin:8px 0 0;font:600 11px/20px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border-top:1px solid var(--accent)}
+.stepup{display:inline-block;margin:8px 14px 0 0;font:600 11px/20px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border-top:1px solid var(--accent)}
 .raise{color:var(--accent)}
+.verdict{display:inline-block;margin:8px 12px 0 0;font:600 11px/20px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.verdict.apply-now,.verdict.apply-and-close{color:var(--accent)}
+.verdict.not-your-road{text-decoration:line-through;text-decoration-thickness:1px}
+.rmbtn{background:none;border:1px solid var(--ink);border-radius:2px;padding:2px 10px;cursor:pointer;font:500 13px/20px var(--sans)}
+.rm{margin:14px 0 4px;padding:18px 0 4px;border-top:1px solid var(--ink)}
+.rm h4{margin:18px 0 8px;font:600 11px/18px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.rm h4:first-child{margin-top:0}
+.rm .rmhead{font:400 19px/26px var(--serif);margin:0 0 6px}
+.rm .rmhead b{font-weight:600}
+.rm .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.rm ul{margin:0;padding:0;list-style:none}
+.rm li{padding:6px 0;border-bottom:1px solid var(--rule);font:400 15px/22px var(--serif)}
+.rm li small{display:block;font:400 13px/19px var(--sans);color:var(--ink-2)}
+.rm .st{font:600 10px/18px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-right:6px;color:var(--ink-2)}
+.rm .st.missing,.rm .st.blocker{color:var(--accent)}
+.rm ol{margin:0;padding:0 0 0 20px;font:400 15px/22px var(--serif)}
+.rm ol li{border-bottom:0;padding:6px 0}
+.rm .copyline{display:flex;gap:10px;align-items:flex-start}
+.rm .copyline span{flex:1}
+.rm .copy{background:none;border:0;padding:0;cursor:pointer;font:500 12px/22px var(--sans);color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.rm .kw{font:400 13px/22px var(--mono);color:var(--ink)}
+.rm .kw span+span::before{content:" · ";color:var(--ink-2)}
+.rm .note{font:400 14px/21px var(--serif);color:var(--ink-2);max-width:72ch}
+@media (max-width:760px){.rm .cols{grid-template-columns:1fr}}
+.plan{display:grid;grid-template-columns:repeat(4,1fr);gap:0 28px;border-top:1px solid var(--ink);padding-top:16px}
+.plan h3{margin:0 0 10px;font:600 12px/20px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.plan ol{margin:0;padding:0 0 0 18px}
+.plan li{margin:0 0 14px;font:500 16px/23px var(--serif)}
+.plan li small{display:block;font:400 14px/21px var(--serif);color:var(--ink-2)}
+@media (max-width:1000px){.plan{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.plan{grid-template-columns:1fr}}
+.bignums{display:flex;flex-wrap:wrap;gap:12px 48px;margin:8px 0 24px}
+.bignums div{font:400 15px/22px var(--sans);color:var(--ink-2)}
+.bignums b{display:block;font:400 40px/46px var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}
+#families td.l small{display:block;font:400 13px/19px var(--sans);color:var(--ink-2)}
+#families button{background:none;border:0;padding:0;cursor:pointer;color:var(--accent);text-decoration:underline;text-underline-offset:3px;font:500 13px/20px var(--sans)}
 .flags{margin:6px 0 0;font:400 13px/20px var(--sans);color:var(--ink-2)}
 .flags span::before{content:"† ";font-family:var(--serif);color:var(--accent)}
 .flags span+span{margin-left:14px}
@@ -271,6 +307,7 @@ details.book>summary::-webkit-details-marker{display:none}
   <div class="edition" id="edition">Codebook v1</div>
   <nav class="views" role="tablist" aria-label="Views">
     <button role="tab" data-to="segments" aria-selected="true">Coded segments</button>
+    <button role="tab" data-to="roadmap" aria-selected="false">Roadmap</button>
     <button role="tab" data-to="matrix" aria-selected="false">Matrix</button>
     <button role="tab" data-to="press" aria-selected="false">Press</button>
     <button role="tab" data-to="partners" aria-selected="false">Partners</button>
@@ -303,6 +340,7 @@ details.book>summary::-webkit-details-marker{display:none}
             <fieldset><legend>Place</legend><div class="opts" id="place"></div></fieldset>
             <fieldset><legend>Appointment</legend><div class="opts" id="appt"></div></fieldset>
             <fieldset><legend>Level</legend><div class="opts" id="level"></div></fieldset>
+            <fieldset><legend>Roadmap</legend><div class="opts" id="verdicts"></div></fieldset>
             <fieldset><legend>Pay floor</legend>
               <div class="opts">
                 <div class="money">
@@ -351,6 +389,25 @@ details.book>summary::-webkit-details-marker{display:none}
     </div>
     <div class="matrix-wrap"><table id="matrix"></table></div>
     <p class="matrix-note" id="matrix-note"></p>
+  </section>
+
+  <!-- Roadmap: the plan across every posting -->
+  <section data-view="roadmap">
+    <div class="page wide">
+      <h2>Roadmap to hire</h2>
+      <p class="lede">Every posting's own requirements, read line by line and checked against your record. This page adds them up: where your next title is, which moves open the most doors, and what to do this week, this month and this quarter. Each job's own roadmap is on its row under Coded segments.</p>
+      <div class="bignums" id="rm-nums"></div>
+      <h3 class="opp-group">The plan</h3>
+      <div class="plan" id="rm-plan"></div>
+      <h3 class="opp-group" style="margin-top:48px">Your next title</h3>
+      <p class="lede" style="margin-top:12px">Step-up postings (specialist, senior, lead and manager) grouped by the kind of work. Ready means apply now, or apply now while closing a gap that takes under a month.</p>
+      <div style="overflow-x:auto"><table id="families"></table></div>
+      <div class="cols2" style="display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:48px">
+        <div><h3 class="opp-group">What would open the most doors</h3><ul class="boards" style="columns:1" id="rm-lever"></ul></div>
+        <div><h3 class="opp-group">Most common gaps in step-up postings</h3><ul class="boards" style="columns:1" id="rm-gaps"></ul>
+          <h3 class="opp-group" style="margin-top:32px">Things you have but need to say better</h3><ul class="boards" style="columns:1" id="rm-frame"></ul></div>
+      </div>
+    </div>
   </section>
 
   <!-- Press: on the record -->
@@ -450,6 +507,20 @@ const BOOK = MARKET.codebook || [];
 const OPPS = DATA.opportunities || [];
 const PRESS = DATA.press || [];
 const PARTNERS = DATA.partners || {};
+const PLAN = DATA.roadmap || {};
+const REF = PLAN.ref || { skills: {}, actions: {}, proofs: [], stories: [], families: {}, step_up_levels: [] };
+const LEVEL_WORD = { manager: "manager", lead: "lead", senior: "senior", specialist: "specialist or analyst" };
+function levelNote(level) {
+  if ((REF.step_up_levels || []).includes(level)) return "This is a " + LEVEL_WORD[level] + "-level role. Your work is already at this level, but your title isn't. Open the résumé with the headline below, and put the lines that show you leading, training and owning processes ahead of task lists.";
+  if (level === "director") return "A director role is a stretch from coordinator. Apply if the requirements line up, and lead with the scope of what you've owned, not with years.";
+  if (level === "coordinator") return "By title this is a lateral move. It's only worth it if the employer, pay, permanence or path is a step up from your current contract.";
+  return "";
+}
+const VERDICT = { "apply-now": "Apply now", "apply-and-close": "Apply now, close a gap in parallel",
+  "build-toward": "Build toward it", "not-your-road": "Not your road", "unclear": "Read the posting" };
+const VERDICT_SHORT = { "apply-now": "Apply now", "apply-and-close": "Apply + close a gap", "build-toward": "Build toward", "not-your-road": "Not your road", "unclear": "Read the posting" };
+const EFFORT = { reframe: "Today, on the application", quick: "Up to about a month", medium: "One to six months", long: "Six months or more", blocker: "A different career path" };
+const STATUS = { have: "met", partial: "partly met", sitting: "in progress", missing: "missing", blocker: "blocker" };
 const ORDER = BOOK.map(c => c.id);
 const CODE = Object.fromEntries(BOOK.map(c => [c.id, c]));
 const FLOOR_DEFAULT = (MARKET.settings && MARKET.settings.salary_floor) || 55000;
@@ -470,7 +541,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 const DEFAULT_F = { codes: ORDER.slice(), modes: ["remote", "hybrid", "onsite", "unknown"], near: false,
-  permanent: false, stepUp: false, qualified: false, raiseOnly: false, hideStaffing: false, floor: FLOOR_DEFAULT, keepNoPay: true,
+  permanent: false, stepUp: false, qualified: false, raiseOnly: false, verdicts: ["apply-now", "apply-and-close", "build-toward", "not-your-road", "unclear"], family: "", hideStaffing: false, floor: FLOOR_DEFAULT, keepNoPay: true,
   hideStale: false, hideRepost: false, q: "", sort: "salience" };
 let F = Object.assign({}, DEFAULT_F, store.get("fieldwork.filters.v1", {}));
 F.codes = F.codes.filter(c => CODE[c]);
@@ -515,6 +586,8 @@ const TESTS = {
   permanent: j => !F.permanent || j.employment === "permanent",
   stepUp: j => !F.stepUp || STEP_UP.has(j.seniority),
   qualified: j => !F.qualified || j.flags.includes("qualified-step-up"),
+  verdicts: j => !j.roadmap || !j.roadmap.verdict || (F.verdicts || []).includes(j.roadmap.verdict),
+  family: j => !F.family || (j.roadmap && j.roadmap.position && j.roadmap.position.family_id === F.family),
   raiseOnly: j => { if (!F.raiseOnly || !currentAnnual()) return true; const r = raiseOf(j); return r == null ? F.keepNoPay : r > 0; },
   hideStaffing: j => !F.hideStaffing || !j.staffing_agency,
   floor: j => { const p = topPay(j); return p == null ? F.keepNoPay : !(F.floor > 0) || p >= F.floor; },
@@ -524,7 +597,7 @@ const TESTS = {
             return (j.title + " " + j.company + " " + j.location + " " + (j.description || "")).toLowerCase().includes(s); }
 };
 const LABEL = { codes: "the codes you switched off", modes: "the work modes you cleared", near: "Near home only",
-  permanent: "Permanent only", stepUp: "Step up only", qualified: "Qualified step-ups only", raiseOnly: "Pays more than now", hideStaffing: "Hide staffing firms", floor: "the pay floor",
+  permanent: "Permanent only", stepUp: "Step up only", qualified: "Qualified step-ups only", verdicts: "the roadmap verdicts you cleared", family: "the job family", raiseOnly: "Pays more than now", hideStaffing: "Hide staffing firms", floor: "the pay floor",
   hideStale: "Hide stale", hideRepost: "Hide reposts", q: "the search words" };
 const pass = (j, skip) => Object.entries(TESTS).every(([k, t]) => k === skip || t(j));
 const visible = () => JOBS.filter(j => pass(j));
@@ -594,6 +667,18 @@ function renderAttrs() {
   lv.append(opt("a-step", "Step up only (senior, lead, manager, director)", F.stepUp, countWith({ stepUp: true }), e => { F.stepUp = e.target.checked; apply(); }));
   lv.append(opt("a-qual", "Step-ups your record already supports", F.qualified, countWith({ qualified: true }), e => { F.qualified = e.target.checked; apply(); }));
   lv.append(opt("a-staff", "Hide staffing firms", F.hideStaffing, countWith({ hideStaffing: true }), e => { F.hideStaffing = e.target.checked; apply(); }));
+  const vd = document.getElementById("verdicts"); vd.textContent = "";
+  if (!Array.isArray(F.verdicts)) F.verdicts = DEFAULT_F.verdicts.slice();
+  for (const v of Object.keys(VERDICT_SHORT)) {
+    const on = F.verdicts.includes(v);
+    vd.append(opt("v-" + v, VERDICT_SHORT[v], on, JOBS.filter(j => j.roadmap && j.roadmap.verdict === v && pass(j, "verdicts")).length,
+      e => { toggle(F.verdicts, v, e.target.checked); apply(); }));
+  }
+  if (F.family) {
+    const fam = (PLAN.families || []).find(f => f.id === F.family);
+    vd.append(h("label", { class: "opt" }, h("input", { type: "checkbox", checked: true, onchange: () => { F.family = ""; apply(); } }),
+      "Job family: " + (fam ? fam.label : F.family)));
+  }
   const np = document.getElementById("nopay"); np.textContent = "";
   np.append(opt("a-nopay", "Keep listings with no stated pay", F.keepNoPay, null, e => { F.keepNoPay = e.target.checked; apply(); }));
   if (currentAnnual()) np.append(opt("a-raise", "Only listings that pay more than now", F.raiseOnly, countWith({ raiseOnly: true }), e => { F.raiseOnly = e.target.checked; apply(); }));
@@ -642,6 +727,7 @@ function segment(j) {
       oninput: e => saveMemo(j, { note: e.target.value }) }),
     h("div", { class: "quiet" }, "Kept in this browser."));
   memoBox.querySelector("textarea").value = (memo && memo.note) || "";
+  const rmBox = h("div", { class: "rm", hidden: true });
   const statusSel = h("select", { "aria-label": "Status for " + j.title, onchange: e => { saveMemo(j, { status: e.target.value }); art.classList.toggle("saved", !!e.target.value); } },
     STATUSES.map(s => h("option", { value: s, selected: (memo && memo.status || "") === s }, s || "Not marked")));
   const art = h("article", { class: "seg" + (memo && memo.status ? " saved" : "") },
@@ -651,6 +737,7 @@ function segment(j) {
       h("p", { class: "who" }, [j.company, j.location].filter(Boolean).join(" · ")),
       h("p", { class: "facts" }, facts.map(f => h("span", {}, f))),
       j.flags.includes("qualified-step-up") ? h("span", { class: "stepup" }, "A step up your record supports") : null,
+      j.roadmap && j.roadmap.verdict ? h("span", { class: "verdict " + j.roadmap.verdict }, VERDICT_SHORT[j.roadmap.verdict] + " · " + j.roadmap.ready) : null,
       fitWhy(j),
       j.gaps && j.gaps.length ? h("p", { class: "gaps" }, h("b", {}, "Gaps"), j.gaps.join("; ")) : null,
       j.fit_reasons && j.fit_reasons.length ? h("p", { class: "why" }, h("b", {}, "Coded"), j.fit_reasons.join("; ")) : null,
@@ -659,10 +746,14 @@ function segment(j) {
         h("span", { class: "codes", title: codes.map(c => CODE[c].label).join(", ") }, codes.map(c => CODE[c].code).join(" ")),
         statusSel,
         h("button", { type: "button", class: "memo-btn", onclick: () => { memoBox.hidden = !memoBox.hidden; if (!memoBox.hidden) memoBox.querySelector("textarea").focus(); } }, "Memo"),
+        j.roadmap && j.roadmap.verdict ? h("button", { type: "button", class: "rmbtn", "aria-expanded": "false", onclick: e => {
+          const open = rmBox.hidden; rmBox.hidden = !open; e.target.setAttribute("aria-expanded", String(open));
+          e.target.textContent = open ? "Hide roadmap" : "Roadmap to hire";
+          if (open && !rmBox.childNodes.length) rmBox.append(...roadmapView(j)); } }, "Roadmap to hire") : null,
         h("span", {}, "via ", credit[0] === "employer board" ? (j.attribution || "employer board") : credit[1] ? h("a", { href: credit[1], rel: "noopener", target: "_blank" }, credit[0]) : credit[0],
           src && src !== link ? [" · ", h("a", { href: src, rel: "noopener", target: "_blank" }, "source page")] : null,
           j.also_on && j.also_on.length ? " · also on " + j.also_on.map(s => (CREDIT[s] || [s])[0]).join(", ") : null)),
-      memoBox),
+      memoBox, rmBox),
     h("div", { class: "stripes", "aria-hidden": "true", title: codes.map(c => CODE[c].code + " " + CODE[c].label).join("\n") },
       ORDER.map(c => h("i", { class: j.lanes[c] ? "on" : "" })))
   );
@@ -677,6 +768,84 @@ function fitWhy(j) {
     h("details", {}, h("summary", {}, "the record"),
       h("ul", {}, s.map(x => h("li", {}, h("b", {}, x.label + "."), " " + x.record)),
         extra.map(x => h("li", {}, x)))));
+}
+function copyBtn(text) {
+  return h("button", { type: "button", class: "copy", onclick: async e => { try { await navigator.clipboard.writeText(text); e.target.textContent = "Copied"; setTimeout(() => e.target.textContent = "Copy", 1500); } catch {} } }, "Copy");
+}
+function roadmapView(j) {
+  const r = j.roadmap, p = r.position || {};
+  const fam = REF.families[p.family_id] || {};
+  const out = [];
+  out.push(h("p", { class: "rmhead" }, h("b", {}, VERDICT[r.verdict] + "."), " " + r.ready + ". ",
+    r.required_total ? "Your record meets " + r.required_met + " of the " + r.required_total + " required items this posting lists." :
+      "This posting doesn't set out a clear requirements list, so the read is lighter than usual."));
+  const item = i => { const s = REF.skills[i.skill] || {}; return h("li", {}, h("span", { class: "st " + i.status }, STATUS[i.status] + (i.required ? "" : " · preferred")), i.label || s.label || i.skill,
+    h("small", {}, i.evidence || s.evidence || ""), i.unit ? h("small", { title: "From the posting" }, "Posting: \u201c" + i.unit + "\u201d") : null); };
+  out.push(h("div", { class: "cols" },
+    h("div", {}, h("h4", {}, "What you have"), r.have.length ? h("ul", {}, r.have.map(item)) : h("p", { class: "note" }, "Nothing mapped from this posting.")),
+    h("div", {}, h("h4", {}, "What's missing or partly met"), r.gaps.length ? h("ul", {}, r.gaps.map(item)) : h("p", { class: "note" }, "No gaps found in the requirements."))));
+  if (r.moves.length) {
+    out.push(h("h4", {}, "Your moves, in order"));
+    out.push(h("ol", {}, r.moves.map(m => { const a = REF.actions[m.id] || {}; return h("li", {}, h("b", {}, a.title || m.id), " \u2014 " + (a.time || EFFORT[a.effort] || ""),
+      h("small", {}, a.steps || ""), h("small", {}, "Covers: " + m.covers.join("; ") + (m.required ? "" : " (preferred)"))); })));
+  }
+  out.push(h("h4", {}, "Position yourself for this title"));
+  const ln = levelNote(p.level); if (ln) out.push(h("p", { class: "note" }, ln));
+  if (fam.headline) out.push(h("div", { class: "copyline" }, h("span", {}, h("b", {}, "Headline (" + fam.label + "): "), fam.headline), copyBtn(fam.headline)));
+  if (p.proofs && p.proofs.length) {
+    out.push(h("p", { class: "note", style: "margin:10px 0 4px" }, "Résumé lines that answer what this posting leans on:"));
+    out.push(h("ul", {}, p.proofs.map(n => REF.proofs[n]).filter(Boolean).map(x => h("li", {}, h("div", { class: "copyline" }, h("span", {}, x), copyBtn(x))))));
+  }
+  if (p.keywords && p.keywords.length) out.push(h("p", { class: "note", style: "margin-top:10px" }, "The posting's own words your record supports. Use them as written: ",
+    h("span", { class: "kw" }, p.keywords.map(k => h("span", {}, k)))));
+  if (p.stories && p.stories.length) {
+    out.push(h("h4", {}, "Interview stories to prepare"));
+    out.push(h("ul", {}, p.stories.map(n => REF.stories[n]).filter(Boolean).map(s => h("li", {}, h("b", {}, s.title + ". "), s.seed))));
+  }
+  if (r.logistics.length) { out.push(h("h4", {}, "Logistics")); out.push(h("p", { class: "note" }, r.logistics.join(" · "))); }
+  if (r.unread.length) {
+    out.push(h("h4", {}, "Read these lines yourself"));
+    out.push(h("ul", {}, r.unread.map(u => h("li", {}, u))));
+  }
+  return out;
+}
+function renderRoadmap() {
+  const nums = document.getElementById("rm-nums"); nums.textContent = "";
+  if (!PLAN.total) { nums.append(h("p", { class: "empty" }, "No roadmap in this edition yet. The next daily run will build it.")); return; }
+  const sv = PLAN.step_up_verdicts || {};
+  nums.append(
+    h("div", {}, h("b", {}, fmt(PLAN.step_up_total)), "step-up postings today"),
+    h("div", {}, h("b", {}, fmt((sv["apply-now"] || 0) + (sv["apply-and-close"] || 0))), "you can apply to now"),
+    h("div", {}, h("b", {}, fmt(sv["build-toward"] || 0)), "to build toward"),
+    h("div", {}, h("b", {}, fmt(PLAN.parsed)), "of " + fmt(PLAN.total) + " postings had a requirements list to read"));
+  const plan = document.getElementById("rm-plan"); plan.textContent = "";
+  for (const col of PLAN.plan || []) {
+    plan.append(h("div", {}, h("h3", {}, col.when),
+      col.items.length ? h("ol", {}, col.items.map(i => h("li", {}, i.title, h("small", {}, i.why), i.steps ? h("small", {}, i.steps) : null)))
+        : h("p", { class: "note" }, "Nothing pressing.")));
+  }
+  const ft = document.getElementById("families"); ft.textContent = "";
+  ft.append(h("thead", {}, h("tr", {}, ["Job family", "Step-ups", "Ready", "Median pay", "Lead with", ""].map((x, i) => h("th", { style: i === 0 || i === 4 ? "text-align:left" : "" }, x)))));
+  const tb = h("tbody");
+  for (const f of PLAN.families || []) {
+    tb.append(h("tr", {},
+      h("td", { class: "l" }, f.label, h("small", {}, f.titles.slice(0, 3).join(" · "))),
+      h("td", {}, fmt(f.count)), h("td", {}, fmt(f.apply_now + f.apply_and_close)),
+      h("td", {}, f.median_pay ? money(f.median_pay) : "—"),
+      h("td", { class: "t" }, f.headline),
+      h("td", {}, h("button", { type: "button", onclick: () => { F.family = f.id; F.stepUp = true; history.replaceState(null, "", "#segments"); show("segments"); apply(); } }, "Show these"))));
+  }
+  ft.append(tb);
+  const lv = document.getElementById("rm-lever"); lv.textContent = "";
+  for (const l of (PLAN.leverage || []).slice(0, 6)) {
+    lv.append(h("li", {}, h("b", {}, l.title), h("span", {},
+      (l.unlocks ? "Opens " + l.unlocks + " posting" + (l.unlocks === 1 ? "" : "s") + (l.unlocks_step_up ? " (" + l.unlocks_step_up + " step-ups)" : "") + " now held back by it. " : "") +
+      "A required gap in " + l.jobs + " today. " + (l.time || EFFORT[l.effort]) + ". "), h("span", {}, h("em", {}, l.steps))));
+  }
+  const list = (id, rows, word) => { const el = document.getElementById(id); el.textContent = "";
+    rows.forEach(g => el.append(h("li", {}, h("b", {}, g.label), h("span", {}, word(g.jobs))))); };
+  list("rm-gaps", PLAN.top_gaps || [], n => "Required in " + n + " step-up posting" + (n === 1 ? "" : "s") + ".");
+  list("rm-frame", PLAN.framing || [], n => "Partly met in " + n + " step-up posting" + (n === 1 ? "" : "s") + "; the move is framing, not new work.");
 }
 function renderSegments(list) {
   const box = document.getElementById("segments"); box.textContent = "";
@@ -702,6 +871,7 @@ function emptyState() {
 }
 function clearTest(k) {
   if (k === "codes") F.codes = ORDER.slice(); else if (k === "modes") F.modes = DEFAULT_F.modes.slice();
+  else if (k === "verdicts") F.verdicts = DEFAULT_F.verdicts.slice(); else if (k === "family") F.family = "";
   else if (k === "floor") F.floor = 0; else if (k === "q") F.q = ""; else F[k] = false;
 }
 
@@ -1063,6 +1233,7 @@ function show(view) {
   if (view === "sources") renderSources();
   if (view === "research") renderResearch();
   if (view === "press") renderPress();
+  if (view === "roadmap") renderRoadmap();
   if (view === "partners") renderPartners();
 }
 document.querySelectorAll("nav.views button").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.to); show(b.dataset.to); }));
@@ -1071,7 +1242,7 @@ document.querySelectorAll(".sorts button").forEach(b => b.addEventListener("clic
 }));
 document.getElementById("codes-all").addEventListener("click", () => { F.codes = ORDER.slice(); apply(); });
 document.getElementById("codes-none").addEventListener("click", () => { F.codes = []; apply(); });
-document.getElementById("reset").addEventListener("click", () => { F = Object.assign({}, DEFAULT_F, { codes: ORDER.slice(), modes: DEFAULT_F.modes.slice() }); apply(); });
+document.getElementById("reset").addEventListener("click", () => { F = Object.assign({}, DEFAULT_F, { codes: ORDER.slice(), modes: DEFAULT_F.modes.slice(), verdicts: DEFAULT_F.verdicts.slice(), family: "" }); apply(); });
 document.getElementById("more").addEventListener("click", () => { shown += 40; renderSegments(visible()); });
 const floorEl = document.getElementById("floor");
 floorEl.addEventListener("change", () => { const v = parseInt(floorEl.value.replace(/[^0-9]/g, ""), 10); F.floor = isNaN(v) ? 0 : v; apply(); });

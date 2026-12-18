@@ -28,16 +28,25 @@ asks for. See [SOURCES.md](SOURCES.md).
    the gaps: credentials, licences, tools or years it asks for that her record doesn't show.
    A credential she is sitting shows as sitting, not as a gap. Step-ups from coordinator
    score above lateral moves, and a step-up her record already supports is marked.
-7. **Write** `data/jobs.json`, `data/market.json` (per-lane volume, work-mode mix, pay
+7. **Roadmap** every posting (`fieldwork/roadmap.py`, knowledge in `roadmap.toml`). The
+   engine finds each posting's required and preferred qualification lists, splits them into
+   single requirements, and checks each against her record: met, partly met, in progress,
+   missing, or a blocker. Each gap carries a concrete move with an honest effort estimate,
+   and each job gets a verdict (apply now, apply and close a gap, build toward it, not your
+   road), positioning for the title gap (headline, résumé lines and interview stories picked
+   for that posting) and the posting's own words her record supports. Across all postings it
+   writes `data/roadmap.json`: the gaps that block the most step-ups, the single moves that
+   would open the most doors, job families for her next title, and a dated plan.
+8. **Write** `data/jobs.json`, `data/market.json` (per-lane volume, work-mode mix, pay
    medians, top employers), `data/history.jsonl` (one line a day) and `data/run.json`
    (what each source returned or why it was skipped).
-8. **Press** (`fieldwork/press.py`): collect ways to go on the record into `data/press.json`.
+9. **Press** (`fieldwork/press.py`): collect ways to go on the record into `data/press.json`.
    Journalist requests come from public #journorequest timelines on Mastodon, open comment
    periods from the Federal Register (HHS agencies only), and boards, bylines, speaking
    calls and source networks from the hand-checked `press.toml`. Each item is either in
    her field or in the secondary medical-anthropology lane. Anything that touches her
    employer or payer practice is flagged for an employer-policy check, never hidden.
-9. **Partners** (`fieldwork/partners.py`): organizations that could host her Applied
+10. **Partners** (`fieldwork/partners.py`): organizations that could host her Applied
    Doctoral Project, written to `data/partners.json`. Hand-researched organizations in
    `partners.toml` carry problems she could take on there and a conflict-of-interest note;
    live Indiana nonprofits on her topics come from ProPublica's Nonprofit Explorer API.
