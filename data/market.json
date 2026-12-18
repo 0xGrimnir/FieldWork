@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-18T19:25:02+00:00",
- "total": 181,
+ "generated_at": "2026-12-18T19:57:35+00:00",
+ "total": 191,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 31,
+   "count": 33,
    "work_mode": {
-    "remote": 31
+    "remote": 33
    },
    "near_home": 0,
-   "permanent": 27,
+   "permanent": 29,
    "step_up": 8,
-   "salary_disclosed": 20,
-   "salary_median": 83500,
+   "salary_disclosed": 21,
+   "salary_median": 82000,
    "top_employers": [
     [
      "Molina Healthcare",
@@ -31,31 +31,31 @@
      1
     ],
     [
-     "RxDiet",
+     "Peraton",
      1
     ],
     [
-     "Datavant",
+     "Minnesota Autism Center",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 102,
+   "count": 110,
    "work_mode": {
-    "remote": 90,
-    "hybrid": 12
+    "remote": 92,
+    "hybrid": 18
    },
    "near_home": 0,
-   "permanent": 73,
-   "step_up": 34,
-   "salary_disclosed": 79,
+   "permanent": 75,
+   "step_up": 36,
+   "salary_disclosed": 87,
    "salary_median": 120000,
    "top_employers": [
     [
      "Oscar Health",
-     19
+     25
     ],
     [
      "Molina Healthcare",
@@ -70,27 +70,27 @@
      3
     ],
     [
-     "Lyra Health",
+     "OCHIN",
      2
     ],
     [
-     "N-Power Medicine",
+     "Peak Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 31,
+   "count": 33,
    "work_mode": {
-    "remote": 28,
+    "remote": 30,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 21,
+   "permanent": 23,
    "step_up": 11,
-   "salary_disclosed": 23,
-   "salary_median": 93600,
+   "salary_disclosed": 24,
+   "salary_median": 93122,
    "top_employers": [
     [
      "Humana",
@@ -113,34 +113,34 @@
      1
     ],
     [
-     "Maven Clinic",
+     "Minnesota Autism Center",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 36,
+   "count": 44,
    "work_mode": {
-    "remote": 33,
-    "hybrid": 3
+    "remote": 35,
+    "hybrid": 9
    },
    "near_home": 0,
-   "permanent": 30,
-   "step_up": 12,
-   "salary_disclosed": 22,
-   "salary_median": 139376,
+   "permanent": 32,
+   "step_up": 14,
+   "salary_disclosed": 29,
+   "salary_median": 132040,
    "top_employers": [
+    [
+     "Oscar Health",
+     9
+    ],
     [
      "Bask Health",
      5
     ],
     [
      "Molina Healthcare",
-     3
-    ],
-    [
-     "Oscar Health",
      3
     ],
     [
@@ -182,24 +182,24 @@
      2
     ],
     [
+     "Edwards Lifesciences",
+     1
+    ],
+    [
+     "Precision Medicine Group",
+     1
+    ],
+    [
      "UNAVAILABLE",
-     1
-    ],
-    [
-     "Candel Therapeutics",
-     1
-    ],
-    [
-     "Yale University",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 36,
+   "count": 37,
    "work_mode": {
-    "remote": 32,
+    "remote": 33,
     "hybrid": 4
    },
    "near_home": 0,
@@ -221,24 +221,24 @@
      2
     ],
     [
-     "Maven Clinic",
+     "Rocket Money",
      1
     ],
     [
-     "RxDiet",
+     "Lightship",
      1
     ],
     [
-     "Centene Corporation",
+     "United-Biosource-Corporation",
      1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 7,
+   "count": 8,
    "work_mode": {
-    "remote": 7
+    "remote": 8
    },
    "near_home": 0,
    "permanent": 5,
@@ -248,10 +248,10 @@
    "top_employers": [
     [
      "AlphaHire",
-     1
+     2
     ],
     [
-     "Sharp HealthCare",
+     "NationsBenefits, LLC",
      1
     ],
     [
@@ -259,11 +259,11 @@
      1
     ],
     [
-     "NationsBenefits, LLC",
+     "Sharp HealthCare",
      1
     ],
     [
-     "Astrana Health",
+     "Johns Hopkins University",
      1
     ],
     [
@@ -274,10 +274,10 @@
   }
  },
  "sources": {
-  "himalayas": 148,
-  "jobicy": 8,
-  "greenhouse": 23,
-  "remoteok": 2
+  "himalayas": 152,
+  "greenhouse": 29,
+  "remoteok": 2,
+  "jobicy": 8
  },
  "codebook": [
   {
@@ -286,7 +286,7 @@
    "label": "Medicaid & managed care",
    "weight": 1.0,
    "definition": "Work inside Medicaid programs and the managed-care plans that run them.",
-   "include": "Title names Medicaid, managed care, LTSS, a waiver, D-SNP or dual-eligible members, FSSA or the Healthy Indiana Plan.",
+   "include": "Title names Medicaid, managed care, LTSS, HCBS or a waiver, service coordination, PathWays for Aging, an ADRC, D-SNP or dual-eligible members, FSSA or the Healthy Indiana Plan.",
    "exclude": "Roles that require a clinical licence.",
    "series": [
     "0671"
@@ -298,7 +298,7 @@
    "label": "Payer operations",
    "weight": 0.9,
    "definition": "The operating machinery of a health plan: claims, enrollment, eligibility, provider data and appeals.",
-   "include": "Title names claims, enrollment, eligibility, provider data, credentialing, appeals and grievances, utilization management, payment integrity or risk adjustment, and the posting is about health coverage.",
+   "include": "Title names claims, enrollment, eligibility, provider data, the provider directory or rosters, credentialing, appeals and grievances, prior authorization, utilization management, member correspondence and notices, payment integrity or risk adjustment, and the posting is about health coverage.",
    "exclude": "Property, auto and other non-health insurance.",
    "series": []
   },
@@ -320,8 +320,8 @@
    "code": "QUA",
    "label": "Healthcare quality & patient experience",
    "weight": 0.85,
-   "definition": "Measuring and improving care quality and the patient or member experience.",
-   "include": "Title names HEDIS, NCQA, Stars, CAHPS, accreditation, quality improvement or patient or member experience, in a health setting.",
+   "definition": "Measuring and improving care quality, processes, safety and the patient or member experience.",
+   "include": "Title names HEDIS, NCQA, Stars, CAHPS, accreditation, quality or process improvement, Lean or Six Sigma, critical incidents, patient safety, compliance, or patient or member experience, in a health setting.",
    "exclude": "Manufacturing and software quality assurance.",
    "series": []
   },
@@ -343,7 +343,7 @@
    "label": "Healthcare administration",
    "weight": 0.8,
    "definition": "Running health organisations, programs and practices.",
-   "include": "Title names healthcare administration or operations, a practice manager, or a program, project or operations role, in a health setting.",
+   "include": "Title names healthcare administration or operations, a practice manager, clinical administrative support, training, SOP and procedure writing, or a program, project or operations role, in a health setting.",
    "exclude": "Clinical management that requires a licence.",
    "series": [
     "0670"
