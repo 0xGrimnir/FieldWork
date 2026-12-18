@@ -21,7 +21,9 @@ degree_in_progress = "DBA, Healthcare Administration (expected 2029)"
 # ---------------------------------------------------------------- evidence
 # Each block is one strand of her record. `pattern` is matched against a job's
 # title and description (case-insensitive). `weight` is how strongly a match
-# counts toward fit. `record` is what the page shows as the reason.
+# counts toward fit. `record` is what the page shows as the reason. `core = true`
+# marks the strands that define her field; a step-up is only marked as one her
+# record supports when a core strand is in the title or two are in the posting.
 
 [[evidence]]
 id = "provider-data"
@@ -30,13 +32,14 @@ record = "About five years as provider data SME at IU Health Plans, plus provide
 years = 4.8
 weight = 10
 pattern = 'provider data|provider (enrollment|maintenance|file|directory|roster|network data)|network (data|management|operations)|credentialing|\bcaqh\b|\bnpdb\b|directory (accuracy|audit|data)'
+core = true
 
 [[evidence]]
 id = "payer-ops"
 label = "Health plan operations"
 record = "Payer-side work across Commercial, Exchange, Medicare and Medicaid lines since 2015"
 years = 6.1
-weight = 8
+weight = 6
 pattern = 'health plans?\b|\bpayers?\b|managed care|claims? (resolution|operations|processing|research)|\bpends?\b|member services|lines of business'
 
 [[evidence]]
@@ -46,6 +49,7 @@ record = "Medicaid managed care for Centene, Humana and UnitedHealthcare plans i
 years = 1.7
 weight = 9
 pattern = '\bmedicaid\b|\bfssa\b|\bompp\b|hoosier (healthwise|care connect)|healthy indiana plan|\bmco\b|dual[- ]eligible|\bd-?snp\b'
+core = true
 
 [[evidence]]
 id = "ltss"
@@ -54,6 +58,7 @@ record = "Indiana PathWays for Aging: HCBS waiver records, attendant care and ho
 years = 1.3
 weight = 10
 pattern = '\bltss\b|long[- ]term services|\bhcbs\b|home and community[- ]based|\bwaiver\b|pathways|attendant care|homemaker|personal care services|aging (and|&) disability'
+core = true
 
 [[evidence]]
 id = "prior-auth"
@@ -62,6 +67,7 @@ record = "Supports a utilization management review team: intake, re-authorizatio
 years = 0.8
 weight = 7
 pattern = 'prior auth|utilization (management|review)|\bum\b|authorization (requests?|intake|processing)|re-?authorization|secondary review|medical necessity review'
+core = true
 
 [[evidence]]
 id = "notices"
@@ -70,6 +76,7 @@ record = "Drafts and processes notice-of-action and denial letters within CMS an
 years = 0.8
 weight = 7
 pattern = 'notices? of action|\bnoa\b|denial letters?|\bnabd\b|member (correspondence|letters|notices)|adverse benefit determination|correspondence'
+core = true
 
 [[evidence]]
 id = "incidents"
@@ -78,6 +85,7 @@ record = "Followed up reportable and critical incidents for an Indiana Medicaid 
 years = 0.5
 weight = 8
 pattern = 'critical incidents?|reportable incidents?|incident (reporting|management|follow[- ]up|review)|abuse,? neglect|\bane\b|exploitation|adult protective'
+core = true
 
 [[evidence]]
 id = "quality"
@@ -85,22 +93,23 @@ label = "Quality improvement and HEDIS"
 record = "Quality Improvement Coordinator; validated HEDIS data and supported directory audits at IU Health Plans"
 years = 4.9
 weight = 9
-pattern = '\bhedis\b|\bncqa\b|quality (improvement|assurance|program|measures?|audits?)|\bcahps\b|\bstars?\b ratings?|accreditation|performance improvement'
+pattern = '\bhedis\b|\bncqa\b|quality (improvement|program|measures?|audits?|management)|\bcahps\b|\bstars?\b ratings?|accreditation|performance improvement'
+core = true
 
 [[evidence]]
 id = "lean"
 label = "Lean and process improvement"
 record = "Lean Six Sigma Green/A3 Thinking (2016) and Lean Bronze (2018); led Pareto huddles and mapped workflows"
 years = 4.4
-weight = 8
-pattern = '\blean\b|six sigma|green belt|\ba3\b|process improvement|continuous improvement|root cause|pareto|kaizen|workflow (design|mapping|analysis)|process mapping'
+weight = 6
+pattern = '\blean\b|six sigma|green belt|\ba3\b|process improvement|continuous improvement|pareto|kaizen|process mapping'
 
 [[evidence]]
 id = "documentation"
 label = "SOPs and process documentation"
 record = "Wrote and maintained SOPs, Visio workflows and compliance documentation drafts"
 years = 4.4
-weight = 6
+weight = 4
 pattern = '\bsops?\b|standard operating procedures?|desk (procedures|guides)|policies and procedures|process documentation|job aids?|\bvisio\b'
 
 [[evidence]]
@@ -108,23 +117,24 @@ id = "data-quality"
 label = "Data quality and integrity"
 record = "Data-quality surveys, migration testing and audit work on provider and member data"
 years = 4.4
-weight = 8
+weight = 7
 pattern = 'data (quality|integrity|accuracy|validation|governance|stewardship|cleans?ing|reconciliation|migration)|audit(s|ing)? (data|records)|discrepanc'
+core = true
 
 [[evidence]]
 id = "training"
 label = "Training and teaching"
 record = "Cross-trained colleagues across time zones; taught healthcare and business courses for Kelly Education (2023 to 2026)"
 years = 2.7
-weight = 6
-pattern = 'train(ing|er|s) (new|staff|colleagues|team)|cross[- ]train|onboard(ing)? (new|staff)|facilitat|curriculum|instruct(or|ion)|educator'
+weight = 4
+pattern = 'train(ing|er|s) (new|staff|colleagues|team)|cross[- ]train|onboard(ing)? (new|staff)|curriculum|\binstructor\b|educator'
 
 [[evidence]]
 id = "supervision"
 label = "Supervising a team"
 record = "Assistant Manager overseeing about 20 associates: hiring, scheduling, training and performance (2019 to 2020)"
 years = 1.4
-weight = 7
+weight = 4
 pattern = 'supervis(e|ing|ory)|people (leader|management)|direct reports|lead (a|the) team|team lead|manage (a )?team|staff (supervision|scheduling)'
 
 [[evidence]]
@@ -141,7 +151,7 @@ label = "Survey research"
 record = "CATI interviewer on the CDC BRFSS (2013 and 2023) and the 2013 Adult Tobacco Study"
 years = 1.0
 weight = 5
-pattern = '\bsurveys?\b|\bcati\b|\bbrfss\b|questionnaire|data collection|interview(ing|er)'
+pattern = '\bsurvey (research|design|administration|data)\b|\bcati\b|\bbrfss\b|questionnaire|\binterviewer\b'
 
 [[evidence]]
 id = "health-literacy"
@@ -150,21 +160,23 @@ record = "First author of the HeaLSS Insight Tool on health literacy confidence 
 years = 1.0
 weight = 9
 pattern = 'health literacy|plain language|readability|reading level|teach[- ]back|member (education|materials)|patient education materials'
+core = true
 
 [[evidence]]
 id = "experience"
 label = "Patient and member experience"
 record = "The Beryl Institute member; sitting the CPXP exam in April 2027"
 years = 0.5
-weight = 7
+weight = 6
 pattern = 'patient experience|member experience|\bpx\b|customer experience|service recovery|grievances?|complaints'
+core = true
 
 [[evidence]]
 id = "compliance"
 label = "Compliance and HIPAA"
 record = "Works to CMS, state and HIPAA standards and turnaround times"
 years = 6.1
-weight = 5
+weight = 3
 pattern = '\bhipaa\b|\bcms\b (standards|requirements|regulations)|regulatory (requirements|compliance)|turnaround times?|\btat\b|compliance (standards|requirements|monitoring)'
 
 [[evidence]]
@@ -177,11 +189,11 @@ pattern = 'strategic (analysis|planning)|business case|financial analysis|cost[-
 
 [[evidence]]
 id = "systems"
-label = "Systems you already use"
-record = "ICUE, CommunityCare, GuidingCare, Portico, HealthEdge, MSOW/Apogee, Doc360, SharePoint, Access, Visio, JIRA and REDCap"
+label = "Health plan systems you already use"
+record = "ICUE, CommunityCare, GuidingCare, Portico, HealthEdge, MSOW/Apogee and Doc360"
 years = 6.1
 weight = 9
-pattern = '\bicue\b|communitycare|guidingcare|\bportico\b|healthedge|\bmsow\b|apogee|doc360|sharepoint|ms access|microsoft access|\bjira\b|redcap|\bvisio\b'
+pattern = '\bicue\b|communitycare|guidingcare|\bportico\b|healthedge|\bmsow\b|apogee|doc360|\bcaqh proview\b'
 
 # ---------------------------------------------------------------- credentials
 # Certifications and licences a posting might ask for, and where she stands.
@@ -309,3 +321,11 @@ pattern = '\bepic\b'
 [[tool_gap]]
 label = "Facets"
 pattern = '\bfacets\b'
+
+[[evidence]]
+id = "office-tools"
+label = "Office and workflow tools"
+record = "SharePoint, Access, Excel, Visio, JIRA and REDCap"
+years = 6.1
+weight = 3
+pattern = 'sharepoint|ms access|microsoft access|\bjira\b|redcap|\bvisio\b|advanced excel|excel (pivot|vlookup)'

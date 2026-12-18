@@ -355,7 +355,7 @@ class Fit(unittest.TestCase):
         ids = [s["id"] for s in j.strengths]
         self.assertEqual(ids[0], "provider-data")
         self.assertIn("quality", ids)
-        self.assertIn("systems", ids)
+        self.assertIn("office-tools", ids)
         self.assertIn("SQL preferred", j.gaps)
         self.assertTrue(any(c.startswith("CPHQ: you're sitting it") for c in j.credentials_held))
         self.assertFalse(any("years" in g for g in j.gaps))
@@ -392,6 +392,9 @@ class Fit(unittest.TestCase):
         self.assertIn("medicaid", classify("HCBS Waiver Coordinator"))
         self.assertIn("payer-ops", classify("Provider Directory Analyst", "health plan"))
         self.assertEqual(classify("Lean Engineer", "hospital"), {})
+        self.assertEqual(classify("Medicaid Systems Information Security Manager", "health plan"), {})
+        self.assertEqual(classify("Corporate MD Grievance & Appeals", "health plan"), {})
+        self.assertIn("payer-ops", classify("Grievance and Appeals Supervisor", "health plan"))
 
 
 class Partners(unittest.TestCase):
@@ -433,3 +436,18 @@ class Partners(unittest.TestCase):
         self.assertEqual(status["propublica"], "ok 1")
         self.assertEqual(data["prospects"][0]["topic"], "literacy")
         self.assertTrue(data["orgs"][0]["standing"] >= data["orgs"][-1]["standing"] or data["orgs"][-1]["lane"] == "hobby")
+
+    def test_empty_searches_do_not_sink_prospects(self):
+        from fieldwork import partners
+        from fieldwork.net import FetchError
+        cfg = {**CFG, "partners": {**CFG["partners"], "search_terms": ["nothing here", "aging"]}}
+        def fake(url, params=None, *a, **k):
+            if "search.json" in url:
+                if params["q"] == "nothing here":
+                    raise FetchError("projects.propublica.org: HTTP 404")
+                return {"organizations": [{"ein": 987654321, "name": "Westside Senior Services", "city": "Indianapolis",
+                                           "state": "IN", "ntee_code": "P81", "subseccd": 3}]}
+            return {"organization": {"revenue_amount": 800000}}
+        with mock.patch.object(partners, "get_json", fake):
+            out = partners.fetch_propublica(cfg, set())
+        self.assertEqual([p.name for p in out], ["Westside Senior Services"])

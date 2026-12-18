@@ -18,7 +18,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from .model import stable_id
-from .net import get_json
+from .net import FetchError, get_json
 from .taxonomy import INDY_METRO
 
 CONFLICT_PTS = {"none": 0, "low": 5, "medium": 15, "high": 35}
@@ -145,12 +145,20 @@ def parse_org(payload: dict) -> float | None:
 def fetch_propublica(cfg: dict, skip_eins: set[str]) -> list[Partner]:
     pc = cfg["partners"]
     found: dict[str, dict] = {}
+    errors, ok = [], 0
     for term in pc["search_terms"]:
-        payload = get_json("https://projects.propublica.org/nonprofits/api/v2/search.json",
-                           {"q": term, "state[id]": "IN"})
+        try:
+            payload = get_json("https://projects.propublica.org/nonprofits/api/v2/search.json",
+                               {"q": term, "state[id]": "IN"})
+            ok += 1
+        except FetchError as e:                      # the API answers 404 when a search has no results
+            errors.append(f"{term}: {e}")
+            continue
         for o in parse_search(payload):
             if o["ein"] not in skip_eins and o["subsection"] in (3, 4, None):
                 found.setdefault(o["ein"], o)
+    if not ok:
+        raise FetchError("every search failed (" + errors[0] + ")")
     # Look up revenue only for the most promising names, to stay polite to the API.
     ranked = sorted(found.values(), key=lambda o: -assess_nonprofit(o["name"], o["ntee"], o["city"], None)[0])
     out = []

@@ -94,14 +94,18 @@ def years_checks(text: str, profile: Profile, limit: int = 2) -> list[dict]:
 def assess(job: Job, profile: Profile) -> dict:
     title, body = job.title or "", (job.description or "")[:8000]
     text = f"{title}\n{body}"
-    strengths, ev_pts = [], 0.0
+    strengths, core_title, core_body = [], 0, 0
     for ev in profile.evidence:
         in_title = bool(ev["rx"].search(title))
         if in_title or ev["rx"].search(body):
-            pts = ev["weight"] * (1.5 if in_title else 1.0)
-            ev_pts += pts
+            # A strand named in the title is what the job is; one in the body is part of it.
+            pts = ev["weight"] * (1.5 if in_title else 0.5)
             strengths.append((pts, {"id": ev["id"], "label": ev["label"], "record": ev["record"]}))
+            if ev.get("core"):
+                core_title += in_title
+                core_body += not in_title
     strengths.sort(key=lambda s: -s[0])
+    ev_pts = sum(p for p, _ in strengths[:5])
 
     gaps, held, gap_pts, cred_pts = [], [], 0, 0
     for c in profile.credentials:
@@ -145,6 +149,7 @@ def assess(job: Job, profile: Profile) -> dict:
             if not y["preferred"]:
                 year_pts += 8 if short >= 2 else 4
     return {"strengths": [s for _, s in strengths], "evidence_pts": min(ev_pts, 30),
+            "core_ok": core_title >= 1 or core_body >= 2,
             "credentials_held": held, "cred_pts": min(cred_pts, 6), "gaps": gaps,
             "gap_pts": min(gap_pts, 16) + min(tool_pts, 6) + min(year_pts, 10),
             "years": years, "degree_note": degree_note}
@@ -186,6 +191,6 @@ def score(job: Job, cfg: dict, profile: Profile) -> None:
     job.gaps = a["gaps"][:5]
     job.credentials_held = a["credentials_held"]
     job.degree_note = a["degree_note"]
-    if job.seniority in profile.step_up_levels and a["evidence_pts"] >= 18 and not job.requires_license \
-            and a["gap_pts"] < 8:
+    if job.seniority in profile.step_up_levels and a["core_ok"] and a["evidence_pts"] >= 15 \
+            and not job.requires_license and a["gap_pts"] < 8:
         job.flags.append("qualified-step-up")
