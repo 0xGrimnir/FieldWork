@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-17T16:58:34+00:00",
- "total": 201,
+ "generated_at": "2026-12-18T16:32:05+00:00",
+ "total": 197,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 35,
+   "count": 31,
    "work_mode": {
-    "remote": 35
+    "remote": 31
    },
    "near_home": 0,
-   "permanent": 31,
+   "permanent": 27,
    "step_up": 8,
-   "salary_disclosed": 23,
-   "salary_median": 82000,
+   "salary_disclosed": 20,
+   "salary_median": 83500,
    "top_employers": [
     [
      "Molina Healthcare",
      5
     ],
     [
-     "Humana",
-     3
+     "General Dynamics Information Technology",
+     2
     ],
     [
-     "Peraton",
+     "Humana",
      2
     ],
     [
@@ -31,35 +31,35 @@
      1
     ],
     [
-     "Arcadia",
+     "RxDiet",
      1
     ],
     [
-     "EnableComp",
+     "Datavant",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 110,
+   "count": 104,
    "work_mode": {
-    "remote": 102,
-    "hybrid": 8
+    "remote": 92,
+    "hybrid": 12
    },
    "near_home": 0,
-   "permanent": 85,
-   "step_up": 39,
-   "salary_disclosed": 82,
-   "salary_median": 115262,
+   "permanent": 74,
+   "step_up": 35,
+   "salary_disclosed": 79,
+   "salary_median": 120000,
    "top_employers": [
     [
      "Oscar Health",
-     15
+     19
     ],
     [
      "Molina Healthcare",
-     6
+     7
     ],
     [
      "SCAN",
@@ -67,7 +67,7 @@
     ],
     [
      "Humana",
-     5
+     3
     ],
     [
      "Lyra Health",
@@ -81,23 +81,23 @@
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 31,
+   "count": 32,
    "work_mode": {
-    "remote": 28,
+    "remote": 29,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 23,
-   "step_up": 8,
-   "salary_disclosed": 21,
-   "salary_median": 90000,
+   "permanent": 22,
+   "step_up": 11,
+   "salary_disclosed": 23,
+   "salary_median": 93600,
    "top_employers": [
     [
      "Humana",
-     4
+     3
     ],
     [
-     "CorroHealth",
+     "CommonSpirit Health",
      3
     ],
     [
@@ -105,31 +105,31 @@
      3
     ],
     [
+     "CorroHealth",
+     2
+    ],
+    [
+     "General Dynamics Information Technology",
+     1
+    ],
+    [
      "Maven Clinic",
-     1
-    ],
-    [
-     "EnableComp",
-     1
-    ],
-    [
-     "Precision Medicine Group",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 40,
+   "count": 36,
    "work_mode": {
-    "remote": 37,
+    "remote": 33,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 34,
-   "step_up": 14,
-   "salary_disclosed": 26,
-   "salary_median": 132020,
+   "permanent": 30,
+   "step_up": 12,
+   "salary_disclosed": 22,
+   "salary_median": 139376,
    "top_employers": [
     [
      "Bask Health",
@@ -159,15 +159,15 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 35,
+   "count": 39,
    "work_mode": {
-    "remote": 35
+    "remote": 39
    },
    "near_home": 0,
-   "permanent": 31,
-   "step_up": 23,
-   "salary_disclosed": 31,
-   "salary_median": 180000,
+   "permanent": 33,
+   "step_up": 24,
+   "salary_disclosed": 35,
+   "salary_median": 166100,
    "top_employers": [
     [
      "Lifelancer",
@@ -175,7 +175,7 @@
     ],
     [
      "Johns Hopkins University",
-     3
+     4
     ],
     [
      "N-Power Medicine",
@@ -197,9 +197,9 @@
   },
   "anthropology": {
    "label": "Anthropology",
-   "count": 8,
+   "count": 9,
    "work_mode": {
-    "remote": 8
+    "remote": 9
    },
    "near_home": 0,
    "permanent": 4,
@@ -220,30 +220,30 @@
      1
     ],
     [
+     "Sevita",
+     1
+    ],
+    [
      "American Institutes for Research",
      1
     ],
     [
-     "St. Charles Health System",
-     1
-    ],
-    [
-     "Invisible Technologies",
+     "Synectics for Management Decisions Inc",
      1
     ]
    ]
   },
   "sociology": {
    "label": "Sociology & social research",
-   "count": 7,
+   "count": 8,
    "work_mode": {
-    "remote": 7
+    "remote": 8
    },
    "near_home": 0,
    "permanent": 2,
    "step_up": 4,
-   "salary_disclosed": 2,
-   "salary_median": 176425,
+   "salary_disclosed": 3,
+   "salary_median": 150000,
    "top_employers": [
     [
      "American Institutes for Research",
@@ -258,6 +258,10 @@
      1
     ],
     [
+     "Synectics for Management Decisions Inc",
+     1
+    ],
+    [
      "Gwinnett Technical College",
      1
     ],
@@ -269,20 +273,20 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 43,
+   "count": 39,
    "work_mode": {
-    "remote": 40,
-    "hybrid": 3
+    "remote": 35,
+    "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 39,
-   "step_up": 34,
-   "salary_disclosed": 31,
-   "salary_median": 143000,
+   "permanent": 33,
+   "step_up": 31,
+   "salary_disclosed": 29,
+   "salary_median": 142667,
    "top_employers": [
     [
      "Oscar Health",
-     4
+     5
     ],
     [
      "SCAN",
@@ -293,15 +297,15 @@
      2
     ],
     [
-     "Lifelancer",
-     2
-    ],
-    [
      "Maven Clinic",
      1
     ],
     [
-     "Aurora Healthcare",
+     "RxDiet",
+     1
+    ],
+    [
+     "Centene Corporation",
      1
     ]
    ]
@@ -313,17 +317,13 @@
     "remote": 7
    },
    "near_home": 0,
-   "permanent": 6,
+   "permanent": 5,
    "step_up": 0,
-   "salary_disclosed": 3,
-   "salary_median": 198700,
+   "salary_disclosed": 4,
+   "salary_median": 176850,
    "top_employers": [
     [
      "AlphaHire",
-     1
-    ],
-    [
-     "Machinify",
      1
     ],
     [
@@ -341,14 +341,18 @@
     [
      "Astrana Health",
      1
+    ],
+    [
+     "Lifelancer",
+     1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 171,
-  "jobicy": 10,
-  "greenhouse": 18,
+  "himalayas": 164,
+  "jobicy": 8,
+  "greenhouse": 23,
   "remoteok": 2
  },
  "codebook": [
