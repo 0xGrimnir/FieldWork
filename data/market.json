@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T20:28:54+00:00",
- "total": 189,
+ "generated_at": "2026-12-18T20:53:59+00:00",
+ "total": 188,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
@@ -27,15 +27,15 @@
      1
     ],
     [
-     "General Dynamics Information Technology",
-     1
-    ],
-    [
      "Long Tail Health Solutions, Inc.",
      1
     ],
     [
      "CommonSpirit Health",
+     1
+    ],
+    [
+     "Minnesota Autism Center",
      1
     ]
    ]
@@ -81,16 +81,16 @@
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 32,
+   "count": 31,
    "work_mode": {
-    "remote": 29,
+    "remote": 28,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 21,
    "step_up": 10,
-   "salary_disclosed": 23,
-   "salary_median": 90000,
+   "salary_disclosed": 22,
+   "salary_median": 91322,
    "top_employers": [
     [
      "CommonSpirit Health",
@@ -159,15 +159,15 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 37,
+   "count": 36,
    "work_mode": {
-    "remote": 37
+    "remote": 36
    },
    "near_home": 0,
    "permanent": 31,
    "step_up": 22,
-   "salary_disclosed": 33,
-   "salary_median": 157227,
+   "salary_disclosed": 32,
+   "salary_median": 161664,
    "top_employers": [
     [
      "Lifelancer",
@@ -182,15 +182,15 @@
      2
     ],
     [
-     "Precision Medicine Group",
-     1
-    ],
-    [
-     "Candel Therapeutics",
-     1
-    ],
-    [
      "Abbott",
+     1
+    ],
+    [
+     "Yale University",
+     1
+    ],
+    [
+     "Precision Medicine Group",
      1
     ]
    ]
@@ -221,15 +221,15 @@
      2
     ],
     [
+     "Pathways 2 Solutions, Inc.",
+     1
+    ],
+    [
      "Maven Clinic",
      1
     ],
     [
      "Madaket Health",
-     1
-    ],
-    [
-     "Pathways 2 Solutions, Inc.",
      1
     ]
    ]
@@ -274,7 +274,7 @@
   }
  },
  "sources": {
-  "himalayas": 150,
+  "himalayas": 149,
   "greenhouse": 29,
   "jobicy": 8,
   "remoteok": 2
