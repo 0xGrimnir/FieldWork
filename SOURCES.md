@@ -26,6 +26,17 @@ back to every source, and never resubmits listings to other job boards or search
 | LinkedIn, Glassdoor, ZipRecruiter, Monster | No public job-search API; their terms prohibit scraping |
 | AAA Anthropology Careers & Employment, AHIMA Career Assist, ASA Job Bank | No public feed confirmed. AHIMA is linked from the Sources tab; AAA and ASA are linked from the Research tab, since anthropology and sociology roles are kept off the job board |
 
+## Press (Press tab)
+
+| Source | Access | What it adds |
+|---|---|---|
+| Mastodon public hashtag timelines (journa.host, mastodon.social, newsie.social, med-mastodon.com) | Public API, no key | #journorequest, #sourcerequest and #prrequest posts from the last seven days, kept when they are on her topics or on medical anthropology |
+| [FederalRegister.gov API](https://www.federalregister.gov/developers/documentation/api/v1) | Public, no key | Open comment periods from HHS agencies on Medicaid, managed care, prior authorization, consent, human subjects and health literacy |
+| `press.toml` | Hand-checked | Boards, review panels, bylines, speaking calls and source networks; each entry carries the date it was checked |
+
+Bluesky is not used. Its search API needs a signed-in account, and no credentials are
+stored for this project.
+
 ## Research opportunities (Research tab)
 
 | Source | Access | What it adds |

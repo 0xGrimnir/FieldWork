@@ -138,6 +138,11 @@ class ConfigWiring(unittest.TestCase):
             for name in ("grantsgov", "zooniverse"):
                 with self.subTest(opportunity_source=name):
                     self.assertIsInstance(opps.SOURCES[name](CFG), list)
+        from fieldwork import press
+        with mock.patch.object(press, "get_json", lambda *a, **k: {"results": []} if "federalregister" in a[0] else []):
+            for name in press.SOURCES:
+                with self.subTest(press_source=name):
+                    self.assertIsInstance(press.SOURCES[name](CFG), list)
         self.assertTrue(CFG["search"]["terms"])
         self.assertTrue(CFG.get("employers"))
         self.assertTrue(any("himalayas" in u for u in calls))
@@ -163,6 +168,7 @@ class Pipeline(unittest.TestCase):
         }
         cfg = {**CFG, "sources": {"enabled": ["usajobs", "adzuna", "himalayas"]}, "employers": []}
         cfg.pop("opportunities", None)
+        cfg.pop("press", None)
         with tempfile.TemporaryDirectory() as d, mock.patch.dict(
                 pipeline.SOURCES, {k.replace("fetch_", ""): (lambda c, v=v: list(v)) for k, v in payloads.items()}):
             info = pipeline.run(cfg, Path(d))
@@ -266,3 +272,61 @@ class Opportunities(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Press(unittest.TestCase):
+    TODAY = "2026-12-18"
+
+    def status(self, text, posted="2026-12-17T15:00:00Z", acct="reporter"):
+        return {"content": f"<p>{text}</p>", "created_at": posted, "url": f"https://journa.host/@{acct}/1",
+                "account": {"display_name": "A Reporter", "acct": acct}}
+
+    def test_requests_sorted_into_lanes(self):
+        from fieldwork.press import parse_mastodon
+        rows = [self.status("#journorequest Looking for experts on Medicaid work requirements and coverage loss. Deadline Dec 20."),
+                self.status("#journorequest Seeking an anthropologist on folk medicine and traditional healers", acct="b"),
+                self.status("#journorequest Need sources on crypto wallets", acct="c"),
+                self.status("#journorequest Guest post with dofollow backlinks about health insurance", acct="d"),
+                self.status("#journorequest Medicaid sources", posted="2026-11-01T00:00:00Z", acct="e")]
+        got = parse_mastodon(rows, "journa.host", self.TODAY)
+        self.assertEqual([o.lane for o in got], ["primary", "hobby"])
+        self.assertEqual(got[0].deadline, "2026-12-20")
+
+    def test_media_coverage_is_not_health_coverage(self):
+        from fieldwork.press import lane_for
+        self.assertIsNone(lane_for("Looking for sources for coverage of a new phone launch"))
+        self.assertEqual(lane_for("Families losing Medicaid coverage"), "primary")
+
+    def test_employer_flag_marks_but_keeps(self):
+        from fieldwork.press import PressItem, screen
+        o = screen(PressItem(kind="press", title="Experts on UnitedHealthcare prior authorization denials", host="x",
+                             url="u", source="mastodon", deadline="2026-12-22"), self.TODAY)
+        self.assertIsNotNone(o)
+        self.assertIn("employer-check", o.flags)
+        self.assertIn("closing-soon", o.flags)
+        self.assertIsNone(screen(PressItem(kind="byline", title="Old call", host="x", url="u2", source="curated",
+                                           deadline="2026-12-01"), self.TODAY))
+
+    def test_federal_register_keeps_hhs_topics_only(self):
+        from fieldwork.press import parse_federal_register
+        hhs = [{"name": "Centers for Medicare & Medicaid Services"}]
+        payload = {"results": [
+            {"title": "Medicaid Program; Managed Care Access", "abstract": "", "comments_close_on": "2027-01-30",
+             "html_url": "https://fr/a", "agencies": hhs, "type": "Proposed Rule", "regulations_dot_gov_url": "x"},
+            {"title": "Agency Information Collection Activities: Medicaid", "abstract": "", "comments_close_on": "2027-01-30",
+             "html_url": "https://fr/b", "agencies": hhs, "type": "Notice"},
+            {"title": "Informed consent for crop insurance", "abstract": "", "comments_close_on": "2027-01-30",
+             "html_url": "https://fr/c", "agencies": [{"name": "Agriculture Department"}], "type": "Notice"},
+            {"title": "Medicaid Program; Eligibility", "abstract": "", "comments_close_on": "2026-12-01",
+             "html_url": "https://fr/d", "agencies": hhs, "type": "Final Rule"}]}
+        got = parse_federal_register(payload, self.TODAY)
+        self.assertEqual([o.url for o in got], ["https://fr/a"])
+        self.assertIn("Regulations.gov", got[0].action)
+
+    def test_curated_list_loads_cleanly(self):
+        from fieldwork.press import KINDS, load_curated
+        items, problems = load_curated(Path(__file__).resolve().parent.parent / "press.toml")
+        self.assertEqual(problems, [])
+        self.assertTrue(items)
+        self.assertTrue(all(o.kind in KINDS and o.checked and o.url.startswith("https://") for o in items))
+        self.assertTrue(any(o.lane == "hobby" for o in items))

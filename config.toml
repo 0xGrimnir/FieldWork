@@ -56,3 +56,16 @@ curated_file = "opportunities.toml"
 # Grants.gov keyword searches, limited to opportunities individuals may apply for.
 grant_terms = ["anthropology", "ethnography", "oral history", "health literacy", "informed consent",
                "medical humanities", "qualitative research", "public scholar", "humanities research"]
+
+[press]
+# Press tab (see fieldwork/press.py): journalist requests, public comment, boards,
+# bylines, speaking and source networks. Bluesky is not used: its search needs a
+# login, and no credentials are stored for this project.
+enabled = ["mastodon", "federalregister"]
+curated_file = "press.toml"
+mastodon_instances = ["journa.host", "mastodon.social", "newsie.social", "med-mastodon.com"]
+hashtags = ["journorequest", "journorequests", "sourcerequest", "prrequest"]
+# Federal Register searches for open comment periods; results are kept only from
+# HHS agencies and only when the notice is on her topics.
+comment_terms = ["Medicaid", "managed care", "prior authorization", "informed consent", "human subjects",
+                 "health literacy", "Children's Health Insurance Program", "patient experience"]

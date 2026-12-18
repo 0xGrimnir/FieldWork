@@ -18,7 +18,7 @@ from pathlib import Path
 from .model import (Job, annualize, infer_seniority, infer_work_mode, norm_key, parse_salary,
                     stable_id)
 from .net import FetchError
-from . import opportunities
+from . import opportunities, press
 from .sources import apis, ats
 from .taxonomy import (INDY_METRO, LANE_BY_ID, PROFILE_TERMS, REQUIRES_LICENSE, STAFFING_FIRMS,
                        STAFFING_PHRASES, classify, codebook)
@@ -253,6 +253,13 @@ def run(cfg: dict, out: Path, only: set[str] | None = None) -> dict:
         (out / "opportunities.json").write_text(json.dumps([o.to_dict() for o in items], indent=1))
         oseen_path.write_text(json.dumps(oseen))
         run_info["opportunities"] = {"kept": len(items), "sources": ostatus}
+    if "press" in cfg and (not only or "press" in only):
+        pseen_path = out / "press_seen.json"
+        pseen = json.loads(pseen_path.read_text()) if pseen_path.exists() else {}
+        pitems, pstatus = press.collect(cfg, ROOT, pseen)
+        (out / "press.json").write_text(json.dumps([o.to_dict() for o in pitems], indent=1))
+        pseen_path.write_text(json.dumps(pseen))
+        run_info["press"] = {"kept": len(pitems), "sources": pstatus}
     (out / "run.json").write_text(json.dumps(run_info, indent=1))
     return run_info
 

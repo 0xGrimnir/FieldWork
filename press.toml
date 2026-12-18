@@ -1,0 +1,324 @@
+# Press tab: hand-checked ways to go on the record. Each entry carries the date it
+# was checked; recheck dates and terms before relying on them. Entries with a past
+# `deadline` or `ends` drop off the site automatically.
+#
+# kind: press | comment | board | byline | stage | network
+# lane: primary (her field) | hobby (medical anthropology, shown as a secondary section)
+#
+# Anything that touches her employer or payer practice is flagged "check employer
+# policy" on the page automatically; nothing is hidden for it.
+
+# ---------------------------------------------------------------- source networks
+
+[[item]]
+kind = "network"
+title = "Qwoted: verified journalists, expert requests"
+host = "Qwoted"
+url = "https://www.qwoted.com"
+location = "Online"
+mode = "remote"
+cost = "Free tier with a monthly pitch limit"
+deadline_note = "Rolling requests"
+summary = "A widely used source-request platform. Journalists are verified before they can post, and health and health-policy reporters use it alongside the tech press."
+action = "Create an expert profile listing Medicaid and payer operations, health literacy, informed consent and research ethics."
+checked = "2026-12-10"
+
+[[item]]
+kind = "network"
+title = "HARO (Help a Reporter Out), relaunched"
+host = "Featured"
+url = "https://www.helpareporter.com"
+location = "Email"
+mode = "remote"
+cost = "Free"
+deadline_note = "Daily email digests"
+summary = "The original source-request newsletter, now run by Featured. Free for sources; replies go by email."
+action = "Sign up as a source, filter to Health and Business, and answer within hours of a query landing."
+checked = "2026-12-10"
+
+[[item]]
+kind = "network"
+title = "Featured: expert answers placed in publications"
+host = "Featured"
+url = "https://featured.com"
+location = "Online"
+mode = "remote"
+cost = "Free tier; paid plans for volume"
+deadline_note = "Rolling questions"
+summary = "Experts answer published questions, and editors pick answers for articles on partner sites."
+action = "Build a profile and answer a couple of health-literacy or health-coverage questions a week."
+checked = "2026-12-10"
+
+[[item]]
+kind = "network"
+title = "SourceBottle"
+host = "SourceBottle"
+url = "https://www.sourcebottle.com"
+location = "Online"
+mode = "remote"
+cost = "Free for sources"
+deadline_note = "Rolling call-outs"
+summary = "Journalist and blogger call-outs. Lower volume than Qwoted, and less crowded."
+action = "Subscribe to the US Health and Business call-outs."
+checked = "2026-12-10"
+
+# ---------------------------------------------------------------- boards, panels, reviewer seats
+
+[[item]]
+kind = "board"
+title = "Indiana Medicaid Advisory Committee (MAC)"
+host = "Indiana FSSA, Office of Medicaid Policy and Planning"
+url = "https://secure.in.gov/fssa/ompp/advisory-committees/medicaid-advisory-committee"
+location = "Indianapolis, IN, and online"
+mode = "hybrid"
+deadline_note = "Appointed seats; applications were last taken in June 2025"
+summary = "The statutory body (IC 12-15-33) that gives the public a venue for input to the state Medicaid agency. Ten seats are filled by application, separate from the legislative and beneficiary seats. Meetings are open to the public, in person and online. A seat sits close to managed care, so your employer's conflict rules matter here."
+action = "Email MAC@fssa.in.gov to ask when application seats next open, and attend a public meeting in the meantime."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "Indiana Medicaid Beneficiary Advisory Council (BAC)"
+host = "Indiana FSSA, Office of Medicaid Policy and Planning"
+url = "https://secure.in.gov/fssa/ompp/advisory-committees/beneficiary-advisory-council"
+location = "Indiana"
+eligibility = "Only for Hoosiers with current or recent Medicaid lived experience, as members or caregivers"
+deadline_note = "Seats open by application when the state calls for them"
+summary = "Created under the 2024 federal access rule and SEA 486-2025. BAC members also hold seats on the Medicaid Advisory Committee. Listed for completeness; it fits only if you have the lived experience it asks for."
+action = "Check eligibility first; if it fits, watch the BAC page for the next application window."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "CMS technical expert panels (TEPs): open nominations"
+host = "Centers for Medicare & Medicaid Services, Measures Management System"
+url = "https://mmshub.cms.gov/get-involved/technical-expert-panel/current"
+location = "Online"
+mode = "remote"
+deadline_note = "Each panel has its own two-to-four-week window; self-nominations are accepted"
+summary = "CMS measure developers recruit panels to review quality measures. Recent calls have included a Medicaid total cost of care measure and quality ratings for exchange health plans, both close to your payer and quality work. Panel membership is listed publicly in CMS reports."
+action = "Check the page monthly and self-nominate for any panel on Medicaid, health-plan quality or patient experience."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "Partnership for Quality Measurement (PQM) committees"
+host = "Battelle, the CMS consensus-based entity"
+url = "https://p4qm.org/get-involved"
+location = "Online"
+mode = "remote"
+deadline_note = "Nominations have opened each spring (May in 2025 and 2026)"
+summary = "Committees that endorse quality measures and review measures CMS is considering. Members are picked partly for lived experience and partly for expertise, and self-nominations are accepted."
+action = "Set a reminder for April 2027 and prepare a short nomination statement on quality improvement and member experience."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "Indiana University IRBs: unaffiliated community member"
+host = "IU Human Research Protection Program"
+url = "https://research.iu.edu/policies/human-subjects-irb/irb-membership.html"
+location = "Indianapolis, IN"
+mode = "hybrid"
+eligibility = "Must not be affiliated with IU, directly or through immediate family; alumni status alone usually does not count, but confirm"
+deadline_note = "Rolling; IRBs recruit unaffiliated members continually"
+summary = "Federal rules require every IRB to seat at least one member who is not affiliated with the institution. IU's Indianapolis IRB-01 reviews social and behavioral research, which is your informed-consent ground. The seat is volunteer and goes on a CV as IRB service."
+action = "Email irb@iu.edu offering to serve as an unaffiliated member, with your CITI certification and the consent research you worked on."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "IU Health Patient & Family Advisory Councils"
+host = "Indiana University Health"
+url = "https://iuhealth.org/about-our-system/volunteering"
+location = "Indiana, by email"
+mode = "remote"
+eligibility = "Former patients and their family members or friends"
+deadline_note = "Rolling"
+summary = "Councils run by email: two or three short surveys a month that feed patient-experience planning. A light first step toward a named council role."
+action = "Email insiders@iuhealth.org to join."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "Eskenazi Health Patient and Family Advisory Council"
+host = "Eskenazi Health"
+url = "https://www.eskenazihealth.edu/news/patients-needed-for-eskenazi-health-patient-and-family-advisory-council"
+location = "Indianapolis, IN"
+mode = "in person"
+eligibility = "Eskenazi patients and their families"
+deadline_note = "Recruitment notice is undated; confirm the council is taking members"
+summary = "Pairs patients and families with Eskenazi staff to advise on care and experience."
+action = "Call 317.880.4784 or email public.affairs@eskenazihealth.edu to ask about current openings."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "PCORI merit reviewer (stakeholder reviewer)"
+host = "Patient-Centered Outcomes Research Institute"
+url = "https://www.pcori.org/"
+location = "Online"
+mode = "remote"
+deadline_note = "Recruits reviewers through the year; PCORI last put out a reviewer call in April 2026"
+summary = "PCORI funding panels mix scientists, patients and other stakeholders, and stakeholder reviewers score applications on patient-centeredness and engagement. Training is provided."
+action = "Apply on pcori.org as a stakeholder reviewer, citing payer operations and research-ethics experience."
+checked = "2026-12-18"
+
+[[item]]
+kind = "board"
+title = "Patient Experience Journal: call for reviewers"
+host = "The Beryl Institute"
+url = "https://pxjournal.org/journal/about.html"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "An open-access, peer-reviewed, multidisciplinary journal on patient experience. Reviewing is a named service line and a way into the editorial side."
+action = "Volunteer through the journal's Call for Reviewers page."
+checked = "2026-12-18"
+
+# ---------------------------------------------------------------- public testimony
+
+[[item]]
+kind = "comment"
+title = "Indiana General Assembly: committee testimony, 2027 session"
+host = "Indiana General Assembly"
+url = "https://iga.in.gov/"
+location = "Indianapolis, IN, Statehouse"
+mode = "in person"
+ends = "2027-04-29"
+deadline_note = "During the 2027 session, which must end by 29 April; each hearing has its own date"
+summary = "Committee hearings take testimony from the public, and testimony on Medicaid, health coverage and health literacy bills goes into the public record."
+action = "Follow the House Public Health and Senate Health and Provider Services committee calendars, and sign up to testify on bills in your field."
+checked = "2026-12-18"
+
+# ---------------------------------------------------------------- bylines and op-eds
+
+[[item]]
+kind = "byline"
+title = "STAT First Opinion"
+host = "STAT"
+url = "https://www.statnews.com/first-opinion-submission/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling submissions"
+summary = "STAT's opinion and first-person essay section on health care and the life sciences. It wants 900 to 1,000 words, a first-person angle early, and full disclosure of ties and of any AI use beyond routine tools."
+action = "Draft a first-person essay from inside payer operations, on health literacy or consent, and disclose employer ties as STAT requires."
+checked = "2026-12-18"
+
+[[item]]
+kind = "byline"
+title = "Health Affairs Forefront"
+host = "Health Affairs"
+url = "https://www.healthaffairs.org/help-for-authors/forefront"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling, plus featured-topic calls"
+summary = "Health policy commentary and analysis. It is not peer reviewed, but it is indexed in Google Scholar and has been cited in congressional testimony. Featured-topic calls ask for about 2,000 words or fewer, and submissions go through Submittable."
+action = "Pitch a policy piece on Medicaid member communications and health literacy, with the policy implication up front."
+checked = "2026-12-18"
+
+[[item]]
+kind = "byline"
+title = "The Conversation US: pitch an article"
+host = "The Conversation"
+url = "https://theconversation.com/us/pitches"
+location = "Online"
+mode = "remote"
+eligibility = "Scholars affiliated with a college, university or research institution; PhD students may write on their research topic. Confirm that a DBA candidacy qualifies"
+deadline_note = "Rolling pitches"
+summary = "Academic authors write explainers that run under a Creative Commons licence and are republished widely, including through the AP wire."
+action = "Ask the editors whether your IWU DBA candidacy qualifies, then pitch an explainer on the literacy-confidence gap in health information."
+checked = "2026-12-18"
+
+[[item]]
+kind = "byline"
+title = "PRIM&R Ampersand blog"
+host = "Public Responsibility in Medicine and Research"
+url = "https://primr.org/support-us/getinvolved/"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "The research-ethics community's blog. Posts run 400 to 1,000 words in a casual style, about practitioners' work or practical tips."
+action = "Submit a post on consent comprehension, drawing on your adolescent-consent research."
+checked = "2026-12-18"
+
+# ---------------------------------------------------------------- speaking
+
+[[item]]
+kind = "stage"
+title = "ELEVATE PX 2027: call for submissions"
+host = "The Beryl Institute"
+url = "https://web.cvent.com/event/CD372C52-BFB3-4EF4-BFEB-EC225374C02F"
+location = "Baltimore, MD"
+mode = "in person"
+starts = "2027-04-14"
+ends = "2027-04-16"
+deadline_note = "Call for submissions open; closing date on the event page"
+summary = "The Beryl Institute's global patient experience conference. Clinicians, researchers and patient and family advisors submit presentations and posters."
+action = "Check the closing date and submit a session or poster on member experience from the payer side."
+checked = "2026-12-18"
+
+[[item]]
+kind = "stage"
+title = "PRIM&R Annual Conference: call for session proposals"
+host = "Public Responsibility in Medicine and Research"
+url = "https://primr.org/support-us/getinvolved/"
+location = "United States, in person and online"
+mode = "hybrid"
+deadline_note = "Session-proposal call opens ahead of each fall conference; volunteer poster reviewers are recruited too"
+summary = "The main conference for IRB and research-ethics professionals. Session proposals and poster review are both ways onto the program."
+action = "Propose a session on consent comprehension and health literacy, or volunteer for the poster review committee."
+checked = "2026-12-18"
+
+[[item]]
+kind = "stage"
+title = "Health Literacy Annual Research Conference (HARC)"
+host = "Tufts Medicine, Center for Health Literacy Research and Practice"
+url = "https://www.tuftsmedicine.org/research-clinical-trials/research-institutes-research-specialty/center-health-literacy-research-and-practice/conferences"
+location = "Online"
+mode = "remote"
+deadline_note = "Held virtually each October; the abstract call has opened in summer in past years"
+summary = "The research meeting of the health-literacy field. Abstracts are picked for oral or poster presentation, with panels and special interest groups as other formats."
+action = "Watch for the 2027 call and plan an abstract from the HINTS and PIAAC literacy-confidence work."
+checked = "2026-12-18"
+
+# ---------------------------------------------------------------- medical anthropology (secondary)
+
+[[item]]
+kind = "byline"
+lane = "hobby"
+title = "Anthropology News: calls for pitches"
+host = "American Anthropological Association"
+url = "https://www.anthropology-news.org/submission-guidelines"
+location = "Online"
+mode = "remote"
+eligibility = "AAA members; pitches only through calls and section editors"
+deadline_note = "Issue-themed calls through the year"
+summary = "The AAA's member magazine. Pieces get a DOI and stay open on the website. It takes no unsolicited pitches, so the route in is an issue call or the Society for Medical Anthropology's section editors."
+action = "Watch issue calls and contact the Society for Medical Anthropology's contributing editor with a short pitch."
+checked = "2026-12-18"
+
+[[item]]
+kind = "byline"
+lane = "hobby"
+title = "Somatosphere: essays and series"
+host = "Somatosphere"
+url = "https://somatosphere.net/"
+location = "Online"
+mode = "remote"
+deadline_note = "Series calls posted on the site and on medical-anthropology lists"
+summary = "A collaborative site covering medical anthropology, medical sociology, the history of medicine and science and technology studies. Contributions mostly come through themed series."
+action = "Watch for series calls on consent, care and health systems."
+checked = "2026-12-18"
+
+[[item]]
+kind = "byline"
+lane = "hobby"
+title = "Anthropology & Medicine: commentaries"
+host = "Taylor & Francis"
+url = "https://www.tandfonline.com/journals/canm20"
+location = "Online"
+mode = "remote"
+deadline_note = "Rolling"
+summary = "A peer-reviewed medical anthropology journal that takes commentaries: position statements or responses that need not rest on original fieldwork."
+action = "Write a commentary on informed consent as a cultural practice, from your consent research."
+checked = "2026-12-18"

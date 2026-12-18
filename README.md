@@ -28,6 +28,12 @@ asks for. See [SOURCES.md](SOURCES.md).
 7. **Write** `data/jobs.json`, `data/market.json` (per-lane volume, work-mode mix, pay
    medians, top employers), `data/history.jsonl` (one line a day) and `data/run.json`
    (what each source returned or why it was skipped).
+8. **Press** (`fieldwork/press.py`): collect ways to go on the record into `data/press.json`.
+   Journalist requests come from public #journorequest timelines on Mastodon, open comment
+   periods from the Federal Register (HHS agencies only), and boards, bylines, speaking
+   calls and source networks from the hand-checked `press.toml`. Each item is either in
+   her field or in the secondary medical-anthropology lane. Anything that touches her
+   employer or payer practice is flagged for an employer-policy check, never hidden.
 
 ## Run it
 
@@ -64,7 +70,10 @@ SmartRecruiters and Workable boards are supported.
 `site/index.html` is the Codebook: the seven lanes as a qualitative codebook on the left,
 coded listings on the right, case attributes (work mode, near home, permanent only,
 step up, staffing firms, pay floor, listing age) as filters, a code-by-attribute matrix,
-and memos (status and notes per listing, kept in the browser, exportable as JSON).
+and memos (status and notes per listing, kept in the browser, exportable as JSON). The
+Press tab lists the on-the-record opportunities by kind, with medical anthropology in a
+separate section below, and the Research tab covers field schools, grants and calls for
+papers.
 
 `python site/build.py data _site` bakes the day's data into one page with self-hosted
 fonts (SIL Open Font License, see `site/fonts/`). Before the first live run,
