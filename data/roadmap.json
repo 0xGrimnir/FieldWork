@@ -993,8 +993,8 @@
    "effort": "reframe",
    "time": "Today",
    "steps": "Describe resolving data-driven claims issues and maintaining reimbursement data at IU Health Plans. Provider data is upstream of most claims errors, which is worth saying.",
-   "jobs": 39,
-   "step_up": 25,
+   "jobs": 38,
+   "step_up": 24,
    "unlocks": 0,
    "unlocks_step_up": 0,
    "value": 0.0,
@@ -1061,19 +1061,15 @@
  "framing": [
   {
    "label": "Project and program management",
-   "jobs": 34
+   "jobs": 35
   },
   {
    "label": "Claims",
-   "jobs": 24
+   "jobs": 23
   },
   {
    "label": "Consulting or client-facing work",
    "jobs": 14
-  },
-  {
-   "label": "4+ years of university degree",
-   "jobs": 9
   },
   {
    "label": "Medicare and Medicare Advantage",
@@ -1089,6 +1085,10 @@
   },
   {
    "label": "2+ years of supervising or leading staff",
+   "jobs": 5
+  },
+  {
+   "label": "Epic or another EHR",
    "jobs": 5
   }
  ],

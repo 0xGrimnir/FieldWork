@@ -69,7 +69,7 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 10,
+   "required_met": 11,
    "required_total": 13,
    "have": [
     {
@@ -97,6 +97,14 @@
      "unit": "2 years with BS/BA or 6 years with a HS degree/equivalent"
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "2 years with BS/BA or 6 years with a HS degree/equivalent",
+     "label": "2+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "soft",
      "status": "have",
      "required": true,
@@ -113,12 +121,6 @@
      "status": "have",
      "required": true,
      "unit": "Proficiency with Microsoft Office Suite, including Excel, Word, PowerPoint, Outlook, and SharePoint."
-    },
-    {
-     "skill": "excel",
-     "status": "have",
-     "required": true,
-     "unit": "Proficiency with Microsoft Office Suite, including Excel, Word, PowerPoint, Outlook, and SharePoint."
     }
    ],
    "gaps": [
@@ -128,15 +130,6 @@
      "required": true,
      "unit": "Strong written and verbal communication skills, including the ability to prepare reports, meeting minutes, correspondence, and presentations.",
      "effort": "quick"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "2 years with BS/BA or 6 years with a HS degree/equivalent",
-     "label": "2+ years of with",
-     "evidence": "The roadmap can't match \u201cwith\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "projects",
@@ -253,7 +246,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -515,7 +508,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -680,13 +673,6 @@
      "required": false,
      "unit": "Certification, Certification in Case Management, Healthcare degree",
      "effort": "blocker"
-    },
-    {
-     "skill": "data-analysis",
-     "status": "partial",
-     "required": false,
-     "unit": "For more information, please visit GSK 's Transparency Reporting For the Record site.",
-     "effort": "quick"
     }
    ],
    "moves": [
@@ -710,13 +696,6 @@
       "Salesforce"
      ],
      "required": true
-    },
-    {
-     "id": "analysis-proof",
-     "covers": [
-      "Data analysis and reporting"
-     ],
-     "required": false
     }
    ],
    "position": {
@@ -724,8 +703,8 @@
     "level": "lead",
     "proofs": [
      8,
-     1,
-     6
+     6,
+     1
     ],
     "stories": [
      0,
@@ -736,7 +715,6 @@
      "patient education",
      "continuous improvement",
      "case management",
-     "Reporting",
      "Prior Authorization"
     ]
    },
@@ -751,7 +729,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -970,7 +948,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -1117,7 +1095,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -1385,7 +1363,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -1583,7 +1561,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -1750,7 +1728,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -1937,7 +1915,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -2124,7 +2102,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -2282,7 +2260,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -2475,7 +2453,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -2550,7 +2528,7 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "One to six months",
-   "required_met": 11,
+   "required_met": 12,
    "required_total": 15,
    "have": [
     {
@@ -2590,16 +2568,18 @@
      "unit": "Bachelor's Degree in a field related to the essential duties; or Associate Degree with a minimum of 6 years of"
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "Bachelor's Degree in a field related to the essential duties; or Associate Degree with a minimum of 6 years of",
+     "label": "6+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "data-quality",
      "status": "have",
      "required": true,
      "unit": "Proficiency in data management, including progressive experience in data entry, validation, and cleaning."
-    },
-    {
-     "skill": "incidents",
-     "status": "have",
-     "required": true,
-     "unit": "Knowledge and experience in informed consent procedures, adverse event reporting, documentation, and record-ke"
     }
    ],
    "gaps": [
@@ -2623,15 +2603,6 @@
      "required": true,
      "unit": "Extensive experience in clinical trial monitoring, including: Site initiation visits Routine monitoring visits Site close-out visits Source data verification Qu",
      "effort": "quick"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Bachelor's Degree in a field related to the essential duties; or Associate Degree with a minimum of 6 years of monitoring experience or equivalent experience; o",
-     "label": "6+ years of or equivalent experience",
-     "evidence": "The roadmap can't match \u201cor equivalent experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -2693,7 +2664,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -2896,7 +2867,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -3114,7 +3085,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -3279,8 +3250,8 @@
      "status": "partial",
      "required": false,
      "unit": "Bachelor's Degree in related field and 5 years of experience or an equivalent combination of education and related experience.",
-     "label": "5+ years of or an equivalent combination of education",
-     "evidence": "The roadmap can't match \u201cor an equivalent combination of education\u201d to your record. Judge this one yourself.",
+     "label": "5+ years of an equivalent combination of education",
+     "evidence": "The roadmap can't match \u201can equivalent combination of education\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     }
    ],
@@ -3343,7 +3314,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -3531,7 +3502,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -3802,7 +3773,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -3866,7 +3837,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 4,
-   "required_total": 6,
+   "required_total": 5,
    "have": [
     {
      "skill": "bachelors",
@@ -3881,12 +3852,12 @@
      "unit": "Europe: University degree life science/pharmacy/other health related discipline or equivalent experience in a "
     },
     {
-     "skill": "years-health",
+     "skill": "years-general",
      "status": "have",
      "required": true,
-     "unit": "America: 4-year college degree or equivalent experience in a scientific or healthcare discipline",
-     "label": "4+ years of health care",
-     "evidence": "Your record shows about 6.1 years of health care"
+     "unit": "3.5 years or more as a CRA in either a CRO or pharmaceutical/ biotech industry or equivalent, relevant experie",
+     "label": "5+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "excel",
@@ -3926,15 +3897,6 @@
      "required": true,
      "unit": "3.5 years or more as a CRA in either a CRO or pharmaceutical/ biotech industry or equivalent, relevant experience and/or demonstrated competencies.",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "3.5 years or more as a CRA in either a CRO or pharmaceutical/ biotech industry or equivalent, relevant experience and/or demonstrated competencies.",
-     "label": "5+ years of and/or demonstrated competencies",
-     "evidence": "The roadmap can't match \u201cand/or demonstrated competencies\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "gcp",
@@ -4047,7 +4009,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -4163,14 +4125,6 @@
      "evidence": "Your record shows about 6.1 years of regulatory compliance, hipaa and cms rules"
     },
     {
-     "skill": "years-appeals",
-     "status": "have",
-     "required": false,
-     "unit": "1-year grievance and appeals experience preferred.",
-     "label": "1+ years of appeals and grievances",
-     "evidence": "Your record shows about 0.8 years of appeals and grievances"
-    },
-    {
      "skill": "years-medicare",
      "status": "have",
      "required": false,
@@ -4184,7 +4138,7 @@
      "skill": "appeals",
      "status": "partial",
      "required": false,
-     "unit": "Grievance & Appeals, Customer Service, Training Quality assurance (3 years) \u00a7 Medicare and Health Insurance knowledge",
+     "unit": "1-year grievance and appeals experience preferred.",
      "effort": "reframe"
     }
    ],
@@ -4210,7 +4164,7 @@
      0
     ],
     "keywords": [
-     "Grievance",
+     "grievance",
      "correspondence"
     ]
    },
@@ -4224,7 +4178,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -4360,8 +4314,7 @@
     "Hours: mentions pacific time"
    ],
    "unread": [
-    "Candidates must be available to work during Pacific Time Zone business hours.",
-    "The pay range for this position is $43,800.00 - $62,500.00 per year, however, the base pay offered may vary depending on geographic region, internal equity, job-related knowledge, skills, and experience among other facto"
+    "Candidates must be available to work during Pacific Time Zone business hours."
    ],
    "parsed": true
   },
@@ -4370,7 +4323,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -4571,7 +4524,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -4805,7 +4758,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -4981,7 +4934,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -5217,7 +5170,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -5410,7 +5363,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -5651,7 +5604,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -5725,7 +5678,7 @@
    "verdict": "build-toward",
    "ready": "Six months or more",
    "required_met": 9,
-   "required_total": 13,
+   "required_total": 12,
    "have": [
     {
      "skill": "compliance",
@@ -5799,23 +5752,9 @@
      "required": true,
      "unit": "Excellent written and verbal communication skills, presentation skills, interpersonal skills, and analytical skills",
      "effort": "quick"
-    },
-    {
-     "skill": "claims",
-     "status": "partial",
-     "required": true,
-     "unit": "The pay for the successful candidate will depend on various factors (e.g., qualifications, education, prior experience).",
-     "effort": "reframe"
     }
    ],
    "moves": [
-    {
-     "id": "claims-frame",
-     "covers": [
-      "Claims"
-     ],
-     "required": true
-    },
     {
      "id": "analysis-proof",
      "covers": [
@@ -5853,8 +5792,7 @@
     "keywords": [
      "analytical skills",
      "adverse events",
-     "Clinical research",
-     "pend"
+     "Clinical research"
     ]
    },
    "logistics": [
@@ -5868,7 +5806,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -6034,7 +5972,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -6298,7 +6236,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -6374,7 +6312,7 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "Six months or more",
-   "required_met": 6,
+   "required_met": 7,
    "required_total": 13,
    "have": [
     {
@@ -6408,6 +6346,14 @@
      "unit": "Exceptional written and verbal communication skills, including the ability to present complex analytical, regu"
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "8 + years of related experience",
+     "label": "8+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "bachelors",
      "status": "have",
      "required": true,
@@ -6418,12 +6364,6 @@
      "status": "have",
      "required": false,
      "unit": "Any Location / Remote"
-    },
-    {
-     "skill": "masters",
-     "status": "have",
-     "required": false,
-     "unit": "Advanced degree in Healthcare Administration, Public Policy, Business Administration, Criminal Justice, Nursin"
     }
    ],
    "gaps": [
@@ -6458,15 +6398,6 @@
      "effort": "reframe"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "8 + years of related experience",
-     "label": "8+ years of related experience",
-     "evidence": "The roadmap can't match \u201crelated experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "supervision",
      "status": "partial",
      "required": true,
@@ -6486,6 +6417,13 @@
      "required": false,
      "unit": "Professional Medical Auditor (CPMA), Registered Nurse (RN), or other relevant certification.",
      "effort": "blocker"
+    },
+    {
+     "skill": "coding-cert",
+     "status": "missing",
+     "required": false,
+     "unit": "Professional Coder (CPC), Certified",
+     "effort": "long"
     }
    ],
    "moves": [
@@ -6566,7 +6504,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -6638,14 +6576,22 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 7,
+   "required_met": 5,
+   "required_total": 8,
    "have": [
     {
      "skill": "provider-data",
      "status": "have",
      "required": true,
      "unit": "3+ of Provider data experience with health insurance company"
+    },
+    {
+     "skill": "years-health",
+     "status": "have",
+     "required": true,
+     "unit": "2+ years of experience in an operations role supporting production teams",
+     "label": "2+ years of health care operations",
+     "evidence": "Your record shows about 6.1 years of health care operations"
     },
     {
      "skill": "quality",
@@ -6682,12 +6628,6 @@
      "status": "have",
      "required": false,
      "unit": "Bachelor's Degree"
-    },
-    {
-     "skill": "lean-cert",
-     "status": "have",
-     "required": false,
-     "unit": "Six Sigma or similar)"
     }
    ],
    "gaps": [
@@ -6711,9 +6651,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "2+ years of experience in an operations role supporting production teams",
-     "label": "2+ years of operations role supporting production teams",
-     "evidence": "The roadmap can't match \u201coperations role supporting production teams\u201d to your record. Judge this one yourself.",
+     "unit": "1+ year experience using data to drive decision making and continuous improvement",
+     "label": "1+ years of using data to drive decision making and",
+     "evidence": "The roadmap can't match \u201cusing data to drive decision making and\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -6806,7 +6746,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -6972,7 +6912,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -7139,7 +7079,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -7389,7 +7329,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -7451,8 +7391,8 @@
   "roadmap": {
    "verdict": "apply-now",
    "ready": "Ready now, with framing",
-   "required_met": 4,
-   "required_total": 7,
+   "required_met": 5,
+   "required_total": 8,
    "have": [
     {
      "skill": "volume",
@@ -7465,6 +7405,14 @@
      "status": "have",
      "required": true,
      "unit": "Bachelor's degree or four (4) years of work experience (Required)."
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "Bachelor's degree or four (4) years of work experience (Required).",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "masters",
@@ -7484,9 +7432,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "Bachelor's degree or four (4) years of work experience (Required).",
-     "label": "4+ years of work experience",
-     "evidence": "The roadmap can't match \u201cwork experience\u201d to your record. Judge this one yourself.",
+     "unit": "Five (5) years of experience in a high volume, automated operations environment (Required) which includes",
+     "label": "5+ years of high volume",
+     "evidence": "The roadmap can't match \u201chigh volume\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -7540,15 +7488,14 @@
    "unread": [
     "Experience/familiarity with Premera products and systems.",
     "Experience with selection, management and contract negotiation of third party vendors.",
-    "Experience with quality and production management tools and systems.",
-    "The pay for this role will vary based on a range of factors including, but not limited to, a candidate's geographic location, market conditions, and specific skills and experience."
+    "Experience with quality and production management tools and systems."
    ],
    "parsed": true
   },
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -7716,7 +7663,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -7943,7 +7890,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -8116,7 +8063,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -8371,7 +8318,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -8613,7 +8560,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -8793,7 +8740,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -9000,7 +8947,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -9237,7 +9184,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -9464,7 +9411,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -9666,7 +9613,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -9859,7 +9806,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -10072,7 +10019,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -10260,7 +10207,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-13T02:22:20+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -10530,7 +10477,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -10704,7 +10651,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -10886,7 +10833,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -11043,7 +10990,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -11175,7 +11122,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -11319,7 +11266,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -11556,7 +11503,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -11752,7 +11699,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -11949,7 +11896,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -12076,7 +12023,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -12324,7 +12271,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -12455,7 +12402,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -12517,8 +12464,8 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "One to six months",
-   "required_met": 9,
-   "required_total": 15,
+   "required_met": 10,
+   "required_total": 16,
    "have": [
     {
      "skill": "stakeholders",
@@ -12551,6 +12498,14 @@
      "unit": "Strong analytical, problem-solving, communication, and documentation skills, with the ability to present compl"
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "6+ years of experience as a Data Analyst, Data Scientist, Analytics Consultant, Data Quality Analyst, or in a ",
+     "label": "6+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "years-data-quality",
      "status": "have",
      "required": true,
@@ -12563,12 +12518,6 @@
      "status": "have",
      "required": true,
      "unit": "Strong analytical, problem-solving, communication, and documentation skills, with the ability to present compl"
-    },
-    {
-     "skill": "bachelors",
-     "status": "have",
-     "required": true,
-     "unit": "Bachelor's degree in Data Science, Statistics, Computer Science, Mathematics, Healthcare Informatics, Informat"
     }
    ],
    "gaps": [
@@ -12611,9 +12560,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "6+ years of experience as a Data Analyst, Data Scientist, Analytics Consultant, Data Quality Analyst, or in a similar enterprise data and analytics role.",
-     "label": "6+ years of Data",
-     "evidence": "The roadmap can't match \u201cData\u201d to your record. Judge this one yourself.",
+     "unit": "4+ years of experience profiling, analyzing, and reconciling large structured datasets to identify data patterns, quality issues, transformation requirements, a",
+     "label": "4+ years of profiling",
+     "evidence": "The roadmap can't match \u201cprofiling\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     }
    ],
@@ -12685,7 +12634,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -12881,7 +12830,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -13099,7 +13048,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -13288,7 +13237,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -13424,7 +13373,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -13572,7 +13521,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -13778,7 +13727,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -13898,7 +13847,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -14040,7 +13989,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -14308,7 +14257,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -14492,7 +14441,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -14588,7 +14537,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -14766,7 +14715,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -14892,7 +14841,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "remoteok",
@@ -14914,7 +14863,7 @@
   "salary_estimated": false,
   "posted_at": "2026-12-14T22:20:21+00:00",
   "closes_at": "",
-  "description": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\n\u00c2\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company \u00e2\u0080\u0093 we made history in 2021 by becoming a\u00c2 public benefit corporation \u00c2 (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\n\u00c2\nAs a\u00c2 Work Anywhere \u00c2 company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\n\u00c2\nJoin us in\u00c2 transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.\u00c2\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat You\u00e2\u0080\u0099ll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.\u00c2\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experience\u00c2\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\nA conversation with the hiring manager\nA practical case exercise\nA final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:\u00c2 $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeeva\u00e2\u0080\u0099s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\n\u00c2\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at\u00c2 talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RMTM0LjMzLjgxLjIwMQ== when applying to show you read the job post completely (#RMTM0LjMzLjgxLjIwMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+  "description": "Veeva Systems is a mission-driven organization and pioneer in industry cloud, helping life sciences companies bring therapies to patients faster. As one of the fastest-growing SaaS companies in history, we surpassed $3B in revenue in our last fiscal year with extensive growth potential ahead.\n\u00c2\nAt the heart of Veeva are our values: Do the Right Thing, Customer Success, Employee Success, and Speed. We're not just any public company \u00e2\u0080\u0093 we made history in 2021 by becoming a\u00c2 public benefit corporation \u00c2 (PBC), legally bound to balancing the interests of customers, employees, society, and investors.\n\u00c2\nAs a\u00c2 Work Anywhere \u00c2 company, we support your flexibility to work from home or in the office, so you can thrive in your ideal environment.\n\u00c2\nJoin us in\u00c2 transforming the life sciences industry , committed to making a positive impact on its customers, employees, and communities.\nThe Role\nWe are seeking an experienced and dedicated Manager to lead a high-performing team within our Research Site Support organization in the Americas. In this role, you will play a critical part in shaping the customer support experience for Veeva's innovative SaaS solutions, specifically within the Clinical Research Site space.\nYou will be responsible for fostering a collaborative team environment, driving operational excellence, and ensuring our customers receive world-class support.\u00c2\nThis position requires strong leadership, technical understanding, and a commitment to continuous improvement and team development.\nBuild and lead the Americas team that supports clinical research sites: the hospitals and clinics that run clinical trials. They use Veeva SiteVault to manage their trial documents, and it's expanding into trial management (CTMS) and paperless study data capture (eSource). You'll grow the team, shape how sites experience Veeva's support, setting up the processes behind these new products, and working across teams to help sites get started on them.\nYour team helps the study coordinators and research staff who run their studies on SiteVault, which is free for more than 90% of research sites.\nYou'll enjoy this role if you're a hands-on support leader with solid technical understanding who moves quickly and gets energy from working with people.\nWhat You\u00e2\u0080\u0099ll Do\nLead, mentor, and manage a team of Technical Support professionals (end user support), ensuring they meet performance goals and adhere to best practices.\nGrow the team, hiring and onboarding the people who will support SiteVault CTMS and eSource.\nLead a team while maintaining an active contribution to case resolution.\u00c2\nOversee daily support operations, workload allocation, and team scheduling to ensure adequate coverage and high-quality service delivery.\nUtilize a hands-on approach by dedicating approximately 30% of your time to direct customer support and case resolution.\nManage and resolve complex customer escalations, collaborating with cross-functional teams to achieve optimal outcomes.\nIdentify opportunities for process and tools improvement, implementing solutions that enhance team efficiency and customer satisfaction.\nFoster a collaborative and engaging team culture that promotes knowledge sharing and continuous learning.\nAct as a subject matter expert for assigned products, guiding your team and contributing to complex case resolution when necessary.\nCollaborate with global leadership and other regional teams to ensure consistency and alignment in support processes.\nPartner with Implementation, Sales, Consulting, Product, and Marketing to help sites get started on SiteVault CTMS and eSource, smoothing handoffs so new customers feel confident from their first interaction.\nRequirements\nMinimum of 4 years of experience in an Application Support or 1st line support role.\nMinimum of 1 years of proven people management experience, specifically with teams supporting cross-functional or multi-product environments.\n3+ years of experience with enterprise ticketing systems (e.g., Zendesk, ServiceNow, Jira Service Management).\nDemonstrated expertise in effectively handling and resolving high-priority customer escalations.\nFluent in English (both written and verbal communication).\nAn excellent communicator with a creative and solution-oriented mindset.\nNice to Have\nKnowledge of Zendesk, Jira, and Confluence\nLife Sciences experience\u00c2\nClinical Trial Management System (CTMS) experience\nBusiness operations experience\nInterviewing with Veeva\nWe value your time and believe in a transparent hiring process. Here is the process you can expect.\nFollow the application process and submit your resume.\nWithin 3 days, you will receive a link to a personality assessment administered by a third party , unless you have already completed it with Veeva previously.\nOnce you complete the assessment, our team will review your full application package and follow up via email with our decision.\nIf moving to the interview stage, the process is as follows:\nA conversation with the hiring manager\nA practical case exercise\nA final conversation with our group's Senior Leader.\nOnce all interviews are complete, the manager will be in touch with a final decision.\nPerks & Benefits\nMedical, dental, vision, and basic life insurance\nFlexible PTO and company paid holidays\nRetirement programs\n1% charitable giving program\nCompensation\nBase pay:\u00c2 $ 75,000 - $100,000\nThe salary range listed here has been provided to comply with local regulations and represents a potential base salary range for this role. Please note that actual salaries may vary within the range above or below, depending on experience and location. We look at compensation for each individual and base our offer on your unique qualifications, experience, and expected contributions. This position may also be eligible for other types of compensation in addition to base salary, such as variable bonus and/or stock bonus.\n#LI-Remote\n#LI-Associate\nVeeva\u00e2\u0080\u0099s headquarters is located in the San Francisco Bay Area with offices in more than 15 countries around the world.\n\u00c2\nVeeva is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, sex, sexual orientation, gender identity or expression, religion, national origin or ancestry, age, disability, marital status, pregnancy, protected veteran status, protected genetic information, political affiliation, or any other characteristics protected by local laws, regulations, or ordinances. If you need assistance or accommodation due to a disability or special need when applying for a role or in our recruitment process, please contact us at\u00c2 talent_accommodations@veeva.com .\nPlease mention the word **VIBRANT** and tag RNDAuODAuMjEzLjE2MA== when applying to show you read the job post completely (#RNDAuODAuMjEzLjE2MA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
   "attribution": "Remote OK",
   "usajobs_series": "",
   "id": "caefe0ccbc72b0ca",
@@ -15040,7 +14989,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -15201,7 +15150,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -15465,7 +15414,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -15607,7 +15556,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -15754,7 +15703,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -15916,7 +15865,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -16059,7 +16008,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -16303,7 +16252,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -16457,7 +16406,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -16602,7 +16551,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -16720,7 +16669,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -16893,7 +16842,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17080,7 +17029,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17198,7 +17147,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17257,9 +17206,17 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "One to six months",
-   "required_met": 2,
-   "required_total": 5,
+   "required_met": 3,
+   "required_total": 6,
    "have": [
+    {
+     "skill": "years-health",
+     "status": "have",
+     "required": true,
+     "unit": "A minimum of 3 years of oncology experience as a CRA, Clinical Research Coordinator, and/or Research Nurse",
+     "label": "3+ years of health care",
+     "evidence": "Your record shows about 6.1 years of health care"
+    },
     {
      "skill": "bachelors",
      "status": "have",
@@ -17292,9 +17249,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "A minimum of 3 years of oncology experience as a CRA, Clinical Research Coordinator, and/or Research Nurse",
-     "label": "3+ years of CRA",
-     "evidence": "The roadmap can't match \u201cCRA\u201d to your record. Judge this one yourself.",
+     "unit": "Minimum of 1 year monitoring experience on an early phase trial",
+     "label": "1+ years of on an early phase trial",
+     "evidence": "The roadmap can't match \u201con an early phase trial\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     }
    ],
@@ -17344,7 +17301,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17556,7 +17513,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17775,7 +17732,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17898,7 +17855,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -17955,7 +17912,7 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 2,
+   "required_met": 3,
    "required_total": 6,
    "have": [
     {
@@ -17969,6 +17926,14 @@
      "status": "have",
      "required": true,
      "unit": "Bachelors Degree, 10+ Years of Experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "Bachelors Degree, 10+ Years of Experience",
+     "label": "10+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "masters",
@@ -17990,15 +17955,6 @@
      "required": true,
      "unit": "Demonstrated business, financial, and analytical skills.",
      "effort": "quick"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Bachelors Degree, 10+ Years of Experience",
-     "label": "10+ years of of",
-     "evidence": "The roadmap can't match \u201cof\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "claims",
@@ -18063,7 +18019,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -18238,7 +18194,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -18442,7 +18398,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -18564,7 +18520,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -18756,7 +18712,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19010,7 +18966,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19202,7 +19158,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19281,7 +19237,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19503,7 +19459,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19632,7 +19588,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-13T02:22:20+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19781,7 +19737,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -19932,7 +19888,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -20069,7 +20025,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -20245,7 +20201,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -20501,7 +20457,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -20650,7 +20606,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -20846,7 +20802,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -21001,7 +20957,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -21235,7 +21191,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -21449,7 +21405,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-13T02:22:20+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -21586,7 +21542,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -21820,7 +21776,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -21958,7 +21914,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -22098,7 +22054,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -22252,7 +22208,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-13T02:22:20+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -22429,7 +22385,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -22601,7 +22557,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -22666,7 +22622,7 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "One to six months",
-   "required_met": 6,
+   "required_met": 7,
    "required_total": 9,
    "have": [
     {
@@ -22674,6 +22630,14 @@
      "status": "have",
      "required": true,
      "unit": "Bachelor's degree in a science or related technical field required or demonstrated equivalent combination of e"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "Minimum two years of CRA experience",
+     "label": "2+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "soft",
@@ -22720,15 +22684,6 @@
      "required": true,
      "unit": "Comprehensive knowledge of ISO, GCP, ICH, FDA and other applicable regulations governing the conduct of clinical trials",
      "effort": "quick"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Minimum two years of CRA experience",
-     "label": "2+ years of of",
-     "evidence": "The roadmap can't match \u201cof\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "rn",
@@ -22790,7 +22745,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -23058,7 +23013,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -23288,7 +23243,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -23417,7 +23372,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-13T02:22:20+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -23478,7 +23433,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -23508,15 +23463,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -23555,7 +23501,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -23616,7 +23562,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -23646,15 +23592,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -23691,7 +23628,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -23752,7 +23689,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -23782,15 +23719,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -23829,7 +23757,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -23890,7 +23818,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -23920,15 +23848,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -23965,7 +23884,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -24026,7 +23945,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -24056,15 +23975,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -24103,7 +24013,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -24164,7 +24074,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 5,
-   "required_total": 7,
+   "required_total": 6,
    "have": [
     {
      "skill": "communication",
@@ -24206,15 +24116,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -24256,7 +24157,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -24317,7 +24218,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -24347,15 +24248,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -24394,7 +24286,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -24455,7 +24347,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -24485,15 +24377,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -24532,7 +24415,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -24593,7 +24476,7 @@
    "verdict": "build-toward",
    "ready": "One to six months",
    "required_met": 3,
-   "required_total": 5,
+   "required_total": 4,
    "have": [
     {
      "skill": "ms-office",
@@ -24623,15 +24506,6 @@
      "required": true,
      "unit": "Proficiency in Microsoft Office, CTMS, and EDC Systems Your experience",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Associate 4-year university degree OR Nursing Degree",
-     "label": "4+ years of university degree",
-     "evidence": "The roadmap can't match \u201cuniversity degree\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -24670,7 +24544,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -24733,7 +24607,7 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 7,
+   "required_met": 8,
    "required_total": 9,
    "have": [
     {
@@ -24759,6 +24633,14 @@
      "status": "have",
      "required": true,
      "unit": "This position requires timely completion of all required company-sponsored and regulatory training programs"
+    },
+    {
+     "skill": "years-health",
+     "status": "have",
+     "required": true,
+     "unit": "1+ years of experience in operations, quality control, or healthcare-related environments",
+     "label": "1+ years of health care operations",
+     "evidence": "Your record shows about 6.1 years of health care operations"
     },
     {
      "skill": "years-supervision",
@@ -24788,15 +24670,6 @@
      "required": true,
      "unit": "Experience working in a high-volume, metrics-driven, compliance-focused environment",
      "effort": "quick"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "1+ years of experience in operations, quality control, or healthcare-related environments",
-     "label": "1+ years of operations",
-     "evidence": "The roadmap can't match \u201coperations\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     }
    ],
    "moves": [
@@ -24833,7 +24706,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -25056,7 +24929,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -25279,7 +25152,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -25350,14 +25223,22 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "One to six months",
-   "required_met": 6,
-   "required_total": 9,
+   "required_met": 7,
+   "required_total": 10,
    "have": [
     {
      "skill": "bachelors",
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "um",
@@ -25400,12 +25281,6 @@
      "status": "have",
      "required": false,
      "unit": "Six Sigma Green Belt certification or higher"
-    },
-    {
-     "skill": "lean-cert",
-     "status": "have",
-     "required": false,
-     "unit": "Six Sigma Green Belt certification or higher"
     }
    ],
    "gaps": [
@@ -25427,9 +25302,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "A bachelor's degree or 4+ years commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
+     "unit": "3+ years of experience using data software such as Excel, SQL, Python or other data analytics tools",
+     "label": "3+ years of using data software such as",
+     "evidence": "The roadmap can't match \u201cusing data software such as\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     }
    ],
@@ -25478,7 +25353,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -25549,14 +25424,22 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "One to six months",
-   "required_met": 6,
-   "required_total": 9,
+   "required_met": 7,
+   "required_total": 10,
    "have": [
     {
      "skill": "bachelors",
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "um",
@@ -25599,12 +25482,6 @@
      "status": "have",
      "required": false,
      "unit": "Six Sigma Green Belt certification or higher"
-    },
-    {
-     "skill": "lean-cert",
-     "status": "have",
-     "required": false,
-     "unit": "Six Sigma Green Belt certification or higher"
     }
    ],
    "gaps": [
@@ -25626,9 +25503,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "A bachelor's degree or 4+ years commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
+     "unit": "3+ years of experience using data software such as Excel, SQL, Python or other data analytics tools",
+     "label": "3+ years of using data software such as",
+     "evidence": "The roadmap can't match \u201cusing data software such as\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     }
    ],
@@ -25677,7 +25554,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -25815,7 +25692,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -25921,7 +25798,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -26065,7 +25942,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -26250,7 +26127,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -26367,7 +26244,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -26517,7 +26394,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -26644,7 +26521,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -26702,9 +26579,17 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "Six months or more",
-   "required_met": 2,
+   "required_met": 3,
    "required_total": 4,
    "have": [
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "Minimum of two years inpatient records coding experience or equivalent.",
+     "label": "2+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
     {
      "skill": "associate",
      "status": "have",
@@ -26749,15 +26634,6 @@
      "required": true,
      "unit": "AHIMA Certification: Certified Coding Specialist (CCS) required for all employees hired after 10/1/2025.",
      "effort": "long"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Minimum of two years inpatient records coding experience or equivalent.",
-     "label": "2+ years of or equivalent",
-     "evidence": "The roadmap can't match \u201cor equivalent\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "coding",
@@ -26812,7 +26688,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -26893,7 +26769,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -27098,7 +26974,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -27325,13 +27201,6 @@
       "Consulting or client-facing work"
      ],
      "required": false
-    },
-    {
-     "id": "claims-frame",
-     "covers": [
-      "Claims"
-     ],
-     "required": false
     }
    ],
    "position": {
@@ -27350,8 +27219,7 @@
      "clinical research",
      "human subjects",
      "GCP",
-     "REDCap",
-     "reimbursement"
+     "REDCap"
     ]
    },
    "logistics": [],
@@ -27363,7 +27231,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -27621,7 +27489,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -27862,7 +27730,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-14T02:14:06+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -27928,7 +27796,7 @@
   "roadmap": {
    "verdict": "build-toward",
    "ready": "Six months or more",
-   "required_met": 7,
+   "required_met": 8,
    "required_total": 16,
    "have": [
     {
@@ -27966,6 +27834,14 @@
      "status": "have",
      "required": true,
      "unit": "Master's degree in Actuarial Science, Statistics, Mathematics, Data Science, Computer Science, Engineering, He"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "Master's degree in Actuarial Science, Statistics, Mathematics, Data Science, Computer Science, Engineering, He",
+     "label": "8+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "communication",
@@ -28015,15 +27891,6 @@
      "effort": "quick"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "Master's degree in Actuarial Science, Statistics, Mathematics, Data Science, Computer Science, Engineering, Health Informatics, Finance, Economics; or a bachelo",
-     "label": "8+ years of relevant post-degree professional experience",
-     "evidence": "The roadmap can't match \u201crelevant post-degree professional experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "years-supervision",
      "status": "partial",
      "required": true,
@@ -28037,6 +27904,13 @@
      "status": "partial",
      "required": true,
      "unit": "Thorough knowledge of the end-to-end Risk Adjustment lifecycle, including diagnosis and HCC capture, CMS submission and acceptance, reconciliation, RAF calculat",
+     "effort": "reframe"
+    },
+    {
+     "skill": "projects",
+     "status": "partial",
+     "required": true,
+     "unit": "Proven ability to lead multiple strategic and tactical initiatives in an Agile product-delivery environment.",
      "effort": "reframe"
     }
    ],
@@ -28112,7 +27986,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -28331,7 +28205,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -28481,7 +28355,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -28544,7 +28418,7 @@
   "roadmap": {
    "verdict": "apply-now",
    "ready": "Ready now, with framing",
-   "required_met": 7,
+   "required_met": 8,
    "required_total": 9,
    "have": [
     {
@@ -28564,6 +28438,14 @@
      "status": "have",
      "required": true,
      "unit": "2+ years of previous customer service or contact center experience."
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "2+ years of previous customer service or contact center experience.",
+     "label": "2+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "communication",
@@ -28588,24 +28470,9 @@
      "status": "have",
      "required": true,
      "unit": "Our teams help improve efficiency, accuracy, visibility, and service across complex healthcare operations, inc"
-    },
-    {
-     "skill": "lead-informal",
-     "status": "have",
-     "required": false,
-     "unit": "Receive and apply coaching in support of continuous improvement."
     }
    ],
    "gaps": [
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "2+ years of previous customer service or contact center experience.",
-     "label": "2+ years of previous customer service or contact center",
-     "evidence": "The roadmap can't match \u201cprevious customer service or contact center\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
     {
      "skill": "claims",
      "status": "partial",
@@ -28683,7 +28550,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-13T02:22:20+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -28852,7 +28719,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -29068,7 +28935,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -29205,7 +29072,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -29432,7 +29299,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -29551,7 +29418,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -29658,7 +29525,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -29728,7 +29595,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -29790,8 +29657,8 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 5,
-   "required_total": 8,
+   "required_met": 6,
+   "required_total": 9,
    "have": [
     {
      "skill": "compliance",
@@ -29804,6 +29671,14 @@
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 3+ years of commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 3+ years of commensurate experience",
+     "label": "3+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -29838,14 +29713,6 @@
      "status": "have",
      "required": false,
      "unit": "2+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial e"
-    },
-    {
-     "skill": "years-health",
-     "status": "have",
-     "required": false,
-     "unit": "3+ years experience in medical coding",
-     "label": "3+ years of health care",
-     "evidence": "Your record shows about 6.1 years of health care"
     }
    ],
    "gaps": [
@@ -29857,19 +29724,19 @@
      "effort": "quick"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "A bachelor's degree or 3+ years of commensurate experience",
-     "label": "3+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "claims",
      "status": "partial",
      "required": true,
      "unit": "Experience with reimbursement methodologies, provider contract concepts and common claims processing/resolution practices.",
+     "effort": "reframe"
+    },
+    {
+     "skill": "years-unmapped",
+     "status": "partial",
+     "required": true,
+     "unit": "2+ years experience deriving business insights from datasets and solving problems",
+     "label": "2+ years of deriving business insights from datasets and",
+     "evidence": "The roadmap can't match \u201cderiving business insights from datasets and\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -29957,7 +29824,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "jobicy",
@@ -30082,7 +29949,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-17T16:58:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -30137,14 +30004,22 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 9,
+   "required_met": 5,
+   "required_total": 10,
    "have": [
     {
      "skill": "bachelors",
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -30197,19 +30072,19 @@
      "effort": "quick"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "A bachelor's degree or 4+ years commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "projects",
      "status": "partial",
      "required": true,
      "unit": "3+ years experience in claims or health insurance operations, data analysis or project management",
+     "effort": "reframe"
+    },
+    {
+     "skill": "years-unmapped",
+     "status": "partial",
+     "required": true,
+     "unit": "3+ years experience using data software such as Excel (can maintain complex spreadsheets) or SQL",
+     "label": "3+ years of using data software such as",
+     "evidence": "The roadmap can't match \u201cusing data software such as\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -30278,7 +30153,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -30333,14 +30208,22 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 9,
+   "required_met": 5,
+   "required_total": 10,
    "have": [
     {
      "skill": "bachelors",
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -30393,19 +30276,19 @@
      "effort": "quick"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "A bachelor's degree or 4+ years commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "projects",
      "status": "partial",
      "required": true,
      "unit": "3+ years experience in claims or health insurance operations, data analysis or project management",
+     "effort": "reframe"
+    },
+    {
+     "skill": "years-unmapped",
+     "status": "partial",
+     "required": true,
+     "unit": "3+ years experience using data software such as Excel (can maintain complex spreadsheets) or SQL",
+     "label": "3+ years of using data software such as",
+     "evidence": "The roadmap can't match \u201cusing data software such as\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -30474,7 +30357,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -30529,14 +30412,22 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 9,
+   "required_met": 5,
+   "required_total": 10,
    "have": [
     {
      "skill": "bachelors",
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -30589,19 +30480,19 @@
      "effort": "quick"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "A bachelor's degree or 4+ years commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "projects",
      "status": "partial",
      "required": true,
      "unit": "3+ years experience in claims or health insurance operations, data analysis or project management",
+     "effort": "reframe"
+    },
+    {
+     "skill": "years-unmapped",
+     "status": "partial",
+     "required": true,
+     "unit": "3+ years experience using data software such as Excel (can maintain complex spreadsheets) or SQL",
+     "label": "3+ years of using data software such as",
+     "evidence": "The roadmap can't match \u201cusing data software such as\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -30670,7 +30561,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -30725,14 +30616,22 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 9,
+   "required_met": 5,
+   "required_total": 10,
    "have": [
     {
      "skill": "bachelors",
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -30785,19 +30684,19 @@
      "effort": "quick"
     },
     {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "A bachelor's degree or 4+ years commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    },
-    {
      "skill": "projects",
      "status": "partial",
      "required": true,
      "unit": "3+ years experience in claims or health insurance operations, data analysis or project management",
+     "effort": "reframe"
+    },
+    {
+     "skill": "years-unmapped",
+     "status": "partial",
+     "required": true,
+     "unit": "3+ years experience using data software such as Excel (can maintain complex spreadsheets) or SQL",
+     "label": "3+ years of using data software such as",
+     "evidence": "The roadmap can't match \u201cusing data software such as\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -30866,7 +30765,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T19:57:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -31049,7 +30948,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -31092,8 +30991,8 @@
   "degree_note": "",
   "roadmap": {
    "verdict": "apply-now",
-   "ready": "Ready now, with framing",
-   "required_met": 5,
+   "ready": "Ready now",
+   "required_met": 6,
    "required_total": 6,
    "have": [
     {
@@ -31101,6 +31000,14 @@
      "status": "have",
      "required": true,
      "unit": "Demonstrated proficiency with common productivity and collaboration tools, including calendar, document, sprea"
+    },
+    {
+     "skill": "years-health",
+     "status": "have",
+     "required": true,
+     "unit": "1+ year experience in operations, executive administration, project coordination, office administration, or a ",
+     "label": "1+ years of health care operations",
+     "evidence": "Your record shows about 6.1 years of health care operations"
     },
     {
      "skill": "associate",
@@ -31133,17 +31040,7 @@
      "unit": "Experience handling confidential information"
     }
    ],
-   "gaps": [
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "1+ year experience in operations, executive administration, project coordination, office administration, or a related support function.",
-     "label": "1+ years of operations",
-     "evidence": "The roadmap can't match \u201coperations\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    }
-   ],
+   "gaps": [],
    "moves": [],
    "position": {
     "family_id": "improvement",
@@ -31170,7 +31067,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -31284,7 +31181,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-18T16:32:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -31327,8 +31224,8 @@
   "degree_note": "",
   "roadmap": {
    "verdict": "apply-now",
-   "ready": "Ready now, with framing",
-   "required_met": 5,
+   "ready": "Ready now",
+   "required_met": 6,
    "required_total": 6,
    "have": [
     {
@@ -31336,6 +31233,14 @@
      "status": "have",
      "required": true,
      "unit": "Demonstrated proficiency with common productivity and collaboration tools, including calendar, document, sprea"
+    },
+    {
+     "skill": "years-health",
+     "status": "have",
+     "required": true,
+     "unit": "1+ year experience in operations, executive administration, project coordination, office administration, or a ",
+     "label": "1+ years of health care operations",
+     "evidence": "Your record shows about 6.1 years of health care operations"
     },
     {
      "skill": "associate",
@@ -31368,17 +31273,7 @@
      "unit": "Experience handling confidential information"
     }
    ],
-   "gaps": [
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": true,
-     "unit": "1+ year experience in operations, executive administration, project coordination, office administration, or a related support function.",
-     "label": "1+ years of operations",
-     "evidence": "The roadmap can't match \u201coperations\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
-    }
-   ],
+   "gaps": [],
    "moves": [],
    "position": {
     "family_id": "improvement",
@@ -31405,7 +31300,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-16T20:04:35+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -31618,7 +31513,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "remoteok",
@@ -31640,7 +31535,7 @@
   "salary_estimated": false,
   "posted_at": "2026-12-14T08:01:20+00:00",
   "closes_at": "",
-  "description": "Outreach Coordinator\nLocation: Remote (U.S.)\nType: 1099 contractor\nAbout Medsien\nMedsien is transforming how healthcare is delivered beyond the hospital walls. We are the leading provider of scalable Remote Care Management solutions, blending innovative technology with compassionate human connection.\nThrough our hybrid approach\u00e2\u0080\u0094combining certified care partners with AI-powered dashboards, seamless EHR integration, and device connectivity\u00e2\u0080\u0094we help providers offer continuous, proactive care to patients with chronic conditions. Our mission is simple: help patients stay healthier, at home, and connected to their care teams while easing the workload for providers and practice.\nWe\u00e2\u0080\u0099re scaling quickly and are looking for driven Outreach Coordinators who are excited to grow their careers in phone sales while making a real impact on patient health.\nAbout the Role\nAs an Outreach Coordinator, you\u00e2\u0080\u0099ll step into a role of patient outreach and enrollment by phone\u00e2\u0080\u0094 but with a key difference: Your job is to connect with patients over the phone, build trust, educate them about the benefits, and compassionately guide them through enrollment.\nThis is an excellent opportunity for individuals eager to develop sales skills while also bringing empathy and patient care to conversations with elderly and often vulnerable patients. Success in this role comes from balancing sales drive with compassionate communication.\nWhat you\u00e2\u0080\u0099ll do\nConnect with patients on the Medsien platform\nBuild rapport quickly and communicate program benefits with clarity and empathy\nListen to patient concerns, handle objections with compassion, and help them feel supported\nGuide patients step-by-step through the enrollment process with patience and professionalism\nManage your patient call pipeline and follow up as needed to ensure smooth enrollment\nAccurately document all interactions and outcomes in Medsien\u00e2\u0080\u0099s systems\nCollaborate with the clinical operations team to ensur\nPlease mention the word **RIGHT** and tag RMTM0LjMzLjgxLjIwMQ== when applying to show you read the job post completely (#RMTM0LjMzLjgxLjIwMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+  "description": "Outreach Coordinator\nLocation: Remote (U.S.)\nType: 1099 contractor\nAbout Medsien\nMedsien is transforming how healthcare is delivered beyond the hospital walls. We are the leading provider of scalable Remote Care Management solutions, blending innovative technology with compassionate human connection.\nThrough our hybrid approach\u00e2\u0080\u0094combining certified care partners with AI-powered dashboards, seamless EHR integration, and device connectivity\u00e2\u0080\u0094we help providers offer continuous, proactive care to patients with chronic conditions. Our mission is simple: help patients stay healthier, at home, and connected to their care teams while easing the workload for providers and practice.\nWe\u00e2\u0080\u0099re scaling quickly and are looking for driven Outreach Coordinators who are excited to grow their careers in phone sales while making a real impact on patient health.\nAbout the Role\nAs an Outreach Coordinator, you\u00e2\u0080\u0099ll step into a role of patient outreach and enrollment by phone\u00e2\u0080\u0094 but with a key difference: Your job is to connect with patients over the phone, build trust, educate them about the benefits, and compassionately guide them through enrollment.\nThis is an excellent opportunity for individuals eager to develop sales skills while also bringing empathy and patient care to conversations with elderly and often vulnerable patients. Success in this role comes from balancing sales drive with compassionate communication.\nWhat you\u00e2\u0080\u0099ll do\nConnect with patients on the Medsien platform\nBuild rapport quickly and communicate program benefits with clarity and empathy\nListen to patient concerns, handle objections with compassion, and help them feel supported\nGuide patients step-by-step through the enrollment process with patience and professionalism\nManage your patient call pipeline and follow up as needed to ensure smooth enrollment\nAccurately document all interactions and outcomes in Medsien\u00e2\u0080\u0099s systems\nCollaborate with the clinical operations team to ensur\nPlease mention the word **RIGHT** and tag RNDAuODAuMjEzLjE2MA== when applying to show you read the job post completely (#RNDAuODAuMjEzLjE2MA==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
   "attribution": "Remote OK",
   "usajobs_series": "",
   "id": "2ed962038dfa63c0",
@@ -31723,7 +31618,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-16T04:54:02+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -31987,7 +31882,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-12T03:47:40+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -32049,8 +31944,8 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 7,
+   "required_met": 5,
+   "required_total": 8,
    "have": [
     {
      "skill": "compliance",
@@ -32063,6 +31958,14 @@
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years of commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years of commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -32097,12 +32000,6 @@
      "status": "have",
      "required": false,
      "unit": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial e"
-    },
-    {
-     "skill": "soft",
-     "status": "have",
-     "required": false,
-     "unit": "Experience in a professional healthcare claims organization"
     }
    ],
    "gaps": [
@@ -32117,9 +32014,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "A bachelor's degree or 4+ years of commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
+     "unit": "3+ years of experience working with large data sets using excel (can maintain complex spreadsheets) or a database language",
+     "label": "3+ years of large data sets using excel",
+     "evidence": "The roadmap can't match \u201clarge data sets using excel\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -32214,7 +32111,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -32267,8 +32164,8 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 3,
-   "required_total": 7,
+   "required_met": 4,
+   "required_total": 8,
    "have": [
     {
      "skill": "soft",
@@ -32287,6 +32184,14 @@
      "status": "have",
      "required": true,
      "unit": "Bachelor's degree"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "4 years commensurate experience.",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "lean",
@@ -32379,7 +32284,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -32522,7 +32427,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-15T07:59:31+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -32624,6 +32529,14 @@
      "unit": "Bachelor's degree, or 4 years commensurate experience."
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": false,
+     "unit": "Bachelor's degree, or 4 years commensurate experience.",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "communication",
      "status": "have",
      "required": false,
@@ -32655,15 +32568,6 @@
      "required": false,
      "unit": "Experience with benefit and contract interpretation or coding in professional/ institutional billing requirements.",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": false,
-     "unit": "Bachelor's degree, or 4 years commensurate experience.",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "medicare",
@@ -32746,7 +32650,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -32848,6 +32752,14 @@
      "unit": "Bachelor's degree, or 4 years commensurate experience."
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": false,
+     "unit": "Bachelor's degree, or 4 years commensurate experience.",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "communication",
      "status": "have",
      "required": false,
@@ -32879,15 +32791,6 @@
      "required": false,
      "unit": "Experience with benefit and contract interpretation or coding in professional/ institutional billing requirements.",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": false,
-     "unit": "Bachelor's degree, or 4 years commensurate experience.",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "medicare",
@@ -32970,7 +32873,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -33072,6 +32975,14 @@
      "unit": "Bachelor's degree, or 4 years commensurate experience."
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": false,
+     "unit": "Bachelor's degree, or 4 years commensurate experience.",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "communication",
      "status": "have",
      "required": false,
@@ -33103,15 +33014,6 @@
      "required": false,
      "unit": "Experience with benefit and contract interpretation or coding in professional/ institutional billing requirements.",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": false,
-     "unit": "Bachelor's degree, or 4 years commensurate experience.",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "medicare",
@@ -33194,7 +33096,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -33296,6 +33198,14 @@
      "unit": "Bachelor's degree, or 4 years commensurate experience."
     },
     {
+     "skill": "years-general",
+     "status": "have",
+     "required": false,
+     "unit": "Bachelor's degree, or 4 years commensurate experience.",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
+    },
+    {
      "skill": "communication",
      "status": "have",
      "required": false,
@@ -33327,15 +33237,6 @@
      "required": false,
      "unit": "Experience with benefit and contract interpretation or coding in professional/ institutional billing requirements.",
      "effort": "medium"
-    },
-    {
-     "skill": "years-unmapped",
-     "status": "partial",
-     "required": false,
-     "unit": "Bachelor's degree, or 4 years commensurate experience.",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
-     "effort": "reframe"
     },
     {
      "skill": "medicare",
@@ -33418,7 +33319,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -33598,7 +33499,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -33807,7 +33708,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -33868,8 +33769,8 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 7,
+   "required_met": 5,
+   "required_total": 8,
    "have": [
     {
      "skill": "compliance",
@@ -33882,6 +33783,14 @@
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years of commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years of commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -33916,12 +33825,6 @@
      "status": "have",
      "required": false,
      "unit": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial e"
-    },
-    {
-     "skill": "soft",
-     "status": "have",
-     "required": false,
-     "unit": "Experience in a professional healthcare claims organization"
     }
    ],
    "gaps": [
@@ -33936,9 +33839,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "A bachelor's degree or 4+ years of commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
+     "unit": "3+ years of experience working with large data sets using excel or a database language",
+     "label": "3+ years of large data sets using excel or a database",
+     "evidence": "The roadmap can't match \u201clarge data sets using excel or a database\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -34035,7 +33938,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -34096,8 +33999,8 @@
   "roadmap": {
    "verdict": "apply-and-close",
    "ready": "Ready within about a month",
-   "required_met": 4,
-   "required_total": 7,
+   "required_met": 5,
+   "required_total": 8,
    "have": [
     {
      "skill": "compliance",
@@ -34110,6 +34013,14 @@
      "status": "have",
      "required": true,
      "unit": "A bachelor's degree or 4+ years of commensurate experience"
+    },
+    {
+     "skill": "years-general",
+     "status": "have",
+     "required": true,
+     "unit": "A bachelor's degree or 4+ years of commensurate experience",
+     "label": "4+ years of professional work",
+     "evidence": "Your record shows about 11 years of professional work"
     },
     {
      "skill": "years-claims",
@@ -34144,12 +34055,6 @@
      "status": "have",
      "required": false,
      "unit": "3+ years experience in a technical role (QA analyst, PM, operations analyst, finance, consulting, industrial e"
-    },
-    {
-     "skill": "soft",
-     "status": "have",
-     "required": false,
-     "unit": "Experience in a professional healthcare claims organization"
     }
    ],
    "gaps": [
@@ -34164,9 +34069,9 @@
      "skill": "years-unmapped",
      "status": "partial",
      "required": true,
-     "unit": "A bachelor's degree or 4+ years of commensurate experience",
-     "label": "4+ years of commensurate experience",
-     "evidence": "The roadmap can't match \u201ccommensurate experience\u201d to your record. Judge this one yourself.",
+     "unit": "3+ years of experience working with large data sets using excel or a database language",
+     "label": "3+ years of large data sets using excel or a database",
+     "evidence": "The roadmap can't match \u201clarge data sets using excel or a database\u201d to your record. Judge this one yourself.",
      "effort": "reframe"
     },
     {
@@ -34263,7 +34168,7 @@
   "flags": [],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "greenhouse",
@@ -34443,7 +34348,7 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  },
  {
   "source": "himalayas",
@@ -34678,6 +34583,6 @@
   ],
   "also_on": [],
   "first_seen": "2026-12-11T01:03:41+00:00",
-  "last_seen": "2026-12-18T20:53:51+00:00"
+  "last_seen": "2026-12-18T21:00:15+00:00"
  }
 ]
