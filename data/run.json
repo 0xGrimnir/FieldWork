@@ -1,5 +1,5 @@
 {
- "ran_at": "2026-12-18T19:10:21+00:00",
+ "ran_at": "2026-12-18T19:25:01+00:00",
  "fetched": 1827,
  "in_scope": 211,
  "unique": 181,
@@ -21,6 +21,14 @@
    "aaa": "ok 10",
    "zooniverse": "ok 11",
    "curated": "ok 5"
+  }
+ },
+ "press": {
+  "kept": 27,
+  "sources": {
+   "mastodon": "ok 0",
+   "federalregister": "ok 3",
+   "curated": "ok 24"
   }
  }
 }
