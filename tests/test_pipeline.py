@@ -536,3 +536,11 @@ class Roadmap(unittest.TestCase):
         self.assertEqual([p["when"] for p in agg["plan"]], ["This week", "Next 30 days", "This quarter", "April 2027"])
         self.assertIn("ref", agg)
         self.assertTrue(agg["families"])
+
+    def test_degree_years_and_boilerplate(self):
+        r = self.rm.analyze(self.job("Business Analyst", "Basic Qualifications: 2 years with BS/BA or 6 years with a HS diploma. "
+                                     "Associate 4-year university degree. For more information, please visit our Transparency Reporting page."),
+                            self.kb, self.profile.step_up_levels)
+        labels = [g.get("label", g["skill"]) for g in r["gaps"]] + [h.get("label", h["skill"]) for h in r["have"]]
+        self.assertFalse(any("university degree" in l or "years of with" in l for l in labels), labels)
+        self.assertNotIn("data-analysis", {g["skill"] for g in r["gaps"]})

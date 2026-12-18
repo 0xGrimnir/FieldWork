@@ -83,6 +83,9 @@ _SPLIT_SENT = re.compile(r"(?<=[.;!?])\s+(?=[A-Z0-9(])")
 _SPLIT_BULLET = re.compile(r"\s*(?:[•·▪‣●■◦]|\s-\s(?=[A-Z]))\s*")
 _REQ_CUE = re.compile(r"experience|degree|required|requirement|must|ability to|knowledge of|proficien|certif|"
                       r"licen|years|familiar|understanding of|skills? in|background in|preferred", re.I)
+_BOILER = re.compile(r"(for more information|please visit|to learn more|if you (require|need)|we are an equal|"
+                     r"equal opportunity|e-?verify|this (position|role) (is|will)|the (pay|salary|compensation)|"
+                     r"pay range|base pay|benefits include|our company|about us|join us|apply (now|today))", re.I)
 _STRONG_REQ = re.compile(r"\b\d{1,2}\+?\s*(?:\(\d+\)\s*)?years?|degree|required|must have|certif|licen|proficien|"
                          r"knowledge of|experience (?:in|with|working)|familiarity with|understanding of", re.I)
 _DUTY_VERB = re.compile(r"(coordinate|contribute|manage|lead|develop|support|serve|partner|own|drive|build|create|"
@@ -205,6 +208,8 @@ def load_kb(path: Path, profile_path: Path) -> KB:
 def _years_item(unit: str, kb: KB, required: bool) -> dict | None:
     nums = []
     for m in _YEARS.finditer(unit):
+        if re.search(r"\d-years?\b", m.group(0)):
+            continue                                    # "a 4-year degree" describes a degree, not experience
         n = int(m.group(1)) if m.group(1) else _WORDNUM[m.group(2).lower()]
         if 1 <= n <= 20:
             nums.append(n)
@@ -233,6 +238,16 @@ def _years_item(unit: str, kb: KB, required: bool) -> dict | None:
             phrase = pm.group(1).strip() if pm else ""
             phrase = re.split(r"\s+(?=[A-Z])", phrase)[0]                       # stop at the next run-on heading
             phrase = phrase if len(phrase) <= 45 else phrase[:45].rsplit(" ", 1)[0]
+            phrase = re.sub(r"^(?:or|and/or|and|of)\s+", "", phrase, flags=re.I)
+            if re.match(r"(with|a|an|the|of|in)?\s*(bs|ba|b\.?s|b\.?a|hs|high school|degree|diploma|bachelor|master|associate)", phrase, re.I) \
+                    or len(phrase) < 5:
+                phrase = ""                             # "2 years with a BS/BA": years of work alongside a degree
+            elif re.match(r"(commensurate|equivalent|relevant|related|professional|progressive|progressively|work|"
+                          r"demonstrated|combination|similar|comparable|prior|previous|full[- ]time)\b", phrase, re.I):
+                phrase = ""                             # generic years: count all of her professional work
+                area, has, sid = "professional work", kb.total_years, "general"
+            elif re.match(r"operations?\b", phrase, re.I):
+                phrase, area, has, sid = "", "health care operations", kb.health_years, "health"
             if phrase and not (_PAYER.search(phrase) or _HEALTH.search(phrase)):
                 return {"skill": "years-unmapped", "label": f"{asks}+ years of {phrase}", "status": "partial",
                         "evidence": f"The roadmap can't match \u201c{phrase}\u201d to your record. Judge this one yourself.",
@@ -335,6 +350,7 @@ def analyze(job: Job, kb: KB, step_up_levels: list) -> dict:
 
     items: dict[str, dict] = {}
     unread = []
+    req_units = [(u, r) for u, r in req_units if not _BOILER.match(u)]
     for u, required in req_units:
         found = _match_unit(u, kb, required)
         y = _years_item(u, kb, required)
