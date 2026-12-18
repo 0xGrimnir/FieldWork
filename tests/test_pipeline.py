@@ -9,7 +9,7 @@ from unittest import mock
 from fieldwork import pipeline
 from fieldwork.model import Job, infer_employment, infer_seniority, infer_work_mode, parse_salary
 from fieldwork.sources import apis, ats
-from fieldwork.taxonomy import classify
+from fieldwork.taxonomy import LANE_BY_ID, classify
 
 FIX = Path(__file__).parent / "fixtures"
 CFG = pipeline.load_config(Path(__file__).resolve().parent.parent / "config.toml")
@@ -22,8 +22,6 @@ def fx(name):
 class Taxonomy(unittest.TestCase):
     def test_in_scope(self):
         self.assertIn("medicaid", classify("Medicaid LTSS Operations Manager"))
-        self.assertIn("anthropology", classify("Applied Anthropologist, UX Research"))
-        self.assertIn("sociology", classify("Survey Research Analyst"))
         self.assertIn("research", classify("Clinical Research Coordinator II", "IRB submissions"))
         self.assertIn("health-data", classify("Data Integrity Analyst", "health plan member data"))
 
@@ -39,11 +37,22 @@ class Taxonomy(unittest.TestCase):
         self.assertEqual(classify("Product Manager, Patient Experience", "hospital"), {})
         self.assertEqual(classify("Medical Director-IRB"), {})
 
+    def test_field_work_stays_off_the_board(self):
+        # Anthropology, sociology and museum roles belong to the Research tab.
+        for title in ("Applied Anthropologist, Patient Experience Research", "Museum Specialist",
+                      "Sociologist, Program Evaluation", "Ethnographic Research Associate, Hospital Medicine",
+                      "Curator of Medical History", "Archaeologist, Cultural Resources"):
+            self.assertEqual(classify(title, "hospital patients Medicaid"), {}, title)
+        self.assertEqual(classify("Museum Specialist", "", "1016"), {})
+        self.assertEqual(classify("Social Science Analyst", "", "0101"), {})
+        self.assertNotIn("anthropology", LANE_BY_ID)
+        self.assertNotIn("sociology", LANE_BY_ID)
+
     def test_body_only_is_not_enough(self):
         self.assertEqual(classify("Administrative Assistant", "experience with Medicaid a plus"), {})
 
     def test_federal_series(self):
-        self.assertIn("sociology", classify("Social Science Analyst", "", "0101"))
+        self.assertIn("medicaid", classify("Health Insurance Specialist", "", "0671"))
 
 
 class Inference(unittest.TestCase):

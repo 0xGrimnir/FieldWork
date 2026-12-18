@@ -1,8 +1,9 @@
 # Fieldwork
 
-A job search engine with a narrow brief: anthropology, sociology, and the health-system
-work around them — Medicaid and managed care, payer operations, healthcare data
-administration, quality and patient experience, research coordination, public health.
+A job search engine with a narrow brief: health-system work — Medicaid and managed care,
+payer operations, healthcare data administration, quality and patient experience, research
+coordination, healthcare administration, public health. Anthropology, sociology and museum
+roles are kept off the job board; the Research tab covers that work instead.
 Remote, hybrid and on-site roles, with the Indianapolis metro as home.
 
 Fieldwork only reads sources that publish an API or open feed and permit this use.
@@ -14,9 +15,10 @@ asks for. See [SOURCES.md](SOURCES.md).
 1. **Fetch** from each enabled source and every employer board in `config.toml`.
 2. **Normalize** into one record: title, employer, place, work mode, employment type,
    seniority, pay, dates, plain-text description.
-3. **Classify** into nine lanes (`fieldwork/taxonomy.py`). A job needs a title hit or a
+3. **Classify** into seven lanes (`fieldwork/taxonomy.py`). A job needs a title hit or a
    matching federal occupational series to get in; description hits only add lanes.
-   Clinical-licence roles, engineering, sales and similar are excluded by title.
+   Clinical-licence roles, engineering, sales, and anthropology, sociology and museum
+   titles are excluded by title.
 4. **De-duplicate** across sources, preferring the employer's own board, then USAJOBS,
    then aggregators; the others are kept in `also_on`.
 5. **Flag**: staffing intermediaries, reposts, stale (45+ days), closing soon, no salary,
@@ -59,7 +61,7 @@ SmartRecruiters and Workable boards are supported.
 
 ## The site
 
-`site/index.html` is the Codebook: the nine lanes as a qualitative codebook on the left,
+`site/index.html` is the Codebook: the seven lanes as a qualitative codebook on the left,
 coded listings on the right, case attributes (work mode, near home, permanent only,
 step up, staffing firms, pay floor, listing age) as filters, a code-by-attribute matrix,
 and memos (status and notes per listing, kept in the browser, exportable as JSON).

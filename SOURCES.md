@@ -24,9 +24,9 @@ back to every source, and never resubmits listings to other job boards or search
 |---|---|
 | Indeed | API access is for employers and integration partners, granted case by case; the site terms bind any access, including automated access |
 | LinkedIn, Glassdoor, ZipRecruiter, Monster | No public job-search API; their terms prohibit scraping |
-| AAA Anthropology Careers & Employment, AHIMA Career Assist, ASA Job Bank | No public feed confirmed. Linked from the app as saved searches until a feed or permission is confirmed |
+| AAA Anthropology Careers & Employment, AHIMA Career Assist, ASA Job Bank | No public feed confirmed. AHIMA is linked from the Sources tab; AAA and ASA are linked from the Research tab, since anthropology and sociology roles are kept off the job board |
 
-## Research opportunities (anthropology lane)
+## Research opportunities (Research tab)
 
 | Source | Access | What it adds |
 |---|---|---|

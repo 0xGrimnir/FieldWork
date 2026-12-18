@@ -25,13 +25,12 @@ terms = [
   "health information management", "data integrity healthcare", "data governance healthcare",
   "HEDIS", "quality improvement healthcare", "patient experience",
   "research coordinator", "IRB", "informed consent",
-  "anthropology", "ethnographic", "sociology", "survey research", "program evaluation",
   "health literacy", "health equity", "healthcare operations manager",
 ]
 himalayas_pages = 2
 usajobs_keywords = ["Medicaid", "health literacy", "informed consent", "health system specialist"]
 # Jobicy keyword search: commas mean OR.
-jobicy_tag = "medicaid,healthcare,health plan,claims,research coordinator,patient experience,health equity,anthropology,sociology,data governance"
+jobicy_tag = "medicaid,healthcare,health plan,claims,research coordinator,patient experience,health equity,data governance"
 jooble_max_terms = 6
 
 # Employer boards, read straight from their applicant tracking system.
@@ -50,7 +49,8 @@ name = "Clover Health"
 
 
 [opportunities]
-# Research opportunities in the anthropology lane (see fieldwork/opportunities.py).
+# Research tab: anthropology, sociology and museum opportunities (see fieldwork/opportunities.py).
+# These are kept out of the job board on purpose.
 enabled = ["grantsgov", "aaa", "zooniverse"]
 curated_file = "opportunities.toml"
 # Grants.gov keyword searches, limited to opportunities individuals may apply for.

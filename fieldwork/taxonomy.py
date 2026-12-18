@@ -79,22 +79,6 @@ LANES: tuple[Lane, ...] = (
         usajobs_series=("0601",),
     ),
     Lane(
-        "anthropology", "Anthropology", 0.8,
-        _rx(r"anthropolog", r"ethnograph", r"archa?eolog", r"cultural resources?",
-            r"\bmuseum\b", r"\bcurator", r"collections (manager|specialist)", r"\bregistrar\b",
-            r"qualitative research"),
-        _rx(r"anthropolog", r"ethnograph", r"qualitative (research|methods)"),
-        usajobs_series=("0190", "0193", "1015", "1016"),
-    ),
-    Lane(
-        "sociology", "Sociology & social research", 0.75,
-        _rx(r"sociolog", r"social scien", r"demograph", r"survey (research|methodolog|scientist|analyst)",
-            r"social research", r"program evaluat", r"evaluation (specialist|analyst|associate)",
-            r"mixed[- ]methods"),
-        _rx(r"sociolog", r"survey (design|research)", r"mixed[- ]methods", r"program evaluation"),
-        usajobs_series=("0184", "0101"),
-    ),
-    Lane(
         "health-admin", "Healthcare administration", 0.8,
         _rx(r"health(care)? (administrat|operations|services manager)", r"practice (manager|administrator)",
             r"(operations|program|project) (manager|coordinator|specialist|lead)",
@@ -132,12 +116,6 @@ CODEBOOK = {
     "research": ("RES", "Running studies and protecting the people in them.",
                  "Title names a research coordinator, associate, analyst or manager, study coordination, clinical research, the IRB, human subjects protection or informed consent.",
                  "Laboratory bench science."),
-    "anthropology": ("ANT", "Applied, medical and cultural anthropology, ethnography and museum work.",
-                     "Title names anthropology, ethnography, archaeology, cultural resources, a museum, curator, collections or registrar, or qualitative research.",
-                     "Nothing beyond the global exclusions."),
-    "sociology": ("SOC", "Social research: surveys, demography, evaluation and mixed methods.",
-                  "Title names sociology, social science, demography, survey research, social research, program evaluation or mixed methods, or the federal series is 0184 or 0101.",
-                  "Nothing beyond the global exclusions."),
     "health-admin": ("ADM", "Running health organisations, programs and practices.",
                      "Title names healthcare administration or operations, a practice manager, or a program, project or operations role, in a health setting.",
                      "Clinical management that requires a licence."),
@@ -162,6 +140,9 @@ EXCLUDE_TITLE = _rx(
     r"\b(driver|warehouse|cashier|cook|housekeep|janitor|security officer|cdl)\b",
     r"\b(sales representative|account executive|business development representative|insurance agent)\b",
     r"\bcommission only\b",
+    # Anthropology, sociology and museum work live in the Research tab, not the job board.
+    r"anthropolog", r"ethnograph", r"archa?eolog", r"sociolog", r"\bmuseums?\b", r"\bcurat(or|orial)\b",
+    r"cultural resources?",
 )
 
 # Descriptions that require a clinical license she doesn't hold.
@@ -185,7 +166,7 @@ PROFILE_TERMS = _rx(
     r"\bmedicaid\b", r"\bltss\b", r"\bpayer\b", r"health plan", r"\bclaims\b", r"\benrollment\b",
     r"informed consent", r"health literacy", r"\birb\b", r"human subjects", r"\bciti\b",
     r"data integrity", r"data governance", r"qualitative", r"mixed[- ]methods", r"\bsurvey\b",
-    r"medical anthropolog", r"\bmba\b", r"\bdba\b", r"patient experience", r"quality improvement",
+    r"\bmba\b", r"\bdba\b", r"patient experience", r"quality improvement",
     r"elderly|older adults|aging", r"disabilit", r"health equity",
 )
 
