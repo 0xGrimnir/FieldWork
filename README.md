@@ -23,8 +23,11 @@ asks for. See [SOURCES.md](SOURCES.md).
    then aggregators; the others are kept in `also_on`.
 5. **Flag**: staffing intermediaries, reposts, stale (45+ days), closing soon, no salary,
    estimated salary, below the salary floor, licence required.
-6. **Score** fit 0–100 with written reasons: lane, profile terms, a step past coordinator
-   level, remote or near home, permanent over contract, disclosed pay.
+6. **Score** fit 0–100 against her record in `profile.toml` (`fieldwork/fit.py`). Each job
+   lists the strands of her record it asks for, with the line that backs each one up, and
+   the gaps: credentials, licences, tools or years it asks for that her record doesn't show.
+   A credential she is sitting shows as sitting, not as a gap. Step-ups from coordinator
+   score above lateral moves, and a step-up her record already supports is marked.
 7. **Write** `data/jobs.json`, `data/market.json` (per-lane volume, work-mode mix, pay
    medians, top employers), `data/history.jsonl` (one line a day) and `data/run.json`
    (what each source returned or why it was skipped).
@@ -34,6 +37,10 @@ asks for. See [SOURCES.md](SOURCES.md).
    calls and source networks from the hand-checked `press.toml`. Each item is either in
    her field or in the secondary medical-anthropology lane. Anything that touches her
    employer or payer practice is flagged for an employer-policy check, never hidden.
+9. **Partners** (`fieldwork/partners.py`): organizations that could host her Applied
+   Doctoral Project, written to `data/partners.json`. Hand-researched organizations in
+   `partners.toml` carry problems she could take on there and a conflict-of-interest note;
+   live Indiana nonprofits on her topics come from ProPublica's Nonprofit Explorer API.
 
 ## Run it
 
@@ -70,7 +77,10 @@ SmartRecruiters and Workable boards are supported.
 `site/index.html` is the Codebook: the seven lanes as a qualitative codebook on the left,
 coded listings on the right, case attributes (work mode, near home, permanent only,
 step up, staffing firms, pay floor, listing age) as filters, a code-by-attribute matrix,
-and memos (status and notes per listing, kept in the browser, exportable as JSON). The
+and memos (status and notes per listing, kept in the browser, exportable as JSON). Current pay
+and the signature used in draft emails are entered on the page and kept in the browser
+only; they never enter the repository. The Partners tab ranks possible Applied Doctoral
+Project hosts and drafts a first email for each. The
 Press tab lists the on-the-record opportunities by kind, with medical anthropology in a
 separate section below, and the Research tab covers field schools, grants and calls for
 papers.

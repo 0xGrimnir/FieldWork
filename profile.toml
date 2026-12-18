@@ -1,0 +1,311 @@
+# The record Fieldwork scores jobs against.
+#
+# Everything here is professional history that is already public on her LinkedIn
+# profile. Nothing private belongs in this file, because the repository is public:
+# no pay, no notes, no contact details. Private settings (current pay, outreach
+# signature) are entered on the site and stay in her browser.
+#
+# Years are approximate and counted from role dates, through December 2026.
+
+[profile]
+# The level she holds now, and the levels that count as a step up.
+current_level = "coordinator"
+step_up_levels = ["specialist", "senior", "lead", "manager"]
+stretch_levels = ["director"]
+# Total years in health-plan and health-system administrative work, used when a
+# posting asks for years of "healthcare experience" without naming a domain.
+health_admin_years = 6.1
+degrees = ["MBA", "BA Anthropology", "BA Sociology"]
+degree_in_progress = "DBA, Healthcare Administration (expected 2029)"
+
+# ---------------------------------------------------------------- evidence
+# Each block is one strand of her record. `pattern` is matched against a job's
+# title and description (case-insensitive). `weight` is how strongly a match
+# counts toward fit. `record` is what the page shows as the reason.
+
+[[evidence]]
+id = "provider-data"
+label = "Provider data"
+record = "About five years as provider data SME at IU Health Plans, plus provider data for Centene's Indiana Medicaid plan"
+years = 4.8
+weight = 10
+pattern = 'provider data|provider (enrollment|maintenance|file|directory|roster|network data)|network (data|management|operations)|credentialing|\bcaqh\b|\bnpdb\b|directory (accuracy|audit|data)'
+
+[[evidence]]
+id = "payer-ops"
+label = "Health plan operations"
+record = "Payer-side work across Commercial, Exchange, Medicare and Medicaid lines since 2015"
+years = 6.1
+weight = 8
+pattern = 'health plans?\b|\bpayers?\b|managed care|claims? (resolution|operations|processing|research)|\bpends?\b|member services|lines of business'
+
+[[evidence]]
+id = "medicaid"
+label = "Indiana Medicaid managed care"
+record = "Medicaid managed care for Centene, Humana and UnitedHealthcare plans in Indiana"
+years = 1.7
+weight = 9
+pattern = '\bmedicaid\b|\bfssa\b|\bompp\b|hoosier (healthwise|care connect)|healthy indiana plan|\bmco\b|dual[- ]eligible|\bd-?snp\b'
+
+[[evidence]]
+id = "ltss"
+label = "LTSS and HCBS waivers"
+record = "Indiana PathWays for Aging: HCBS waiver records, attendant care and homemaker authorizations, incident follow-up"
+years = 1.3
+weight = 10
+pattern = '\bltss\b|long[- ]term services|\bhcbs\b|home and community[- ]based|\bwaiver\b|pathways|attendant care|homemaker|personal care services|aging (and|&) disability'
+
+[[evidence]]
+id = "prior-auth"
+label = "Prior authorization and utilization management support"
+record = "Supports a utilization management review team: intake, re-authorizations, requests for information, outcomes tracking"
+years = 0.8
+weight = 7
+pattern = 'prior auth|utilization (management|review)|\bum\b|authorization (requests?|intake|processing)|re-?authorization|secondary review|medical necessity review'
+
+[[evidence]]
+id = "notices"
+label = "Member notices and correspondence"
+record = "Drafts and processes notice-of-action and denial letters within CMS and state timelines"
+years = 0.8
+weight = 7
+pattern = 'notices? of action|\bnoa\b|denial letters?|\bnabd\b|member (correspondence|letters|notices)|adverse benefit determination|correspondence'
+
+[[evidence]]
+id = "incidents"
+label = "Critical incident reporting"
+record = "Followed up reportable and critical incidents for an Indiana Medicaid plan, including abuse, neglect and exploitation reporting to the state"
+years = 0.5
+weight = 8
+pattern = 'critical incidents?|reportable incidents?|incident (reporting|management|follow[- ]up|review)|abuse,? neglect|\bane\b|exploitation|adult protective'
+
+[[evidence]]
+id = "quality"
+label = "Quality improvement and HEDIS"
+record = "Quality Improvement Coordinator; validated HEDIS data and supported directory audits at IU Health Plans"
+years = 4.9
+weight = 9
+pattern = '\bhedis\b|\bncqa\b|quality (improvement|assurance|program|measures?|audits?)|\bcahps\b|\bstars?\b ratings?|accreditation|performance improvement'
+
+[[evidence]]
+id = "lean"
+label = "Lean and process improvement"
+record = "Lean Six Sigma Green/A3 Thinking (2016) and Lean Bronze (2018); led Pareto huddles and mapped workflows"
+years = 4.4
+weight = 8
+pattern = '\blean\b|six sigma|green belt|\ba3\b|process improvement|continuous improvement|root cause|pareto|kaizen|workflow (design|mapping|analysis)|process mapping'
+
+[[evidence]]
+id = "documentation"
+label = "SOPs and process documentation"
+record = "Wrote and maintained SOPs, Visio workflows and compliance documentation drafts"
+years = 4.4
+weight = 6
+pattern = '\bsops?\b|standard operating procedures?|desk (procedures|guides)|policies and procedures|process documentation|job aids?|\bvisio\b'
+
+[[evidence]]
+id = "data-quality"
+label = "Data quality and integrity"
+record = "Data-quality surveys, migration testing and audit work on provider and member data"
+years = 4.4
+weight = 8
+pattern = 'data (quality|integrity|accuracy|validation|governance|stewardship|cleans?ing|reconciliation|migration)|audit(s|ing)? (data|records)|discrepanc'
+
+[[evidence]]
+id = "training"
+label = "Training and teaching"
+record = "Cross-trained colleagues across time zones; taught healthcare and business courses for Kelly Education (2023 to 2026)"
+years = 2.7
+weight = 6
+pattern = 'train(ing|er|s) (new|staff|colleagues|team)|cross[- ]train|onboard(ing)? (new|staff)|facilitat|curriculum|instruct(or|ion)|educator'
+
+[[evidence]]
+id = "supervision"
+label = "Supervising a team"
+record = "Assistant Manager overseeing about 20 associates: hiring, scheduling, training and performance (2019 to 2020)"
+years = 1.4
+weight = 7
+pattern = 'supervis(e|ing|ory)|people (leader|management)|direct reports|lead (a|the) team|team lead|manage (a )?team|staff (supervision|scheduling)'
+
+[[evidence]]
+id = "research"
+label = "Research and human subjects"
+record = "CITI-certified; adolescent consent research at the IU School of Medicine; HeaLSS health literacy study (Zenodo, 2026)"
+years = 2.0
+weight = 8
+pattern = 'human subjects|informed consent|\birb\b|\bciti\b|research (coordinat|assistant|associate|protocol)|redcap|qualitative|mixed[- ]methods|literature review'
+
+[[evidence]]
+id = "survey"
+label = "Survey research"
+record = "CATI interviewer on the CDC BRFSS (2013 and 2023) and the 2013 Adult Tobacco Study"
+years = 1.0
+weight = 5
+pattern = '\bsurveys?\b|\bcati\b|\bbrfss\b|questionnaire|data collection|interview(ing|er)'
+
+[[evidence]]
+id = "health-literacy"
+label = "Health literacy"
+record = "First author of the HeaLSS Insight Tool on health literacy confidence versus measured literacy"
+years = 1.0
+weight = 9
+pattern = 'health literacy|plain language|readability|reading level|teach[- ]back|member (education|materials)|patient education materials'
+
+[[evidence]]
+id = "experience"
+label = "Patient and member experience"
+record = "The Beryl Institute member; sitting the CPXP exam in April 2027"
+years = 0.5
+weight = 7
+pattern = 'patient experience|member experience|\bpx\b|customer experience|service recovery|grievances?|complaints'
+
+[[evidence]]
+id = "compliance"
+label = "Compliance and HIPAA"
+record = "Works to CMS, state and HIPAA standards and turnaround times"
+years = 6.1
+weight = 5
+pattern = '\bhipaa\b|\bcms\b (standards|requirements|regulations)|regulatory (requirements|compliance)|turnaround times?|\btat\b|compliance (standards|requirements|monitoring)'
+
+[[evidence]]
+id = "analysis"
+label = "Strategic and financial analysis"
+record = "MBA (4.0 GPA) with a strategic analysis capstone: ratios, WACC, PESTEL, Five Forces, VRIO and SWOT"
+years = 1.0
+weight = 5
+pattern = 'strategic (analysis|planning)|business case|financial analysis|cost[- ]benefit|\broi\b|market analysis|swot'
+
+[[evidence]]
+id = "systems"
+label = "Systems you already use"
+record = "ICUE, CommunityCare, GuidingCare, Portico, HealthEdge, MSOW/Apogee, Doc360, SharePoint, Access, Visio, JIRA and REDCap"
+years = 6.1
+weight = 9
+pattern = '\bicue\b|communitycare|guidingcare|\bportico\b|healthedge|\bmsow\b|apogee|doc360|sharepoint|ms access|microsoft access|\bjira\b|redcap|\bvisio\b'
+
+# ---------------------------------------------------------------- credentials
+# Certifications and licences a posting might ask for, and where she stands.
+# status: held | sitting | none
+
+[[credential]]
+id = "cphq"
+label = "CPHQ"
+pattern = '\bcphq\b|certified professional in healthcare quality'
+status = "sitting"
+note = "planned for Q1 2027"
+
+[[credential]]
+id = "cpxp"
+label = "CPXP"
+pattern = '\bcpxp\b|certified patient experience professional'
+status = "sitting"
+note = "exam registered for April 2027"
+
+[[credential]]
+id = "lean"
+label = "Lean Six Sigma"
+pattern = 'six sigma (green|yellow) belt|lean six sigma|\blssgb\b|green belt'
+status = "held"
+note = "Green/A3 Thinking, 2016"
+
+[[credential]]
+id = "black-belt"
+label = "Six Sigma Black Belt"
+pattern = 'black belt'
+status = "none"
+note = ""
+
+[[credential]]
+id = "coding"
+label = "Medical coding certification"
+pattern = '\bcpc\b|\bccs\b|\bcca\b|certified (professional )?coder|coding certification'
+status = "none"
+note = ""
+
+[[credential]]
+id = "him"
+label = "RHIA or RHIT"
+pattern = '\brhia\b|\brhit\b'
+status = "none"
+note = ""
+
+[[credential]]
+id = "chda"
+label = "CHDA"
+pattern = '\bchda\b'
+status = "none"
+note = ""
+
+[[credential]]
+id = "pmp"
+label = "PMP"
+pattern = '\bpmp\b|project management professional'
+status = "none"
+note = ""
+
+[[credential]]
+id = "cpcs"
+label = "CPCS or CPMSM"
+pattern = '\bcpcs\b|\bcpmsm\b'
+status = "none"
+note = ""
+
+[[credential]]
+id = "ccm"
+label = "CCM"
+pattern = '\bccm\b|certified case manager'
+status = "none"
+note = ""
+
+[[credential]]
+id = "chc"
+label = "CHC"
+pattern = '\bchc\b|certified in healthcare compliance'
+status = "none"
+note = ""
+
+[[credential]]
+id = "cip"
+label = "CIP"
+pattern = '\bcip\b|certified ip professional|certified irb professional'
+status = "none"
+note = ""
+
+[[credential]]
+id = "ccrp"
+label = "CCRP or CCRC"
+pattern = '\bccrp\b|\bccrc\b'
+status = "none"
+note = ""
+
+# ---------------------------------------------------------------- tools she hasn't shown
+# Named tools a posting may require that are not on her record. Shown as gaps,
+# never used to drop a job.
+
+[[tool_gap]]
+label = "SQL"
+pattern = '\bsql\b'
+
+[[tool_gap]]
+label = "Tableau"
+pattern = '\btableau\b'
+
+[[tool_gap]]
+label = "Power BI"
+pattern = 'power ?bi\b'
+
+[[tool_gap]]
+label = "SAS"
+pattern = '\bsas\b'
+
+[[tool_gap]]
+label = "Python"
+pattern = '\bpython\b'
+
+[[tool_gap]]
+label = "Epic"
+pattern = '\bepic\b'
+
+[[tool_gap]]
+label = "Facets"
+pattern = '\bfacets\b'

@@ -18,9 +18,9 @@ from pathlib import Path
 from .model import (Job, annualize, infer_seniority, infer_work_mode, norm_key, parse_salary,
                     stable_id)
 from .net import FetchError
-from . import opportunities, press
+from . import fit, opportunities, partners, press
 from .sources import apis, ats
-from .taxonomy import (INDY_METRO, LANE_BY_ID, PROFILE_TERMS, REQUIRES_LICENSE, STAFFING_FIRMS,
+from .taxonomy import (INDY_METRO, LANE_BY_ID, REQUIRES_LICENSE, STAFFING_FIRMS,
                        STAFFING_PHRASES, classify, codebook)
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,8 +34,6 @@ SOURCES = {
 PRIORITY = {"greenhouse": 0, "lever": 0, "ashby": 0, "smartrecruiters": 0, "workable": 0,
             "usajobs": 1, "themuse": 2, "himalayas": 3, "remotive": 4, "jobicy": 5,
             "remoteok": 6, "adzuna": 7, "jooble": 8}
-STEP_UP = {"lead": 15, "manager": 15, "senior": 10, "specialist": 8, "director": 6,
-           "coordinator": 3, "unknown": 4, "intern": 0}
 _CITY_ST = re.compile(r"([A-Za-z .'-]+),\s*([A-Z]{2})\b")
 
 
@@ -137,37 +135,12 @@ def apply_history(jobs: list[Job], seen: dict, today: datetime) -> dict:
 
 # ------------------------------------------------------------------ fit
 
-def score(job: Job, cfg: dict) -> None:
-    prefs = cfg.get("profile", {})
-    reasons: list[str] = []
-    lane_pts = max(LANE_BY_ID[l].weight * s for l, s in job.lanes.items()) * 40
-    top = max(job.lanes, key=lambda l: LANE_BY_ID[l].weight * job.lanes[l])
-    reasons.append(f"{LANE_BY_ID[top].label}")
-    terms = {m.group(0).lower() for m in PROFILE_TERMS.finditer(f"{job.title} {job.description}")}
-    term_pts = min(len(terms) * 4, 20)
-    if terms:
-        reasons.append("mentions " + ", ".join(sorted(terms)[:4]))
-    step = STEP_UP.get(job.seniority, 4)
-    if job.seniority in ("lead", "manager", "senior"):
-        reasons.append(f"{job.seniority}-level: a step past coordinator")
-    place = 0
-    if job.work_mode == "remote" or job.near_home:
-        place = 10
-        reasons.append("remote" if job.work_mode == "remote" else f"{job.city}, IN")
-    elif job.work_mode == "hybrid" and job.state.upper() == "IN":
-        place = 8
-    perm = {"permanent": 10, "unknown": 5, "part_time": 2, "contract": 2, "temporary": 2}.get(job.employment, 0)
-    if job.employment == "permanent":
-        reasons.append("permanent")
-    pay = 5 if job.salary_min is not None and not job.salary_estimated else 0
-    floor = prefs.get("salary_floor")
-    if floor and job.salary_max is not None and annualize(job.salary_max, job.salary_period) < floor:
-        pay -= 10
-        job.flags.append("below-floor")
-    penalty = (5 if job.staffing_agency else 0) + (20 if job.requires_license else 0) \
-        + (5 if "stale" in job.flags else 0) + (3 if "reposted" in job.flags else 0)
-    job.fit = max(0, min(100, round(lane_pts + term_pts + step + place + perm + pay - penalty)))
-    job.fit_reasons = reasons[:5]
+def score(job: Job, cfg: dict, profile: "fit.Profile | None" = None) -> None:
+    fit.score(job, cfg, profile or load_profile_for(cfg))
+
+
+def load_profile_for(cfg: dict) -> "fit.Profile":
+    return fit.load_profile(ROOT / cfg.get("profile", {}).get("file", "profile.toml"))
 
 
 # ------------------------------------------------------------------ market
@@ -224,8 +197,9 @@ def run(cfg: dict, out: Path, only: set[str] | None = None) -> dict:
     seen_path = out / "seen.json"
     seen = json.loads(seen_path.read_text()) if seen_path.exists() else {}
     seen = apply_history(jobs, seen, today)
+    profile = load_profile_for(cfg)
     for j in jobs:
-        score(j, cfg)
+        score(j, cfg, profile)
     jobs.sort(key=lambda j: j.posted_at or "", reverse=True)
     jobs.sort(key=lambda j: -j.fit)               # stable: newest first within a score
 
@@ -260,6 +234,13 @@ def run(cfg: dict, out: Path, only: set[str] | None = None) -> dict:
         (out / "press.json").write_text(json.dumps([o.to_dict() for o in pitems], indent=1))
         pseen_path.write_text(json.dumps(pseen))
         run_info["press"] = {"kept": len(pitems), "sources": pstatus}
+    if "partners" in cfg and (not only or "partners" in only):
+        aseen_path = out / "partners_seen.json"
+        aseen = json.loads(aseen_path.read_text()) if aseen_path.exists() else {}
+        pdata, astatus = partners.collect(cfg, ROOT, aseen)
+        (out / "partners.json").write_text(json.dumps(pdata, indent=1))
+        aseen_path.write_text(json.dumps(aseen))
+        run_info["partners"] = {"orgs": len(pdata["orgs"]), "prospects": len(pdata["prospects"]), "sources": astatus}
     (out / "run.json").write_text(json.dumps(run_info, indent=1))
     return run_info
 

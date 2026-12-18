@@ -126,6 +126,16 @@ fieldset .opts{display:flex;flex-wrap:wrap;gap:4px 20px;grid-column:2}
 .facts span+span::before{content:"·";margin-right:14px;color:var(--rule-strong)}
 .why{margin:10px 0 0;font:italic 400 15px/22px var(--serif);color:var(--ink-2)}
 .why b{font-style:normal;font:500 11px/22px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+.fitwhy{margin:10px 0 0;font:400 15px/22px var(--serif)}
+.fitwhy b,.gaps b{font:500 11px/22px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-right:6px;color:var(--ink-2)}
+.fitwhy details{display:inline}
+.fitwhy summary{display:inline;cursor:pointer;font:400 13px/22px var(--sans);color:var(--ink-2);text-decoration:underline;text-underline-offset:3px;margin-left:8px}
+.fitwhy summary::-webkit-details-marker{display:none}
+.fitwhy ul{margin:8px 0 4px;padding:0 0 0 18px;font:400 14px/21px var(--serif);color:var(--ink-2);max-width:72ch}
+.fitwhy li b{color:var(--ink);text-transform:none;letter-spacing:0;font:500 14px/21px var(--serif);margin-right:4px}
+.gaps{margin:6px 0 0;font:400 14px/21px var(--serif);color:var(--ink-2)}
+.stepup{display:inline-block;margin:8px 0 0;font:600 11px/20px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border-top:1px solid var(--accent)}
+.raise{color:var(--accent)}
 .flags{margin:6px 0 0;font:400 13px/20px var(--sans);color:var(--ink-2)}
 .flags span::before{content:"† ";font-family:var(--serif);color:var(--accent)}
 .flags span+span{margin-left:14px}
@@ -191,6 +201,28 @@ td.s{text-align:left;font:500 13px/20px var(--sans)}
 .opp dt{font:500 11px/22px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
 .opp dd{margin:0}
 .press-second{margin-top:72px!important;padding-top:24px;border-top:1px solid var(--ink)}
+.adp{display:grid;grid-template-columns:1fr 1fr;gap:8px 48px;margin:0 0 8px;padding:20px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+.adp h4{margin:0 0 6px;font:600 12px/20px var(--sans);letter-spacing:.12em;text-transform:uppercase}
+.adp ul{margin:0;padding:0 0 0 18px;font:400 15px/23px var(--serif)}
+.adp details{grid-column:1/-1;font:400 14px/21px var(--serif);color:var(--ink-2)}
+.adp summary{cursor:pointer;font:500 13px/22px var(--sans);color:var(--ink)}
+.sig{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:flex-end;padding:12px 0 8px}
+.sig label{display:flex;flex-direction:column;font:500 11px/18px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.sig input{min-width:200px;border:0;border-bottom:1.5px solid var(--ink);background:transparent;padding:4px 0;font:400 16px/24px var(--serif);text-transform:none;letter-spacing:0;color:var(--ink)}
+.sig .note{font:400 13px/20px var(--sans);color:var(--ink-2)}
+.org .std{font:400 28px/32px var(--mono);font-variant-numeric:tabular-nums}
+.org .std small{display:block;font:500 11px/18px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.org .probs{margin:10px 0 0;padding:0;list-style:none;font:400 15px/22px var(--serif)}
+.org .probs li{padding:2px 0}
+.org .probs input{margin-right:8px;accent-color:var(--accent)}
+.org .conflict{margin:10px 0 0;font:400 14px/21px var(--serif);color:var(--ink-2)}
+.org .conflict b{font:600 11px/21px var(--sans);letter-spacing:.1em;text-transform:uppercase;margin-right:6px}
+.org .conflict.high b,.org .conflict.medium b{color:var(--accent)}
+.draft{margin:12px 0 0}
+.draft textarea{width:100%;min-height:340px;border:1px solid var(--rule);background:#FBF9F4;padding:14px;font:400 15px/23px var(--serif);color:var(--ink)}
+.draft .btnrow{margin:8px 0 0}
+#prospects td.l a{text-decoration:none}#prospects td.l a:hover{text-decoration:underline}
+@media (max-width:640px){.adp{grid-template-columns:1fr}.sig input{min-width:0;width:100%}.sig label{width:100%}}
 .opp .sum{margin:10px 0 0;font:400 15px/22px var(--serif);color:var(--ink-2);max-width:72ch}
 @media (max-width:640px){.opp{grid-template-columns:1fr}.due{margin-bottom:8px}.opp dl{grid-template-columns:1fr}}
 
@@ -241,6 +273,7 @@ details.book>summary::-webkit-details-marker{display:none}
     <button role="tab" data-to="segments" aria-selected="true">Coded segments</button>
     <button role="tab" data-to="matrix" aria-selected="false">Matrix</button>
     <button role="tab" data-to="press" aria-selected="false">Press</button>
+    <button role="tab" data-to="partners" aria-selected="false">Partners</button>
     <button role="tab" data-to="research" aria-selected="false">Research</button>
     <button role="tab" data-to="memos" aria-selected="false">Memos</button>
     <button role="tab" data-to="sources" aria-selected="false">Sources</button>
@@ -281,6 +314,14 @@ details.book>summary::-webkit-details-marker{display:none}
               </div>
               <div class="opts" id="nopay"></div>
               <div class="note">Hourly pay is annualized at 2,080 hours. A listing passes when the top of its range meets the floor. Set 0 to turn it off.</div>
+              <div class="opts">
+                <div class="money">
+                  <label for="current-pay" class="quiet" style="font:500 13px/20px var(--sans);margin-right:8px">Current pay</label>
+                  <span class="mono">$</span><input id="current-pay" inputmode="decimal" autocomplete="off" placeholder="—">
+                  <select id="current-period" aria-label="Current pay period" style="background:transparent;border:0;border-bottom:1px solid var(--rule);font:500 13px/20px var(--sans)"><option value="hour">an hour</option><option value="year">a year</option></select>
+                </div>
+              </div>
+              <div class="note">Kept in this browser only. Each listing then shows the raise it would mean.</div>
             </fieldset>
             <fieldset><legend>Listing</legend><div class="opts" id="listing"></div></fieldset>
             <fieldset><legend>Find</legend><div class="opts" style="display:block"><label class="sr" for="find">Find words in segments</label><input class="find" id="find" type="search" placeholder="employer, title, word…"></div></fieldset>
@@ -322,6 +363,31 @@ details.book>summary::-webkit-details-marker{display:none}
       <h2 class="press-second">Medical anthropology</h2>
       <p class="lede">A secondary lane for the same kinds of opportunity in medical anthropology. Field schools, grants and calls for papers stay on the Research tab.</p>
       <div id="press-hobby"></div>
+    </div>
+  </section>
+
+  <!-- Partners: Applied Doctoral Project -->
+  <section data-view="partners">
+    <div class="page wide">
+      <h2>Partner organizations</h2>
+      <p class="lede">Organizations that could host your Applied Doctoral Project, ranked by how well their problems meet your record, how likely they are to say yes, and how far they sit from your contract work. Each one comes with problems you could take on there and a draft first email.</p>
+      <div class="adp" id="adp-terms"></div>
+      <h3 class="opp-group">Ways in</h3>
+      <ul class="boards" id="adp-channels"></ul>
+      <h3 class="opp-group">Your signature for drafts</h3>
+      <div class="sig">
+        <label>Name<input id="sig-name" autocomplete="name"></label>
+        <label>Email<input id="sig-email" type="email" autocomplete="email"></label>
+        <label>Phone<input id="sig-phone" type="tel" autocomplete="tel"></label>
+        <span class="note">Kept in this browser only.</span>
+      </div>
+      <div id="partner-list"></div>
+      <h2 class="press-second">Outside your field</h2>
+      <p class="lede">Organizations that fit your other interests. Ask the Research Chair whether the problem suits a Healthcare Administration DBA before reaching out.</p>
+      <div id="partner-hobby"></div>
+      <h2 class="press-second">More Indiana nonprofits on your topics</h2>
+      <p class="lede">Found each morning in IRS data through ProPublica's Nonprofit Explorer and sized by revenue. These haven't been researched by hand, so read each one before reaching out.</p>
+      <div style="overflow-x:auto"><table id="prospects"></table></div>
     </div>
   </section>
 
@@ -383,6 +449,7 @@ const JOBS = DATA.jobs || [], MARKET = DATA.market || {}, RUN = DATA.run || {}, 
 const BOOK = MARKET.codebook || [];
 const OPPS = DATA.opportunities || [];
 const PRESS = DATA.press || [];
+const PARTNERS = DATA.partners || {};
 const ORDER = BOOK.map(c => c.id);
 const CODE = Object.fromEntries(BOOK.map(c => [c.id, c]));
 const FLOOR_DEFAULT = (MARKET.settings && MARKET.settings.salary_floor) || 55000;
@@ -403,11 +470,15 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
 const DEFAULT_F = { codes: ORDER.slice(), modes: ["remote", "hybrid", "onsite", "unknown"], near: false,
-  permanent: false, stepUp: false, hideStaffing: false, floor: FLOOR_DEFAULT, keepNoPay: true,
+  permanent: false, stepUp: false, qualified: false, raiseOnly: false, hideStaffing: false, floor: FLOOR_DEFAULT, keepNoPay: true,
   hideStale: false, hideRepost: false, q: "", sort: "salience" };
 let F = Object.assign({}, DEFAULT_F, store.get("fieldwork.filters.v1", {}));
 F.codes = F.codes.filter(c => CODE[c]);
 let MEMOS = store.get("fieldwork.memos.v1", {});
+// Private settings stay in this browser and never enter the repository.
+let PRIV = Object.assign({ pay: null, period: "hour", name: "", email: "", phone: "" }, store.get("fieldwork.private.v1", {}));
+const currentAnnual = () => PRIV.pay ? (PRIV.period === "hour" ? PRIV.pay * 2080 : PRIV.pay) : null;
+const raiseOf = j => { const c = currentAnnual(), p = topPay(j); return c && p ? Math.round(100 * (p - c) / c) : null; };
 let shown = 40;
 
 /* ---------- small helpers ---------- */
@@ -443,6 +514,8 @@ const TESTS = {
   near: j => !F.near || j.near_home,
   permanent: j => !F.permanent || j.employment === "permanent",
   stepUp: j => !F.stepUp || STEP_UP.has(j.seniority),
+  qualified: j => !F.qualified || j.flags.includes("qualified-step-up"),
+  raiseOnly: j => { if (!F.raiseOnly || !currentAnnual()) return true; const r = raiseOf(j); return r == null ? F.keepNoPay : r > 0; },
   hideStaffing: j => !F.hideStaffing || !j.staffing_agency,
   floor: j => { const p = topPay(j); return p == null ? F.keepNoPay : !(F.floor > 0) || p >= F.floor; },
   hideStale: j => !F.hideStale || !j.flags.includes("stale"),
@@ -451,7 +524,7 @@ const TESTS = {
             return (j.title + " " + j.company + " " + j.location + " " + (j.description || "")).toLowerCase().includes(s); }
 };
 const LABEL = { codes: "the codes you switched off", modes: "the work modes you cleared", near: "Near home only",
-  permanent: "Permanent only", stepUp: "Step up only", hideStaffing: "Hide staffing firms", floor: "the pay floor",
+  permanent: "Permanent only", stepUp: "Step up only", qualified: "Qualified step-ups only", raiseOnly: "Pays more than now", hideStaffing: "Hide staffing firms", floor: "the pay floor",
   hideStale: "Hide stale", hideRepost: "Hide reposts", q: "the search words" };
 const pass = (j, skip) => Object.entries(TESTS).every(([k, t]) => k === skip || t(j));
 const visible = () => JOBS.filter(j => pass(j));
@@ -519,9 +592,14 @@ function renderAttrs() {
   one("appt", "a-perm", "permanent", "Permanent only");
   const lv = document.getElementById("level"); lv.textContent = "";
   lv.append(opt("a-step", "Step up only (senior, lead, manager, director)", F.stepUp, countWith({ stepUp: true }), e => { F.stepUp = e.target.checked; apply(); }));
+  lv.append(opt("a-qual", "Step-ups your record already supports", F.qualified, countWith({ qualified: true }), e => { F.qualified = e.target.checked; apply(); }));
   lv.append(opt("a-staff", "Hide staffing firms", F.hideStaffing, countWith({ hideStaffing: true }), e => { F.hideStaffing = e.target.checked; apply(); }));
   const np = document.getElementById("nopay"); np.textContent = "";
   np.append(opt("a-nopay", "Keep listings with no stated pay", F.keepNoPay, null, e => { F.keepNoPay = e.target.checked; apply(); }));
+  if (currentAnnual()) np.append(opt("a-raise", "Only listings that pay more than now", F.raiseOnly, countWith({ raiseOnly: true }), e => { F.raiseOnly = e.target.checked; apply(); }));
+  const cp = document.getElementById("current-pay");
+  if (document.activeElement !== cp) cp.value = PRIV.pay ? (PRIV.period === "hour" ? PRIV.pay : fmt(PRIV.pay)) : "";
+  document.getElementById("current-period").value = PRIV.period;
   const ls = document.getElementById("listing"); ls.textContent = "";
   ls.append(opt("a-stale", "Hide stale (45+ days)", F.hideStale, countWith({ hideStale: true }), e => { F.hideStale = e.target.checked; apply(); }));
   ls.append(opt("a-repost", "Hide reposts", F.hideRepost, countWith({ hideRepost: true }), e => { F.hideRepost = e.target.checked; apply(); }));
@@ -546,7 +624,9 @@ function segment(j) {
   const pay = j.salary_min == null ? null :
     (j.salary_max && j.salary_max !== j.salary_min ? money(j.salary_min) + "–" + money(j.salary_max) : money(j.salary_min)) +
     (j.salary_period === "hour" ? " an hour" : " a year") + (j.salary_estimated ? " (est.)" : "");
-  const facts = [MODE[j.work_mode], EMP[j.employment], LEVEL[j.seniority], pay || "Pay not stated", age(j) ? "posted " + age(j) : ""].filter(Boolean);
+  const r = raiseOf(j);
+  const facts = [MODE[j.work_mode], EMP[j.employment], LEVEL[j.seniority], pay || "Pay not stated",
+    r != null ? h("span", { class: "raise" }, (r >= 0 ? "+" : "") + r + "% vs. now") : null, age(j) ? "posted " + age(j) : ""].filter(Boolean);
   const flags = [];
   if (j.staffing_agency) flags.push("staffing intermediary");
   if (j.flags.includes("reposted")) flags.push("reposted");
@@ -570,7 +650,10 @@ function segment(j) {
       h("h3", {}, link ? h("a", { href: link, target: "_blank", rel: "noopener" }, j.title) : j.title),
       h("p", { class: "who" }, [j.company, j.location].filter(Boolean).join(" · ")),
       h("p", { class: "facts" }, facts.map(f => h("span", {}, f))),
-      j.fit_reasons && j.fit_reasons.length ? h("p", { class: "why" }, h("b", {}, "Why coded"), j.fit_reasons.join("; ")) : null,
+      j.flags.includes("qualified-step-up") ? h("span", { class: "stepup" }, "A step up your record supports") : null,
+      fitWhy(j),
+      j.gaps && j.gaps.length ? h("p", { class: "gaps" }, h("b", {}, "Gaps"), j.gaps.join("; ")) : null,
+      j.fit_reasons && j.fit_reasons.length ? h("p", { class: "why" }, h("b", {}, "Coded"), j.fit_reasons.join("; ")) : null,
       flags.length ? h("p", { class: "flags" }, flags.map(f => h("span", {}, f))) : null,
       h("div", { class: "foot" },
         h("span", { class: "codes", title: codes.map(c => CODE[c].label).join(", ") }, codes.map(c => CODE[c].code).join(" ")),
@@ -584,6 +667,16 @@ function segment(j) {
       ORDER.map(c => h("i", { class: j.lanes[c] ? "on" : "" })))
   );
   return art;
+}
+function fitWhy(j) {
+  const s = j.strengths || [];
+  if (!s.length && !(j.credentials_held || []).length && !j.degree_note) return null;
+  const extra = (j.credentials_held || []).concat(j.degree_note ? [j.degree_note] : []);
+  return h("div", { class: "fitwhy" }, h("b", {}, "Why you fit"),
+    s.slice(0, 4).map(x => x.label).join("; ") || extra.join("; "),
+    h("details", {}, h("summary", {}, "the record"),
+      h("ul", {}, s.map(x => h("li", {}, h("b", {}, x.label + "."), " " + x.record)),
+        extra.map(x => h("li", {}, x)))));
 }
 function renderSegments(list) {
   const box = document.getElementById("segments"); box.textContent = "";
@@ -824,6 +917,108 @@ function pressRow(o) {
           o.source === "curated" && o.checked ? " · checked " + dshort(o.checked) : (o.attribution && o.source !== "curated" ? " · " + o.attribution : "")))));
 }
 
+/* ---------- partners: Applied Doctoral Project ---------- */
+const PSTAT = ["", "Researching", "Contacted", "Talking", "Pre-selection", "Signed", "Declined"];
+const CONFLICT_LABEL = { none: "No conflict", low: "Low conflict", medium: "Check conflict first", high: "High conflict" };
+function renderPartners() {
+  const terms = document.getElementById("adp-terms"); terms.textContent = "";
+  const pg = PARTNERS.program || {};
+  if (pg.partner_commits) {
+    terms.append(
+      h("div", {}, h("h4", {}, "What a partner commits to"), h("ul", {}, pg.partner_commits.map(x => h("li", {}, x)))),
+      h("div", {}, h("h4", {}, "What a partner gets"), h("ul", {}, (pg.partner_gets || []).map(x => h("li", {}, x)))),
+      h("details", {}, h("summary", {}, "Program rules"), h("ul", {}, (pg.rules || []).map(x => h("li", {}, x))),
+        h("p", {}, "From IWU's DBA handbook and its Riipen listing, checked " + dshort(pg.checked) + ".")));
+  }
+  const ch = document.getElementById("adp-channels"); ch.textContent = "";
+  for (const c of PARTNERS.channels || []) {
+    const u = /^(https:|mailto:)/i.test(c.url || "") ? c.url : null;
+    ch.append(h("li", {}, h("b", {}, u ? h("a", { href: u, target: "_blank", rel: "noopener" }, c.title) : c.title),
+      h("span", {}, c.summary + " "), h("span", {}, h("em", {}, c.action))));
+  }
+  for (const [id, key] of [["sig-name", "name"], ["sig-email", "email"], ["sig-phone", "phone"]]) {
+    const el = document.getElementById(id);
+    if (document.activeElement !== el) el.value = PRIV[key] || "";
+    el.onchange = e => { PRIV[key] = e.target.value.trim(); savePriv(); };
+  }
+  const orgs = PARTNERS.orgs || [];
+  for (const [lane, id] of [["primary", "partner-list"], ["hobby", "partner-hobby"]]) {
+    const box = document.getElementById(id); box.textContent = "";
+    const rows = orgs.filter(o => o.lane === lane);
+    if (!rows.length) { box.append(h("p", { class: "empty" }, lane === "primary" ? "No partner organizations in this edition." : "None yet.")); continue; }
+    box.append(h("h3", { class: "opp-group" }, lane === "primary" ? "Shortlist, ranked" : "Shortlist"));
+    rows.forEach(o => box.append(orgRow(o)));
+  }
+  const tb = document.getElementById("prospects"); tb.textContent = "";
+  const pr = PARTNERS.prospects || [];
+  if (!pr.length) { tb.append(h("caption", { class: "empty" }, "No live prospects in this edition.")); return; }
+  tb.append(h("thead", {}, h("tr", {}, ["Standing", "Organization", "Topic", "Revenue", "Conflict", "Status"].map((x, i) => h("th", { style: i === 1 || i === 2 || i > 3 ? "text-align:left" : "" }, x)))));
+  const body = h("tbody");
+  for (const p of pr) {
+    const memoId = "partner:" + p.id, memo = MEMOS[memoId];
+    const fake = { id: memoId, title: "ADP partner: " + p.name, company: p.location, apply_url: p.url, url: p.url };
+    body.append(h("tr", {},
+      h("td", {}, String(p.standing)),
+      h("td", { class: "l" }, safeUrl(p.url) ? h("a", { href: p.url, target: "_blank", rel: "noopener" }, p.name) : p.name, h("br"), h("span", { class: "quiet", style: "font:400 13px/20px var(--sans)" }, p.location)),
+      h("td", { class: "t" }, p.topic || p.kind),
+      h("td", {}, p.revenue ? money(p.revenue) : "—"),
+      h("td", { class: "t", title: p.conflict_note || "" }, CONFLICT_LABEL[p.conflict] || p.conflict),
+      h("td", { class: "t" }, h("select", { "aria-label": "Status for " + p.name, onchange: e => saveMemo(fake, { status: e.target.value }) },
+        PSTAT.map(s => h("option", { value: s, selected: (memo && memo.status || "") === s }, s || "Not marked"))))));
+  }
+  tb.append(body);
+  const cr = h("caption", { style: "caption-side:bottom;text-align:left;padding-top:10px;font:400 13px/20px var(--sans);color:var(--ink-2)" }, PARTNERS.attribution || "");
+  tb.append(cr);
+}
+function draftText(o, problem) {
+  const p = problem ? problem.charAt(0).toLowerCase() + problem.slice(1) : "a problem your team would most like solved";
+  const sig = [PRIV.name || "[Your name]", [PRIV.email, PRIV.phone].filter(Boolean).join(" · ")].filter(Boolean).join("\n");
+  return "Subject: A pro bono doctoral consulting project for " + o.name + "\n\n" +
+    "Hello,\n\n" +
+    "I'm a Doctor of Business Administration candidate in Healthcare Administration at Indiana Wesleyan University's DeVoe School of Business, and I'm looking for a partner organization for my Applied Doctoral Project.\n\n" +
+    "The project is a pro bono, doctoral-level consulting engagement on a real problem your organization chooses. One problem I'd like to explore with " + o.name + " is " + p + ". I'm glad to take on a different problem if another one matters more to you.\n\n" +
+    "My background is in health care operations on the payer side: about five years as the provider data subject-matter expert at IU Health Plans, Indiana Medicaid managed care work in long-term services and supports, quality improvement (Lean Six Sigma Green/A3), and health literacy research.\n\n" +
+    "For your organization, it would involve a staff liaison and access to the information the problem needs, a short scoping conversation with my faculty Research Chair, and a signed partner permission form before we begin. In return you would receive a consulting report with a literature review, findings, a recommended solution backed by data, a cost-benefit analysis and a change management plan. Your organization can ask to remain anonymous in anything published.\n\n" +
+    "Would you be open to a 20-minute conversation in the next few weeks?\n\n" +
+    "Thank you,\n" + sig;
+}
+function orgRow(o) {
+  const url = safeUrl(o.url), memoId = "partner:" + o.id, memo = MEMOS[memoId];
+  const fake = { id: memoId, title: "ADP partner: " + o.name, company: o.kind, apply_url: o.url, url: o.url };
+  const group = "prob-" + o.id;
+  let chosen = (o.problems || [])[0] || "";
+  const draftBox = h("div", { class: "draft", hidden: true });
+  const showDraft = () => {
+    draftBox.textContent = "";
+    const ta = h("textarea", { "aria-label": "Draft email to " + o.name });
+    ta.value = draftText(o, chosen);
+    const email = (o.contact.match(/[\w.+-]+@[\w-]+\.[\w.-]+/) || [])[0];
+    const body = ta.value.replace(/^Subject: .*\n\n/, ""), subj = (ta.value.match(/^Subject: (.*)/) || [])[1] || "";
+    draftBox.append(ta, h("div", { class: "btnrow" },
+      h("button", { type: "button", onclick: async e => { try { await navigator.clipboard.writeText(ta.value); e.target.textContent = "Copied"; } catch { ta.select(); } } }, "Copy draft"),
+      email ? h("a", { href: "mailto:" + email + "?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body), style: "border:1px solid var(--ink);border-radius:2px;padding:8px 16px;text-decoration:none" }, "Open in email") : null));
+  };
+  return h("article", { class: "opp org" },
+    h("div", { class: "std", title: "Standing: fit " + o.fit + "/5, feasibility " + o.feasibility + "/5, conflict " + o.conflict }, String(o.standing), h("small", {}, "standing")),
+    h("div", {},
+      h("span", { class: "kind" }, (o.kind || "").toUpperCase().slice(0, 32)),
+      h("h3", {}, url ? h("a", { href: url, target: "_blank", rel: "noopener" }, o.name) : o.name),
+      h("p", { class: "who" }, [o.location, o.contact].filter(Boolean).join(" · ")),
+      h("p", { class: "sum" }, o.about),
+      h("dl", {}, h("dt", {}, "Why you"), h("dd", {}, o.why),
+        h("dt", {}, "Fit"), h("dd", {}, o.fit + " of 5 · feasibility " + o.feasibility + " of 5")),
+      h("ul", { class: "probs", role: "radiogroup", "aria-label": "Problems you could take on at " + o.name },
+        (o.problems || []).map((p, i) => h("li", {}, h("label", {},
+          h("input", { type: "radio", name: group, checked: i === 0, onchange: () => { chosen = p; if (!draftBox.hidden) showDraft(); } }), p)))),
+      h("p", { class: "conflict " + o.conflict }, h("b", {}, CONFLICT_LABEL[o.conflict] || o.conflict), o.conflict_note),
+      h("div", { class: "foot" },
+        h("select", { "aria-label": "Status for " + o.name, onchange: e => saveMemo(fake, { status: e.target.value }) },
+          PSTAT.map(s => h("option", { value: s, selected: (memo && memo.status || "") === s }, s || "Not marked"))),
+        h("button", { type: "button", class: "memo-btn", onclick: () => { draftBox.hidden = !draftBox.hidden; if (!draftBox.hidden) showDraft(); } }, "Draft first email"),
+        h("span", {}, "checked " + dshort(o.checked))),
+      draftBox));
+}
+
 /* ---------- sources ---------- */
 function renderSources() {
   const t = document.getElementById("runs"); t.textContent = "";
@@ -834,6 +1029,11 @@ function renderSources() {
     tb.append(h("tr", {}, h("td", { class: "s" }, name), h("td", { class: "t" }, status),
       h("td", {}, fmt(kept[base] || 0)),
       h("td", { class: "t" }, c[1] ? h("a", { href: c[1], target: "_blank", rel: "noopener" }, c[0]) : c[0])));
+  }
+  for (const [name, status] of Object.entries((RUN.partners || {}).sources || {})) {
+    tb.append(h("tr", {}, h("td", { class: "s" }, name + " (partners)"), h("td", { class: "t" }, status),
+      h("td", {}, fmt(name === "propublica" ? (PARTNERS.prospects || []).length : (PARTNERS.orgs || []).length)),
+      h("td", { class: "t" }, name === "propublica" ? h("a", { href: "https://projects.propublica.org/nonprofits/", target: "_blank", rel: "noopener" }, "ProPublica Nonprofit Explorer") : "hand-checked list")));
   }
   for (const [name, status] of Object.entries((RUN.press || {}).sources || {})) {
     const c = PRESS_CREDIT[name] || [name, ""];
@@ -863,6 +1063,7 @@ function show(view) {
   if (view === "sources") renderSources();
   if (view === "research") renderResearch();
   if (view === "press") renderPress();
+  if (view === "partners") renderPartners();
 }
 document.querySelectorAll("nav.views button").forEach(b => b.addEventListener("click", () => { history.replaceState(null, "", "#" + b.dataset.to); show(b.dataset.to); }));
 document.querySelectorAll(".sorts button").forEach(b => b.addEventListener("click", () => {
@@ -876,6 +1077,9 @@ const floorEl = document.getElementById("floor");
 floorEl.addEventListener("change", () => { const v = parseInt(floorEl.value.replace(/[^0-9]/g, ""), 10); F.floor = isNaN(v) ? 0 : v; apply(); });
 document.getElementById("floor-down").addEventListener("click", () => { F.floor = Math.max(0, (F.floor || 0) - 5000); apply(); });
 document.getElementById("floor-up").addEventListener("click", () => { F.floor = (F.floor || 0) + 5000; apply(); });
+const savePriv = () => store.set("fieldwork.private.v1", PRIV);
+document.getElementById("current-pay").addEventListener("change", e => { const v = parseFloat(e.target.value.replace(/[^0-9.]/g, "")); PRIV.pay = isNaN(v) || v <= 0 ? null : v; savePriv(); apply(); });
+document.getElementById("current-period").addEventListener("change", e => { PRIV.period = e.target.value; savePriv(); apply(); });
 let qTimer;
 document.getElementById("find").addEventListener("input", e => { clearTimeout(qTimer); qTimer = setTimeout(() => { F.q = e.target.value.trim(); apply(); }, 180); });
 if (window.matchMedia("(max-width:1100px)").matches) document.getElementById("book").open = false;

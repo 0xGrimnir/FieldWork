@@ -169,6 +169,7 @@ class Pipeline(unittest.TestCase):
         cfg = {**CFG, "sources": {"enabled": ["usajobs", "adzuna", "himalayas"]}, "employers": []}
         cfg.pop("opportunities", None)
         cfg.pop("press", None)
+        cfg.pop("partners", None)
         with tempfile.TemporaryDirectory() as d, mock.patch.dict(
                 pipeline.SOURCES, {k.replace("fetch_", ""): (lambda c, v=v: list(v)) for k, v in payloads.items()}):
             info = pipeline.run(cfg, Path(d))
@@ -330,3 +331,105 @@ class Press(unittest.TestCase):
         self.assertTrue(items)
         self.assertTrue(all(o.kind in KINDS and o.checked and o.url.startswith("https://") for o in items))
         self.assertTrue(any(o.lane == "hobby" for o in items))
+
+
+class Fit(unittest.TestCase):
+    PROFILE = None
+
+    @classmethod
+    def setUpClass(cls):
+        from fieldwork import fit
+        cls.fit = fit
+        cls.PROFILE = fit.load_profile(Path(__file__).resolve().parent.parent / "profile.toml")
+
+    def job(self, title, body, seniority="unknown", lanes=None):
+        j = Job("lever", "x", title, "Example Health Plan", "https://example.org/x", description=body,
+                work_mode="remote", employment="permanent")
+        j.seniority, j.lanes = seniority, lanes or {"payer-ops": 1.0}
+        return j
+
+    def test_strengths_come_from_her_record(self):
+        j = self.job("Senior Provider Data Analyst",
+                     "3+ years of provider data experience. SQL preferred. CPHQ a plus. HEDIS audits in SharePoint.", "senior")
+        self.fit.score(j, CFG, self.PROFILE)
+        ids = [s["id"] for s in j.strengths]
+        self.assertEqual(ids[0], "provider-data")
+        self.assertIn("quality", ids)
+        self.assertIn("systems", ids)
+        self.assertIn("SQL preferred", j.gaps)
+        self.assertTrue(any(c.startswith("CPHQ: you're sitting it") for c in j.credentials_held))
+        self.assertFalse(any("years" in g for g in j.gaps))
+        self.assertIn("qualified-step-up", j.flags)
+
+    def test_hard_gaps_cost_points_and_are_named(self):
+        easy = self.job("Quality Manager", "Lead HEDIS quality improvement for a health plan.", "manager", {"quality": 1.0})
+        hard = self.job("Quality Manager", "Lead HEDIS quality improvement for a health plan. PMP required. "
+                        "Minimum of 8 years of quality improvement experience. SQL and Tableau required.", "manager", {"quality": 1.0})
+        for j in (easy, hard):
+            self.fit.score(j, CFG, self.PROFILE)
+        self.assertLess(hard.fit, easy.fit)
+        self.assertIn("PMP required", hard.gaps)
+        self.assertTrue(any(g.startswith("asks 8+ years of Quality improvement and HEDIS") for g in hard.gaps))
+        self.assertNotIn("qualified-step-up", hard.flags)
+
+    def test_step_up_beats_lateral(self):
+        body = "Medicaid HCBS waiver authorizations and notices of action for a health plan."
+        up = self.job("Authorization Specialist", body, "specialist")
+        same = self.job("Authorization Coordinator", body, "coordinator")
+        for j in (up, same):
+            self.fit.score(j, CFG, self.PROFILE)
+        self.assertGreater(up.fit, same.fit)
+        self.assertIn("coordinator level, a lateral move", same.fit_reasons)
+
+    def test_masters_is_noted(self):
+        j = self.job("Health Plan Operations Manager", "Master's degree required. Managed care operations.", "manager")
+        self.fit.score(j, CFG, self.PROFILE)
+        self.assertEqual(j.degree_note, "asks for a master's: you hold an MBA")
+
+    def test_new_titles_reach_the_board(self):
+        self.assertIn("quality", classify("Critical Incident Specialist", "Medicaid waiver"))
+        self.assertIn("quality", classify("Process Improvement Specialist", "hospital operations"))
+        self.assertIn("medicaid", classify("HCBS Waiver Coordinator"))
+        self.assertIn("payer-ops", classify("Provider Directory Analyst", "health plan"))
+        self.assertEqual(classify("Lean Engineer", "hospital"), {})
+
+
+class Partners(unittest.TestCase):
+    def test_curated_list_loads_and_ranks(self):
+        from fieldwork.partners import load_curated, standing
+        program, channels, orgs, problems = load_curated(Path(__file__).resolve().parent.parent / "partners.toml")
+        self.assertEqual(problems, [])
+        self.assertTrue(program["partner_commits"] and channels)
+        self.assertTrue(all(o.url.startswith("https://") and o.problems and o.checked for o in orgs))
+        by = {o.name: standing(o) for o in orgs}
+        self.assertGreater(by["Indy Reads"], by["Indiana Legal Services"])   # a high conflict costs standing
+
+    def test_live_prospects_are_scored_and_flagged(self):
+        from fieldwork.partners import assess_nonprofit, parse_org, parse_search
+        rows = parse_search({"organizations": [
+            {"ein": 852523633, "name": "Aging Connections Of Michiana", "city": "Mishawaka", "state": "IN", "ntee_code": "W01", "subseccd": 3},
+            {"ein": 1, "name": "Out Of State", "city": "Chicago", "state": "IL", "ntee_code": "P81", "subseccd": 3}]})
+        self.assertEqual([r["ein"] for r in rows], ["852523633"])
+        self.assertEqual(parse_org({"organization": {"revenue_amount": 36360238}}), 36360238.0)
+        self.assertEqual(parse_org({"organization": {}, "filings_with_data": [{"totrevenue": 900}]}), 900.0)
+        fit, feas, conflict, _, topic = assess_nonprofit("Central Indiana Senior Services", "P81", "Indianapolis", 2_000_000)
+        self.assertEqual((topic, conflict), ("aging and LTSS", "low"))
+        self.assertGreaterEqual(fit, 4)
+        self.assertEqual(feas, 5)
+        self.assertEqual(assess_nonprofit("Hoosier Home Care Services", "P81", "Muncie", None)[2], "medium")
+
+    def test_offline_collect(self):
+        from fieldwork import partners
+        cfg = {**CFG, "partners": {**CFG["partners"], "enabled": ["propublica"]}}
+        calls = []
+        def fake(url, params=None, *a, **k):
+            calls.append(url)
+            if "search.json" in url:
+                return {"organizations": [{"ein": 123456789, "name": "Indy Literacy Partners", "city": "Indianapolis",
+                                           "state": "IN", "ntee_code": "B92", "subseccd": 3}]}
+            return {"organization": {"revenue_amount": 1200000}}
+        with mock.patch.object(partners, "get_json", fake):
+            data, status = partners.collect(cfg, Path(__file__).resolve().parent.parent, {})
+        self.assertEqual(status["propublica"], "ok 1")
+        self.assertEqual(data["prospects"][0]["topic"], "literacy")
+        self.assertTrue(data["orgs"][0]["standing"] >= data["orgs"][-1]["standing"] or data["orgs"][-1]["lane"] == "hobby")

@@ -37,6 +37,13 @@ back to every source, and never resubmits listings to other job boards or search
 Bluesky is not used. Its search API needs a signed-in account, and no credentials are
 stored for this project.
 
+## Partners (Partners tab)
+
+| Source | Access | What it adds |
+|---|---|---|
+| [ProPublica Nonprofit Explorer API](https://projects.propublica.org/nonprofits/api) | Public, no key | Indiana nonprofits on her topics, with revenue from IRS filings; credited on the page |
+| `partners.toml` | Hand-checked | Organizations researched by hand, with problems, contacts and conflict notes; each entry carries the date it was checked |
+
 ## Research opportunities (Research tab)
 
 | Source | Access | What it adds |

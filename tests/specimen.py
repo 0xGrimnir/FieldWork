@@ -20,6 +20,12 @@ def d(days):
 
 
 S = [  # source, title, employer, location, mode, employment, lo, hi, period, age, body
+    ("greenhouse", "Senior Provider Data Analyst", "Example Health Plan", "Remote (US)", "remote", "permanent", 68000, 84000, "year", 2,
+     "Own provider data integrity for Medicaid and Medicare lines. 3+ years of provider data experience required. HEDIS directory audits, SharePoint and Visio. SQL preferred. Full-time."),
+    ("adzuna", "Critical Incident Specialist", "Specimen Managed Care Co.", "Indianapolis, IN", "hybrid", "permanent", 58000, 66000, "year", 3,
+     "Follow up on critical incidents for Medicaid HCBS waiver members, including abuse, neglect and exploitation reporting to the state. 2 years of managed care experience."),
+    ("lever", "Process Improvement Specialist, Lean", "Placeholder Hospital System", "Carmel, IN", "onsite", "permanent", 72000, 90000, "year", 6,
+     "Lead Lean and Six Sigma projects in hospital operations. Green Belt required; Black Belt preferred. 5 years of process improvement experience. Master's degree preferred."),
     ("greenhouse", "Medicaid LTSS Operations Manager", "Example Health Plan", "Indianapolis, IN", "hybrid", "permanent", 82000, 98000, "year", 2,
      "Lead a team of eight coordinators supporting Medicaid LTSS enrollment and waiver claims. Full-time."),
     ("adzuna", "Quality Program Manager, HEDIS", "Specimen Managed Care Co.", "Carmel, IN", "onsite", "permanent", 85000, 102000, "year", 4,
@@ -70,7 +76,8 @@ def main(out="data_specimen"):
     cfg = pipeline.load_config(Path(__file__).resolve().parent.parent / "config.toml")
     cfg = {**cfg, "sources": {"enabled": ["specimen"]}, "employers": [],
            "opportunities": {**cfg["opportunities"], "enabled": []},     # hand-checked list only, no network
-           "press": {**cfg["press"], "enabled": []}}
+           "press": {**cfg["press"], "enabled": []},
+           "partners": {**cfg["partners"], "enabled": []}}
     with mock.patch.dict(pipeline.SOURCES, {"specimen": lambda c: specimen_jobs()}):
         pipeline.run(cfg, out)
     run = json.loads((out / "run.json").read_text())

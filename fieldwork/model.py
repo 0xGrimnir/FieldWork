@@ -44,6 +44,10 @@ class Job:
     requires_license: bool = False
     fit: int = 0
     fit_reasons: list = field(default_factory=list)
+    strengths: list = field(default_factory=list)       # [{id, label, record}] from profile.toml
+    gaps: list = field(default_factory=list)            # plain-language gaps against her record
+    credentials_held: list = field(default_factory=list)
+    degree_note: str = ""
     flags: list = field(default_factory=list)
     also_on: list = field(default_factory=list)
     first_seen: str = ""

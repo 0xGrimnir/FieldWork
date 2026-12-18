@@ -10,6 +10,8 @@ radius_km = 60
 # Default for the pay-floor filter; jobs whose top of range annualizes below it
 # are flagged "below-floor".
 salary_floor = 55000
+# Her record, scored by fieldwork/fit.py. Public professional history only.
+file = "profile.toml"
 
 [sources]
 # Remove a name to turn a source off. jooble only runs if JOOBLE_API_KEY is set.
@@ -69,3 +71,15 @@ hashtags = ["journorequest", "journorequests", "sourcerequest", "prrequest"]
 # HHS agencies and only when the notice is on her topics.
 comment_terms = ["Medicaid", "managed care", "prior authorization", "informed consent", "human subjects",
                  "health literacy", "Children's Health Insurance Program", "patient experience"]
+
+[partners]
+# Partners tab (see fieldwork/partners.py): organizations that could host her
+# Applied Doctoral Project. Hand-researched entries live in partners.toml; live
+# prospects come from ProPublica's Nonprofit Explorer API (Indiana only).
+enabled = ["propublica"]
+curated_file = "partners.toml"
+search_terms = ["aging", "senior services", "disability", "literacy", "health literacy", "community health",
+                "health equity", "minority health", "caregiver", "Medicaid", "health coverage", "patient advocacy",
+                "free clinic", "independent living"]
+max_lookups = 40
+max_prospects = 60

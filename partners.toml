@@ -1,0 +1,262 @@
+# Partners tab: organizations that could host her Applied Doctoral Project (ADP)
+# at Indiana Wesleyan University's DeVoe School of Business.
+#
+# Every entry was checked on the date in `checked`. Scores:
+#   fit          1-5  how directly the organization's problems meet her record and interests
+#   feasibility  1-5  how likely it can supply a liaison, access to information and a decision-maker
+#   conflict     none | low | medium | high  overlap with her current contract work
+# `lane = "hobby"` puts an entry in the secondary section.
+
+[program]
+checked = "2026-12-18"
+sources = ["https://indwes.riipen.com/experiences/dOZJ0xOR", "https://www.indwes.edu/adult-graduate/Programs/dba/DBA-Handbook_WI2024.pdf"]
+partner_commits = [
+  "Name a liaison inside the organization as the point of contact.",
+  "Give access to the information and the parts of the organization the problem needs.",
+  "Hold a short pre-selection discussion with your faculty Research Chair to review the scope.",
+  "Sign the Partner Organization Permission Form (primary and secondary contacts) before the project starts.",
+  "Meet with you to define the challenge, goals, scope, timeline and deliverables.",
+  "Later, hear your recommendation and sign the authorization of the test solution.",
+]
+partner_gets = [
+  "Pro bono, doctoral-level research and consulting on a real problem of its choosing.",
+  "A consulting report with a literature review, research results, possible solutions, a recommendation backed by data, a cost-benefit analysis and a change management plan.",
+  "The option to keep its identity confidential in anything published.",
+]
+rules = [
+  "Partners can be for-profit, nonprofit or government bodies, churches or schools, and must be a going concern.",
+  "The Research Chair has the final say on the partner and the problem.",
+  "IRB review runs through IWU after the pre-IRB step; CITI training is required, and you have it.",
+  "You are neither an intern nor an employee of the partner.",
+  "The handbook's public text doesn't say whether a student's own employer may be the partner; ask the DBA office.",
+]
+
+# ---------------------------------------------------------------- channels
+
+[[channel]]
+title = "IWU's ADP listing on Riipen"
+url = "https://indwes.riipen.com/experiences/dOZJ0xOR"
+summary = "IWU lists the Applied Doctoral Project on Riipen. An organization answers eligibility questions to submit a match request, then holds the pre-selection discussion with the Research Chair. The listing shown here covers 2023 to 2024, so ask the DBA office for the current one."
+action = "Ask the DBA office for the current Riipen link and send it to any organization that says yes in principle."
+
+[[channel]]
+title = "DBA office and Research Chair"
+url = "mailto:DBusAdmin@indwes.edu"
+summary = "The office that receives IRB approval letters and coordinates the doctoral project."
+action = "Ask whether the program keeps a list of past or willing partner organizations, and whether your own employer's clients are allowed."
+
+[[channel]]
+title = "Your professional networks"
+url = "https://www.linkedin.com/"
+summary = "NAHQ, The Beryl Institute, the AAA and its Society for Medical Anthropology, and IU alumni. A specific ask travels further than a general 'seeking opportunity' post."
+action = "Post one named problem and the kind of organization that owns it, and ask for introductions."
+
+# ---------------------------------------------------------------- organizations
+
+[[org]]
+name = "CICOA Aging & In-Home Solutions"
+kind = "Area Agency on Aging"
+url = "https://cicoa.org/"
+location = "Indianapolis, IN (eight Central Indiana counties)"
+ein = "351310387"
+about = "Indiana's largest Area Agency on Aging: a private nonprofit founded in 1974 that runs case management, meals, transportation, caregiver support and the Aging & Disability Resource Center for older adults and people with disabilities."
+why = "Your LTSS and HCBS waiver work sits in the same system from the plan side, and CICOA presented on using data to navigate PathWays at the state's 2024 Data Day."
+problems = [
+  "From ADRC intake to waiver start: where applications stall and how long each step takes",
+  "How well older adults and caregivers understand waiver, care-plan and service notices",
+  "Data handoffs between the ADRC, case management and outside systems: error types and rework",
+]
+contact = "Main line 317-254-5465"
+conflict = "medium"
+conflict_note = "CICOA works inside Indiana's waiver system alongside the PathWays plans. Ask early whether it holds contracts with UnitedHealthcare, and keep the project away from any member data your plan touches."
+fit = 5
+feasibility = 4
+checked = "2026-12-18"
+
+[[org]]
+name = "Covering Kids & Families of Indiana"
+kind = "Coverage enrollment coalition"
+url = "https://ckfindiana.org/"
+location = "Indianapolis, IN (statewide)"
+about = "A statewide nonprofit coalition whose certified navigators help Hoosiers enroll and stay enrolled in Medicaid, the Healthy Indiana Plan, CHIP and Marketplace coverage."
+why = "A June 2026 Georgetown University report found Indiana leads the nation in the decline of children insured through Medicaid. That makes renewal and notice comprehension, which is your health literacy ground, an urgent problem for them."
+problems = [
+  "Why eligible families lose coverage at renewal: which notices and steps trip people up",
+  "Navigator capacity and appointment workflow: where the time goes in each enrollment",
+  "Measuring the chilling effect its director has described, where families skip enrolling altogether",
+]
+contact = "info@ckfindiana.org · 317-222-1850 · 1100 W. 42nd St., Indianapolis"
+conflict = "low"
+conflict_note = "Enrollment help is plan-neutral, so there's little overlap with your plan work. Keep away from anything that steers members toward or away from a particular plan."
+fit = 5
+feasibility = 4
+checked = "2026-12-18"
+
+[[org]]
+name = "Indy Reads"
+kind = "Adult literacy nonprofit"
+url = "https://indyreads.org/"
+location = "Indianapolis, IN"
+ein = "311227489"
+about = "Founded in 1984, Indy Reads teaches adult literacy, English language, high school equivalency and job readiness, and is one of the few programs in Indiana that serves beginning-level readers. Its mission page cites PIAAC on adult literacy."
+why = "Your HeaLSS work compares PIAAC literacy with confidence about health information. Indy Reads works with the adults on the low end of that same measure."
+problems = [
+  "Adding a health-literacy strand and measuring whether literacy gains carry over to confidence with health information",
+  "Learner retention and outcome tracking across its Community Classrooms",
+  "Volunteer tutor recruitment and scheduling operations",
+]
+contact = "317-275-4040 · 1066 Virginia Ave., Indianapolis"
+conflict = "none"
+conflict_note = "No overlap with health plan work."
+fit = 5
+feasibility = 4
+checked = "2026-12-18"
+
+[[org]]
+name = "Indiana Minority Health Coalition"
+kind = "Health equity network"
+url = "https://imhc.org/"
+location = "Indianapolis, IN (statewide)"
+ein = "351924268"
+about = "A statewide nonprofit founded in 1994 that administers Indiana's state-funded Minority Health Initiative, funding a network of 21 local minority health agencies for education, outreach, advocacy and research. FSSA lists it among PathWays stakeholders."
+why = "It sits between health equity, community outreach and the PathWays program you work in, and it runs a multi-site network where process and data problems are easy to find."
+problems = [
+  "Culturally and linguistically appropriate Medicaid and LTSS member materials",
+  "Consistency of grant reporting and data across its network of local agencies",
+  "Outreach effectiveness with older adults eligible for PathWays",
+]
+contact = "contact@imhc.org · 317-926-4011 · 3737 N. Meridian St., Indianapolis"
+conflict = "low"
+conflict_note = "A stakeholder in PathWays, not a plan or a provider. Keep plan-specific comparisons out of scope."
+fit = 4
+feasibility = 3
+checked = "2026-12-18"
+
+[[org]]
+name = "Covering Kids and Families of HHC"
+kind = "Public health enrollment program"
+url = "https://hhcorp.org/?p=326"
+location = "Indianapolis, IN (Marion County)"
+about = "An outreach program of the Health & Hospital Corporation of Marion County that helps families enroll in Hoosier Healthwise, the Healthy Indiana Plan, Eskenazi's financial assistance program and the Marketplace."
+why = "It's the Marion County front door to the same coverage problems, inside a public health and hospital corporation with real data and a large patient base."
+problems = [
+  "Hand-offs between enrollment help and Eskenazi financial assistance: where applicants drop out",
+  "Language access in enrollment appointments and materials",
+]
+contact = "Through the Health & Hospital Corporation of Marion County"
+conflict = "low"
+conflict_note = "Plan-neutral enrollment work. A public body may need extra approvals, so start early."
+fit = 4
+feasibility = 3
+checked = "2026-12-18"
+
+[[org]]
+name = "Indiana Primary Health Care Association"
+kind = "Community health center association"
+url = "https://www.indianapca.org/"
+location = "Indianapolis, IN (statewide)"
+about = "The association of Indiana's community health centers. It published a Medicaid toolkit to help health centers keep patients covered through the 2023 renewals."
+why = "Health centers carry the patients most exposed to Medicaid churn, and an association can open doors to several sites at once."
+problems = [
+  "Keeping patients covered through Medicaid renewals across member health centers",
+  "Patient experience measures that can be compared across centers",
+  "Staffing and workflow for enrollment assistance",
+]
+contact = "Through indianapca.org"
+conflict = "low"
+conflict_note = "Health centers bill plans, but an association-level project stays clear of your plan's authorizations."
+fit = 4
+feasibility = 3
+checked = "2026-12-18"
+
+[[org]]
+name = "Indiana Rural Health Association: Indiana Healthy Families Alliance"
+kind = "Statewide outreach and enrollment"
+url = "https://www.indianaruralhealth.org/IHFA"
+location = "Indiana (statewide)"
+about = "The association's outreach and enrollment program (formerly Connecting Kids to Coverage-Indiana) uses licensed navigators, certified application counselors and community health workers to connect families to Medicaid and CHIP."
+why = "It covers the rural side of the same coverage problem and runs on CMS-supported outreach funding that has to show results."
+problems = [
+  "Rural barriers to renewing Medicaid coverage",
+  "Community health worker and navigator workflow: what each contact achieves",
+]
+contact = "navigator@indianarha.org"
+conflict = "low"
+conflict_note = "Plan-neutral outreach."
+fit = 4
+feasibility = 3
+checked = "2026-12-18"
+
+[[org]]
+name = "Indiana's other Area Agencies on Aging (INconnect Alliance)"
+kind = "Area Agencies on Aging"
+url = "https://www.in.gov/fssa/da/area-agencies-on-aging/"
+location = "Indiana (15 agencies, 16 service areas)"
+about = "The statewide network of Area Agencies on Aging and Aging & Disability Resource Centers that provide case management, referrals and waiver applications."
+why = "Smaller agencies may welcome doctoral-level help that a large one doesn't need, and they face the same intake and notice problems as CICOA."
+problems = [
+  "Waiver application timeliness in a smaller service area",
+  "Caregiver support program outcomes",
+]
+contact = "Contacts for each agency on the FSSA page"
+conflict = "medium"
+conflict_note = "Same as CICOA: confirm each agency's relationship with the PathWays plans before going further."
+fit = 4
+feasibility = 3
+checked = "2026-12-18"
+
+[[org]]
+name = "Eskenazi Health"
+kind = "Public hospital system"
+url = "https://www.eskenazihealth.edu/"
+location = "Indianapolis, IN"
+about = "Marion County's public hospital and health system, with a patient and family advisory council and a large outpatient network."
+why = "Patient experience is the CPXP lane you're moving into, and Eskenazi serves a large Medicaid population."
+problems = [
+  "Language access across patient touchpoints",
+  "Service recovery and complaint handling: response times and outcomes",
+]
+contact = "Start through public affairs or the patient experience office"
+conflict = "low"
+conflict_note = "A hospital rather than an HCBS provider, so little overlap with the authorizations you support. A large system will need its own research approvals."
+fit = 3
+feasibility = 2
+checked = "2026-12-18"
+
+[[org]]
+name = "Indiana Legal Services"
+kind = "Civil legal aid"
+url = "https://www.indianalegalservices.org/"
+location = "Indiana (statewide)"
+about = "Free civil legal aid for low-income Hoosiers, including health care. It has challenged Healthy Indiana Plan waivers in federal court with the National Health Law Program, and it publishes plain-language guides to Medicaid appeals."
+why = "It sees from the member side the same denial and NOA notices you work on from the plan side."
+problems = [
+  "How members read denial and adverse-action notices, judged from the appeal side",
+  "Intake and triage for Medicaid appeal cases",
+]
+contact = "Through indianalegalservices.org"
+conflict = "high"
+conflict_note = "You draft denial and NOA letters for a PathWays plan, and ILS represents members against plans and the state. Only workable with your plan's notices fully out of scope and after checking your contract terms."
+fit = 4
+feasibility = 2
+checked = "2026-12-18"
+
+[[org]]
+lane = "hobby"
+name = "Indiana Medical History Museum"
+kind = "Medical history museum"
+url = "https://www.visitindy.com/directory/indiana-medical-history-museum/"
+location = "Indianapolis, IN"
+about = "A nonprofit museum in the 1896 Old Pathology Building on the grounds of the former Central State Hospital. It relies on donations, admissions and grants."
+why = "It joins your museum studies background with health care, and a small museum has the kind of business problem an ADP can solve end to end."
+problems = [
+  "An earned-revenue and membership model for a small medical museum",
+  "Visitor experience and program evaluation",
+  "Digitization and collections access strategy",
+]
+contact = "Through the museum's website or Visit Indy listing"
+conflict = "none"
+conflict_note = "No overlap with health plan work. First ask the Research Chair whether a museum problem suits a Healthcare Administration DBA."
+fit = 3
+feasibility = 4
+checked = "2026-12-18"
