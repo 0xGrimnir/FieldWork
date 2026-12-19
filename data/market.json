@@ -1,22 +1,26 @@
 {
- "generated_at": "2026-12-18T21:00:21+00:00",
- "total": 188,
+ "generated_at": "2026-12-19T15:38:23+00:00",
+ "total": 189,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 31,
+   "count": 35,
    "work_mode": {
-    "remote": 31
+    "remote": 35
    },
    "near_home": 0,
-   "permanent": 27,
-   "step_up": 7,
-   "salary_disclosed": 19,
+   "permanent": 31,
+   "step_up": 8,
+   "salary_disclosed": 23,
    "salary_median": 75000,
    "top_employers": [
     [
      "Molina Healthcare",
      5
+    ],
+    [
+     "Arcadia",
+     1
     ],
     [
      "Peraton",
@@ -33,25 +37,21 @@
     [
      "CommonSpirit Health",
      1
-    ],
-    [
-     "Minnesota Autism Center",
-     1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 109,
+   "count": 108,
    "work_mode": {
-    "remote": 91,
+    "remote": 90,
     "hybrid": 18
    },
    "near_home": 0,
-   "permanent": 74,
-   "step_up": 36,
-   "salary_disclosed": 86,
-   "salary_median": 118934,
+   "permanent": 73,
+   "step_up": 37,
+   "salary_disclosed": 87,
+   "salary_median": 117868,
    "top_employers": [
     [
      "Oscar Health",
@@ -66,31 +66,31 @@
      5
     ],
     [
-     "OCHIN",
-     2
-    ],
-    [
-     "Humana",
-     2
-    ],
-    [
      "N-Power Medicine",
+     2
+    ],
+    [
+     "Peak Health",
+     2
+    ],
+    [
+     "Cotiviti",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 31,
+   "count": 32,
    "work_mode": {
-    "remote": 28,
+    "remote": 29,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 21,
    "step_up": 10,
-   "salary_disclosed": 22,
-   "salary_median": 91322,
+   "salary_disclosed": 23,
+   "salary_median": 90000,
    "top_employers": [
     [
      "CommonSpirit Health",
@@ -99,10 +99,6 @@
     [
      "Oscar Health",
      3
-    ],
-    [
-     "Humana",
-     2
     ],
     [
      "CorroHealth",
@@ -115,21 +111,25 @@
     [
      "Minnesota Autism Center",
      1
+    ],
+    [
+     "Precision Medicine Group",
+     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 44,
+   "count": 42,
    "work_mode": {
-    "remote": 35,
+    "remote": 33,
     "hybrid": 9
    },
    "near_home": 0,
-   "permanent": 32,
-   "step_up": 14,
-   "salary_disclosed": 29,
-   "salary_median": 132040,
+   "permanent": 30,
+   "step_up": 13,
+   "salary_disclosed": 28,
+   "salary_median": 131000,
    "top_employers": [
     [
      "Oscar Health",
@@ -144,7 +144,7 @@
      3
     ],
     [
-     "OCHIN",
+     "Centene Corporation",
      2
     ],
     [
@@ -159,15 +159,15 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 36,
+   "count": 37,
    "work_mode": {
-    "remote": 36
+    "remote": 37
    },
    "near_home": 0,
-   "permanent": 31,
+   "permanent": 32,
    "step_up": 22,
-   "salary_disclosed": 32,
-   "salary_median": 161664,
+   "salary_disclosed": 33,
+   "salary_median": 166100,
    "top_employers": [
     [
      "Lifelancer",
@@ -197,16 +197,16 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 36,
+   "count": 37,
    "work_mode": {
-    "remote": 32,
+    "remote": 33,
     "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 29,
+   "permanent": 30,
    "step_up": 28,
-   "salary_disclosed": 27,
-   "salary_median": 143000,
+   "salary_disclosed": 26,
+   "salary_median": 130536,
    "top_employers": [
     [
      "Oscar Health",
@@ -215,10 +215,6 @@
     [
      "SCAN",
      3
-    ],
-    [
-     "Lyra Health",
-     2
     ],
     [
      "Pathways 2 Solutions, Inc.",
@@ -230,6 +226,10 @@
     ],
     [
      "Madaket Health",
+     1
+    ],
+    [
+     "RxDiet",
      1
     ]
    ]
@@ -244,11 +244,15 @@
    "permanent": 5,
    "step_up": 0,
    "salary_disclosed": 4,
-   "salary_median": 176850,
+   "salary_median": 128000,
    "top_employers": [
     [
      "AlphaHire",
      2
+    ],
+    [
+     "Centene Corporation",
+     1
     ],
     [
      "NationsBenefits, LLC",
@@ -256,10 +260,6 @@
     ],
     [
      "Sharp HealthCare",
-     1
-    ],
-    [
-     "Abbott",
      1
     ],
     [
@@ -274,10 +274,9 @@
   }
  },
  "sources": {
-  "himalayas": 149,
+  "himalayas": 152,
   "greenhouse": 29,
-  "jobicy": 8,
-  "remoteok": 2
+  "jobicy": 8
  },
  "codebook": [
   {

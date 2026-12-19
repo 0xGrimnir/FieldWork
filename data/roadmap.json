@@ -646,20 +646,20 @@
    "manager"
   ]
  },
- "total": 188,
+ "total": 189,
  "verdicts": {
-  "apply-and-close": 40,
-  "build-toward": 83,
-  "apply-now": 47,
-  "unclear": 13,
+  "apply-and-close": 38,
+  "build-toward": 86,
+  "apply-now": 48,
+  "unclear": 12,
   "not-your-road": 5
  },
- "step_up_total": 119,
+ "step_up_total": 120,
  "step_up_verdicts": {
-  "apply-and-close": 25,
-  "apply-now": 27,
-  "build-toward": 55,
-  "unclear": 8,
+  "apply-and-close": 24,
+  "apply-now": 28,
+  "build-toward": 57,
+  "unclear": 7,
   "not-your-road": 4
  },
  "families": [
@@ -667,10 +667,10 @@
    "id": "programs",
    "label": "Program and project management",
    "headline": "Healthcare program operations: Medicaid LTSS, quality and data | MBA, DBA candidate",
-   "count": 29,
+   "count": 28,
    "apply_now": 8,
    "apply_and_close": 8,
-   "median_pay": 138336,
+   "median_pay": 133671,
    "employers": [
     "SCAN",
     "Oscar Health",
@@ -688,9 +688,9 @@
    "id": "improvement",
    "label": "Process improvement and operations",
    "headline": "Payer operations process improvement | Lean Six Sigma Green/A3 | SOPs and workflow design | MBA",
-   "count": 13,
+   "count": 14,
    "apply_now": 5,
-   "apply_and_close": 4,
+   "apply_and_close": 5,
    "median_pay": 121576,
    "employers": [
     "Oscar Health",
@@ -709,7 +709,7 @@
    "id": "provider-data",
    "label": "Provider data, network and credentialing",
    "headline": "Provider data SME (about five years, all four lines of business) | Lean Six Sigma Green/A3 | MBA",
-   "count": 9,
+   "count": 8,
    "apply_now": 5,
    "apply_and_close": 3,
    "median_pay": 75000,
@@ -730,42 +730,42 @@
    "id": "data",
    "label": "Healthcare data and analysis",
    "headline": "Healthcare data integrity: provider and member data across four lines of business | MBA",
-   "count": 9,
-   "apply_now": 3,
-   "apply_and_close": 3,
-   "median_pay": 146000,
+   "count": 11,
+   "apply_now": 4,
+   "apply_and_close": 2,
+   "median_pay": 101000,
    "employers": [
     "Oscar Health",
+    "Centene Corporation",
     "Peraton",
-    "Lyra Health",
     "Premera Blue Cross"
    ],
    "titles": [
+    "Engagement Manager, Medicaid Analytics",
     "Business Analyst - Medicare/Medicaid",
-    "IRB Analyst I",
-    "Manager, Claims Workforce Analytics & Planning",
-    "Claims Enablement Analyst"
+    "Health Policy Analyst",
+    "IRB Analyst I"
    ]
   },
   {
    "id": "experience",
    "label": "Patient and member experience",
    "headline": "Member experience in Medicaid LTSS | CPXP candidate (April 2027) | Health literacy researcher",
-   "count": 8,
+   "count": 7,
    "apply_now": 2,
-   "apply_and_close": 3,
-   "median_pay": 173309,
+   "apply_and_close": 2,
+   "median_pay": 154318,
    "employers": [
     "Oscar Health",
     "Early Medical",
     "Nordic Global",
-    "GSK"
+    "NRC Health"
    ],
    "titles": [
-    "US Commercial Market Access, Patient Experience, Patient Navigator Team Lead",
     "Patient Experience Manager",
     "Senior Application Advisor- Patient Experience",
-    "Portfolio Lead, Patient Experience"
+    "Portfolio Lead, Patient Experience",
+    "Project Manager, Patient Engagement"
    ]
   },
   {
@@ -787,27 +787,6 @@
     "Supervisor, Grievances and Appeals (GAD) Operations",
     "Supervisor, Grievance and Appeals",
     "Specialist, Appeals & Grievances - Remote (PST) Medicaid and Market line of busi"
-   ]
-  },
-  {
-   "id": "research",
-   "label": "Research coordination and ethics",
-   "headline": "Health literacy researcher (HeaLSS, 2026) | Human subjects protection, CITI | MBA, DBA candidate",
-   "count": 21,
-   "apply_now": 1,
-   "apply_and_close": 1,
-   "median_pay": 193000,
-   "employers": [
-    "Lifelancer",
-    "Hawthorne Health, Inc.",
-    "The Emmes Company, LLC",
-    "Johns Hopkins University"
-   ],
-   "titles": [
-    "Sr. Clinical Research Associate",
-    "Clinical Research Associate II/Senior Clinical Research Associate",
-    "Lead Clinical Research Associate",
-    "Senior Specialist, Clinical Research Monitoring"
    ]
   },
   {
@@ -835,21 +814,42 @@
    "id": "um",
    "label": "Utilization management and authorizations",
    "headline": "Utilization management operations for an HCBS waiver program | Payer data and process SME | MBA",
-   "count": 5,
-   "apply_now": 1,
+   "count": 6,
+   "apply_now": 2,
    "apply_and_close": 0,
-   "median_pay": 73899,
+   "median_pay": 68150,
    "employers": [
     "Oscar Health",
     "Minnesota Autism Center",
-    "SmartLight Analytics",
-    "Molina Healthcare"
+    "CenterWell Senior Primary Care",
+    "SmartLight Analytics"
    ],
    "titles": [
     "Manager, Utilization Management",
     "Insurance Authorization Specialist",
     "Manager, Medical Economics (Cost & Utilization Management) - REMOTE",
     "Pharmacy Technician Supervisor - Prior Authorization"
+   ]
+  },
+  {
+   "id": "research",
+   "label": "Research coordination and ethics",
+   "headline": "Health literacy researcher (HeaLSS, 2026) | Human subjects protection, CITI | MBA, DBA candidate",
+   "count": 21,
+   "apply_now": 0,
+   "apply_and_close": 1,
+   "median_pay": 193000,
+   "employers": [
+    "Lifelancer",
+    "Hawthorne Health, Inc.",
+    "The Emmes Company, LLC",
+    "Johns Hopkins University"
+   ],
+   "titles": [
+    "Sr. Clinical Research Associate",
+    "Clinical Research Associate II/Senior Clinical Research Associate",
+    "Lead Clinical Research Associate",
+    "Senior Specialist, Clinical Research Monitoring"
    ]
   },
   {
@@ -881,13 +881,13 @@
    "effort": "reframe",
    "time": "Today, then 3 to 6 months",
    "steps": "On the application, lead with the Assistant Manager role (about 20 associates: hiring, scheduling, training and performance) and with the leadership you do now: cross-training, being the team's intake contact, and overseeing special projects. Over the next quarter, ask your manager to name you the team's trainer or lead in writing, so the title catches up with the work.",
-   "jobs": 42,
-   "step_up": 25,
+   "jobs": 43,
+   "step_up": 27,
    "unlocks": 18,
-   "unlocks_step_up": 5,
-   "value": 19.9,
-   "focus_value": 19.5,
-   "unlocks_outside": 1
+   "unlocks_step_up": 6,
+   "value": 21.0,
+   "focus_value": 21.0,
+   "unlocks_outside": 0
   },
   {
    "id": "clinical-research",
@@ -895,13 +895,13 @@
    "effort": "medium",
    "time": "3 to 6 months",
    "steps": "Add CITI Good Clinical Practice, and look for an IRB community seat or research volunteer role (see the Press tab) that puts current research operations on your record.",
-   "jobs": 27,
-   "step_up": 23,
-   "unlocks": 24,
-   "unlocks_step_up": 20,
-   "value": 13.9,
-   "focus_value": 3.0,
-   "unlocks_outside": 22
+   "jobs": 29,
+   "step_up": 24,
+   "unlocks": 26,
+   "unlocks_step_up": 21,
+   "value": 15.4,
+   "focus_value": 4.0,
+   "unlocks_outside": 23
   },
   {
    "id": "stats-software",
@@ -937,12 +937,12 @@
    "effort": "long",
    "time": "6 months or more",
    "steps": "Coding certifications take months of study and, for some roles, coding experience. Only worth it if you want coding-heavy work; otherwise treat these postings as a different track.",
-   "jobs": 7,
+   "jobs": 8,
    "step_up": 3,
-   "unlocks": 3,
+   "unlocks": 4,
    "unlocks_step_up": 0,
-   "value": 3.0,
-   "focus_value": 3.0,
+   "value": 4.0,
+   "focus_value": 4.0,
    "unlocks_outside": 0
   },
   {
@@ -979,7 +979,7 @@
    "effort": "reframe",
    "time": "Today",
    "steps": "Give each special project a one-line scope, role and result, along with the data migration test cases and the doctoral project, so screeners see project management rather than tasks.",
-   "jobs": 49,
+   "jobs": 50,
    "step_up": 36,
    "unlocks": 0,
    "unlocks_step_up": 0,
@@ -993,8 +993,8 @@
    "effort": "reframe",
    "time": "Today",
    "steps": "Describe resolving data-driven claims issues and maintaining reimbursement data at IU Health Plans. Provider data is upstream of most claims errors, which is worth saying.",
-   "jobs": 38,
-   "step_up": 24,
+   "jobs": 36,
+   "step_up": 23,
    "unlocks": 0,
    "unlocks_step_up": 0,
    "value": 0.0,
@@ -1007,7 +1007,7 @@
    "effort": "reframe",
    "time": "Today",
    "steps": "Your Applied Doctoral Project is a consulting engagement with a client organization, and your MBA capstone was a full strategic audit. Say so.",
-   "jobs": 17,
+   "jobs": 16,
    "step_up": 15,
    "unlocks": 0,
    "unlocks_step_up": 0,
@@ -1019,11 +1019,11 @@
  "top_gaps": [
   {
    "label": "Data analysis and reporting",
-   "jobs": 32
+   "jobs": 33
   },
   {
    "label": "Clinical trials operations",
-   "jobs": 23
+   "jobs": 24
   },
   {
    "label": "SQL",
@@ -1050,12 +1050,12 @@
    "jobs": 6
   },
   {
-   "label": "Strategic and financial analysis",
+   "label": "5+ years of supervising or leading staff",
    "jobs": 6
   },
   {
-   "label": "Advanced Excel",
-   "jobs": 5
+   "label": "Strategic and financial analysis",
+   "jobs": 6
   }
  ],
  "framing": [
@@ -1065,11 +1065,15 @@
   },
   {
    "label": "Claims",
-   "jobs": 23
+   "jobs": 22
   },
   {
    "label": "Consulting or client-facing work",
    "jobs": 14
+  },
+  {
+   "label": "3+ years of supervising or leading staff",
+   "jobs": 8
   },
   {
    "label": "Medicare and Medicare Advantage",
@@ -1077,10 +1081,6 @@
   },
   {
    "label": "Case or care management",
-   "jobs": 7
-  },
-  {
-   "label": "3+ years of supervising or leading staff",
    "jobs": 7
   },
   {
@@ -1139,7 +1139,7 @@
     },
     {
      "title": "Outside your focus lanes: build clinical trials exposure",
-     "why": "It would open 22 more postings, mostly outside the lanes you've said you want to grow in. Worth it only if that work appeals to you.",
+     "why": "It would open 23 more postings, mostly outside the lanes you've said you want to grow in. Worth it only if that work appeals to you.",
      "steps": "Add CITI Good Clinical Practice, and look for an IRB community seat or research volunteer role (see the Press tab) that puts current research operations on your record."
     },
     {
@@ -1162,5 +1162,5 @@
    ]
   }
  ],
- "parsed": 162
+ "parsed": 163
 }
