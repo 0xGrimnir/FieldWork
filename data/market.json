@@ -1,56 +1,56 @@
 {
- "generated_at": "2026-12-19T15:38:23+00:00",
- "total": 189,
+ "generated_at": "2026-12-20T15:52:49+00:00",
+ "total": 199,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 35,
+   "count": 30,
    "work_mode": {
-    "remote": 35
+    "remote": 30
    },
    "near_home": 0,
-   "permanent": 31,
-   "step_up": 8,
-   "salary_disclosed": 23,
-   "salary_median": 75000,
+   "permanent": 26,
+   "step_up": 6,
+   "salary_disclosed": 17,
+   "salary_median": 101000,
    "top_employers": [
     [
      "Molina Healthcare",
      5
     ],
     [
-     "Arcadia",
-     1
-    ],
-    [
-     "Peraton",
-     1
+     "Humana",
+     2
     ],
     [
      "Accenture",
      1
     ],
     [
-     "Long Tail Health Solutions, Inc.",
+     "Public Consulting Group",
      1
     ],
     [
      "CommonSpirit Health",
+     1
+    ],
+    [
+     "Minnesota Autism Center",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 108,
+   "count": 110,
    "work_mode": {
-    "remote": 90,
+    "remote": 92,
     "hybrid": 18
    },
    "near_home": 0,
-   "permanent": 73,
-   "step_up": 37,
-   "salary_disclosed": 87,
+   "permanent": 72,
+   "step_up": 38,
+   "salary_disclosed": 85,
    "salary_median": 117868,
    "top_employers": [
     [
@@ -59,54 +59,50 @@
     ],
     [
      "Molina Healthcare",
-     7
+     8
     ],
     [
      "SCAN",
      5
     ],
     [
+     "Aviary Health",
+     4
+    ],
+    [
+     "Labcorp",
+     2
+    ],
+    [
      "N-Power Medicine",
-     2
-    ],
-    [
-     "Peak Health",
-     2
-    ],
-    [
-     "Cotiviti",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 32,
+   "count": 36,
    "work_mode": {
-    "remote": 29,
+    "remote": 33,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 21,
-   "step_up": 10,
-   "salary_disclosed": 23,
-   "salary_median": 90000,
+   "permanent": 25,
+   "step_up": 13,
+   "salary_disclosed": 19,
+   "salary_median": 93600,
    "top_employers": [
     [
-     "CommonSpirit Health",
-     3
+     "CorroHealth",
+     5
     ],
     [
      "Oscar Health",
      3
     ],
     [
-     "CorroHealth",
+     "CommonSpirit Health",
      2
-    ],
-    [
-     "Long Tail Health Solutions, Inc.",
-     1
     ],
     [
      "Minnesota Autism Center",
@@ -115,21 +111,25 @@
     [
      "Precision Medicine Group",
      1
+    ],
+    [
+     "Maven Clinic",
+     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 42,
+   "count": 48,
    "work_mode": {
-    "remote": 33,
+    "remote": 39,
     "hybrid": 9
    },
    "near_home": 0,
-   "permanent": 30,
-   "step_up": 13,
-   "salary_disclosed": 28,
-   "salary_median": 131000,
+   "permanent": 36,
+   "step_up": 14,
+   "salary_disclosed": 31,
+   "salary_median": 132040,
    "top_employers": [
     [
      "Oscar Health",
@@ -144,38 +144,42 @@
      3
     ],
     [
-     "Centene Corporation",
+     "Humana",
      2
     ],
     [
-     "Qualtrics",
+     "Blue Cross & Blue Shield of Rhode Island",
      2
     ],
     [
-     "Dane Street",
+     "CorroHealth",
      2
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 37,
+   "count": 38,
    "work_mode": {
-    "remote": 37
+    "remote": 38
    },
    "near_home": 0,
    "permanent": 32,
    "step_up": 22,
-   "salary_disclosed": 33,
-   "salary_median": 166100,
+   "salary_disclosed": 34,
+   "salary_median": 157864,
    "top_employers": [
     [
      "Lifelancer",
-     11
+     9
     ],
     [
      "Johns Hopkins University",
      4
+    ],
+    [
+     "Worldwide Clinical Trials",
+     3
     ],
     [
      "N-Power Medicine",
@@ -188,25 +192,21 @@
     [
      "Yale University",
      1
-    ],
-    [
-     "Precision Medicine Group",
-     1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 37,
+   "count": 38,
    "work_mode": {
-    "remote": 33,
+    "remote": 34,
     "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 30,
-   "step_up": 28,
-   "salary_disclosed": 26,
-   "salary_median": 130536,
+   "permanent": 29,
+   "step_up": 26,
+   "salary_disclosed": 25,
+   "salary_median": 125000,
    "top_employers": [
     [
      "Oscar Health",
@@ -215,6 +215,10 @@
     [
      "SCAN",
      3
+    ],
+    [
+     "Public Consulting Group",
+     1
     ],
     [
      "Pathways 2 Solutions, Inc.",
@@ -227,24 +231,20 @@
     [
      "Madaket Health",
      1
-    ],
-    [
-     "RxDiet",
-     1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 8,
+   "count": 13,
    "work_mode": {
-    "remote": 8
+    "remote": 13
    },
    "near_home": 0,
-   "permanent": 5,
-   "step_up": 0,
-   "salary_disclosed": 4,
-   "salary_median": 128000,
+   "permanent": 9,
+   "step_up": 2,
+   "salary_disclosed": 9,
+   "salary_median": 101000,
    "top_employers": [
     [
      "AlphaHire",
@@ -259,24 +259,25 @@
      1
     ],
     [
+     "Labcorp",
+     1
+    ],
+    [
      "Sharp HealthCare",
      1
     ],
     [
      "Johns Hopkins University",
      1
-    ],
-    [
-     "Lifelancer",
-     1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 152,
+  "himalayas": 158,
   "greenhouse": 29,
-  "jobicy": 8
+  "jobicy": 10,
+  "remoteok": 2
  },
  "codebook": [
   {

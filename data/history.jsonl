@@ -7,3 +7,4 @@
 {"date": "2026-12-17", "total": 201, "lanes": {"medicaid": 35, "payer-ops": 110, "health-data": 31, "quality": 40, "research": 35, "anthropology": 8, "sociology": 7, "health-admin": 43, "public-health": 7}, "remote": 190, "near_home": 0}
 {"date": "2026-12-18", "total": 188, "lanes": {"medicaid": 31, "payer-ops": 109, "health-data": 31, "quality": 44, "research": 36, "health-admin": 36, "public-health": 8}, "remote": 166, "near_home": 0}
 {"date": "2026-12-19", "total": 189, "lanes": {"medicaid": 35, "payer-ops": 108, "health-data": 32, "quality": 42, "research": 37, "health-admin": 37, "public-health": 8}, "remote": 167, "near_home": 0}
+{"date": "2026-12-20", "total": 199, "lanes": {"medicaid": 30, "payer-ops": 110, "health-data": 36, "quality": 48, "research": 38, "health-admin": 38, "public-health": 13}, "remote": 177, "near_home": 0}
