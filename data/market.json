@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-20T15:52:49+00:00",
- "total": 199,
+ "generated_at": "2026-12-21T19:59:16+00:00",
+ "total": 196,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 30,
+   "count": 29,
    "work_mode": {
-    "remote": 30
+    "remote": 29
    },
    "near_home": 0,
-   "permanent": 26,
+   "permanent": 25,
    "step_up": 6,
-   "salary_disclosed": 17,
-   "salary_median": 101000,
+   "salary_disclosed": 16,
+   "salary_median": 110814,
    "top_employers": [
     [
      "Molina Healthcare",
@@ -42,20 +42,20 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 110,
+   "count": 105,
    "work_mode": {
-    "remote": 92,
-    "hybrid": 18
+    "remote": 89,
+    "hybrid": 16
    },
    "near_home": 0,
-   "permanent": 72,
-   "step_up": 38,
-   "salary_disclosed": 85,
-   "salary_median": 117868,
+   "permanent": 69,
+   "step_up": 35,
+   "salary_disclosed": 80,
+   "salary_median": 114846,
    "top_employers": [
     [
      "Oscar Health",
-     25
+     23
     ],
     [
      "Molina Healthcare",
@@ -74,27 +74,27 @@
      2
     ],
     [
-     "N-Power Medicine",
+     "Peak Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 36,
+   "count": 37,
    "work_mode": {
-    "remote": 33,
+    "remote": 34,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 25,
-   "step_up": 13,
-   "salary_disclosed": 19,
+   "permanent": 26,
+   "step_up": 14,
+   "salary_disclosed": 21,
    "salary_median": 93600,
    "top_employers": [
     [
      "CorroHealth",
-     5
+     4
     ],
     [
      "Oscar Health",
@@ -113,27 +113,27 @@
      1
     ],
     [
-     "Maven Clinic",
+     "Solace",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 48,
+   "count": 46,
    "work_mode": {
     "remote": 39,
-    "hybrid": 9
+    "hybrid": 7
    },
    "near_home": 0,
-   "permanent": 36,
-   "step_up": 14,
-   "salary_disclosed": 31,
+   "permanent": 35,
+   "step_up": 12,
+   "salary_disclosed": 29,
    "salary_median": 132040,
    "top_employers": [
     [
      "Oscar Health",
-     9
+     8
     ],
     [
      "Bask Health",
@@ -159,31 +159,27 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 38,
+   "count": 37,
    "work_mode": {
-    "remote": 38
+    "remote": 37
    },
    "near_home": 0,
-   "permanent": 32,
-   "step_up": 22,
-   "salary_disclosed": 34,
-   "salary_median": 157864,
+   "permanent": 31,
+   "step_up": 21,
+   "salary_disclosed": 33,
+   "salary_median": 154366,
    "top_employers": [
     [
      "Lifelancer",
-     9
+     8
     ],
     [
      "Johns Hopkins University",
-     4
+     6
     ],
     [
      "Worldwide Clinical Trials",
      3
-    ],
-    [
-     "N-Power Medicine",
-     2
     ],
     [
      "Abbott",
@@ -192,21 +188,25 @@
     [
      "Yale University",
      1
+    ],
+    [
+     "Precision Medicine Group",
+     1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 38,
+   "count": 36,
    "work_mode": {
-    "remote": 34,
+    "remote": 32,
     "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 29,
-   "step_up": 26,
-   "salary_disclosed": 25,
-   "salary_median": 125000,
+   "permanent": 27,
+   "step_up": 25,
+   "salary_disclosed": 24,
+   "salary_median": 129336,
    "top_employers": [
     [
      "Oscar Health",
@@ -221,30 +221,30 @@
      1
     ],
     [
+     "Solace",
+     1
+    ],
+    [
      "Pathways 2 Solutions, Inc.",
      1
     ],
     [
      "Maven Clinic",
      1
-    ],
-    [
-     "Madaket Health",
-     1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 13,
+   "count": 14,
    "work_mode": {
-    "remote": 13
+    "remote": 14
    },
    "near_home": 0,
-   "permanent": 9,
-   "step_up": 2,
-   "salary_disclosed": 9,
-   "salary_median": 101000,
+   "permanent": 10,
+   "step_up": 3,
+   "salary_disclosed": 10,
+   "salary_median": 118000,
    "top_employers": [
     [
      "AlphaHire",
@@ -259,23 +259,23 @@
      1
     ],
     [
+     "Solace",
+     1
+    ],
+    [
      "Labcorp",
      1
     ],
     [
      "Sharp HealthCare",
      1
-    ],
-    [
-     "Johns Hopkins University",
-     1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 158,
-  "greenhouse": 29,
+  "himalayas": 156,
+  "greenhouse": 28,
   "jobicy": 10,
   "remoteok": 2
  },
