@@ -1,17 +1,17 @@
 {
- "ran_at": "2026-12-21T19:59:05+00:00",
- "fetched": 1822,
- "in_scope": 223,
- "unique": 196,
+ "ran_at": "2026-12-22T17:42:55+00:00",
+ "fetched": 1797,
+ "in_scope": 211,
+ "unique": 185,
  "sources": {
   "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
   "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-  "himalayas": "ok 748",
+  "himalayas": "ok 724",
   "remotive": "ok 260",
   "jobicy": "ok 500",
   "remoteok": "ok 99",
   "jooble": "skipped: jooble: no JOOBLE_API_KEY (optional source)",
-  "greenhouse:oscar": "ok 164",
+  "greenhouse:oscar": "ok 163",
   "greenhouse:cloverhealth": "ok 51"
  },
  "opportunities": {
@@ -24,10 +24,10 @@
   }
  },
  "press": {
-  "kept": 27,
+  "kept": 28,
   "sources": {
    "mastodon": "ok 0",
-   "federalregister": "ok 3",
+   "federalregister": "ok 4",
    "curated": "ok 24"
   }
  },
