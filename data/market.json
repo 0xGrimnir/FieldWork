@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-22T17:43:02+00:00",
- "total": 185,
+ "generated_at": "2026-12-23T17:36:45+00:00",
+ "total": 191,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 22,
+   "count": 24,
    "work_mode": {
-    "remote": 22
+    "remote": 24
    },
    "near_home": 0,
-   "permanent": 18,
-   "step_up": 4,
-   "salary_disclosed": 12,
-   "salary_median": 98714,
+   "permanent": 21,
+   "step_up": 6,
+   "salary_disclosed": 14,
+   "salary_median": 119664,
    "top_employers": [
     [
      "Molina Healthcare",
@@ -20,7 +20,7 @@
     ],
     [
      "Humana",
-     2
+     3
     ],
     [
      "Accenture",
@@ -42,20 +42,20 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 103,
+   "count": 102,
    "work_mode": {
-    "remote": 87,
+    "remote": 86,
     "hybrid": 16
    },
    "near_home": 0,
-   "permanent": 67,
+   "permanent": 70,
    "step_up": 35,
-   "salary_disclosed": 79,
+   "salary_disclosed": 77,
    "salary_median": 117868,
    "top_employers": [
     [
      "Oscar Health",
-     23
+     22
     ],
     [
      "Molina Healthcare",
@@ -70,27 +70,27 @@
      4
     ],
     [
-     "Labcorp",
+     "Humana",
      2
     ],
     [
-     "N-Power Medicine",
+     "Peak Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 29,
+   "count": 30,
    "work_mode": {
-    "remote": 26,
+    "remote": 27,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 18,
-   "step_up": 12,
-   "salary_disclosed": 19,
-   "salary_median": 93600,
+   "permanent": 20,
+   "step_up": 11,
+   "salary_disclosed": 21,
+   "salary_median": 85000,
    "top_employers": [
     [
      "Oscar Health",
@@ -101,7 +101,7 @@
      2
     ],
     [
-     "CorroHealth",
+     "GoHealth Urgent Care",
      2
     ],
     [
@@ -129,7 +129,7 @@
    "permanent": 33,
    "step_up": 13,
    "salary_disclosed": 30,
-   "salary_median": 136220,
+   "salary_median": 131020,
    "top_employers": [
     [
      "Oscar Health",
@@ -159,30 +159,30 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 39,
+   "count": 38,
    "work_mode": {
-    "remote": 39
+    "remote": 38
    },
    "near_home": 0,
    "permanent": 33,
-   "step_up": 22,
+   "step_up": 24,
    "salary_disclosed": 35,
    "salary_median": 156000,
    "top_employers": [
-    [
-     "Lifelancer",
-     7
-    ],
     [
      "Johns Hopkins University",
      6
     ],
     [
-     "Worldwide Clinical Trials",
-     3
+     "Lifelancer",
+     6
     ],
     [
-     "N-Power Medicine",
+     "Worldwide Clinical Trials",
+     5
+    ],
+    [
+     "Children's Hospital of Philadelphia",
      2
     ],
     [
@@ -197,20 +197,20 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 31,
+   "count": 40,
    "work_mode": {
-    "remote": 27,
-    "hybrid": 4
+    "remote": 35,
+    "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 23,
-   "step_up": 22,
-   "salary_disclosed": 23,
-   "salary_median": 133671,
+   "permanent": 31,
+   "step_up": 29,
+   "salary_disclosed": 28,
+   "salary_median": 127624,
    "top_employers": [
     [
      "Oscar Health",
-     5
+     6
     ],
     [
      "SCAN",
@@ -221,30 +221,30 @@
      1
     ],
     [
+     "Humana",
+     1
+    ],
+    [
      "Welbe Health",
      1
     ],
     [
      "Solace",
      1
-    ],
-    [
-     "Maven Clinic",
-     1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 12,
+   "count": 11,
    "work_mode": {
-    "remote": 12
+    "remote": 11
    },
    "near_home": 0,
    "permanent": 9,
-   "step_up": 3,
+   "step_up": 4,
    "salary_disclosed": 9,
-   "salary_median": 135000,
+   "salary_median": 126200,
    "top_employers": [
     [
      "NationsBenefits, LLC",
@@ -259,24 +259,24 @@
      1
     ],
     [
-     "AlphaHire",
-     1
-    ],
-    [
-     "Sharp HealthCare",
+     "Centene Corporation",
      1
     ],
     [
      "Johns Hopkins University",
+     1
+    ],
+    [
+     "Guidehealth",
      1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 144,
-  "greenhouse": 28,
-  "jobicy": 11,
+  "himalayas": 148,
+  "greenhouse": 27,
+  "jobicy": 14,
   "remoteok": 2
  },
  "codebook": [
