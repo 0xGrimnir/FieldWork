@@ -1,26 +1,30 @@
 {
- "generated_at": "2026-12-23T17:36:45+00:00",
- "total": 191,
+ "generated_at": "2026-12-24T17:29:24+00:00",
+ "total": 186,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 24,
+   "count": 22,
    "work_mode": {
-    "remote": 24
+    "remote": 22
    },
    "near_home": 0,
-   "permanent": 21,
-   "step_up": 6,
-   "salary_disclosed": 14,
-   "salary_median": 119664,
+   "permanent": 16,
+   "step_up": 5,
+   "salary_disclosed": 13,
+   "salary_median": 98894,
    "top_employers": [
     [
      "Molina Healthcare",
-     4
+     2
     ],
     [
      "Humana",
-     3
+     2
+    ],
+    [
+     "Oscar Health",
+     2
     ],
     [
      "Accenture",
@@ -33,37 +37,33 @@
     [
      "CommonSpirit Health",
      1
-    ],
-    [
-     "Minnesota Autism Center",
-     1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 102,
+   "count": 95,
    "work_mode": {
-    "remote": 86,
+    "remote": 79,
     "hybrid": 16
    },
    "near_home": 0,
-   "permanent": 70,
-   "step_up": 35,
-   "salary_disclosed": 77,
+   "permanent": 61,
+   "step_up": 34,
+   "salary_disclosed": 73,
    "salary_median": 117868,
    "top_employers": [
     [
      "Oscar Health",
-     22
+     23
     ],
     [
      "Molina Healthcare",
-     7
+     5
     ],
     [
      "SCAN",
-     5
+     4
     ],
     [
      "Aviary Health",
@@ -74,23 +74,23 @@
      2
     ],
     [
-     "Peak Health",
+     "Gainwell Technologies",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 30,
+   "count": 31,
    "work_mode": {
-    "remote": 27,
+    "remote": 28,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 20,
-   "step_up": 11,
-   "salary_disclosed": 21,
-   "salary_median": 85000,
+   "step_up": 10,
+   "salary_disclosed": 20,
+   "salary_median": 78796,
    "top_employers": [
     [
      "Oscar Health",
@@ -105,31 +105,31 @@
      2
     ],
     [
+     "Lifelancer",
+     1
+    ],
+    [
      "Minnesota Autism Center",
      1
     ],
     [
-     "Precision Medicine Group",
-     1
-    ],
-    [
-     "Solace",
+     "Anteris Technologies",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 44,
+   "count": 42,
    "work_mode": {
-    "remote": 37,
+    "remote": 35,
     "hybrid": 7
    },
    "near_home": 0,
-   "permanent": 33,
+   "permanent": 32,
    "step_up": 13,
    "salary_disclosed": 30,
-   "salary_median": 131020,
+   "salary_median": 129828,
    "top_employers": [
     [
      "Oscar Health",
@@ -137,15 +137,11 @@
     ],
     [
      "Bask Health",
-     5
+     4
     ],
     [
      "Molina Healthcare",
      3
-    ],
-    [
-     "Humana",
-     2
     ],
     [
      "Blue Cross & Blue Shield of Rhode Island",
@@ -154,36 +150,36 @@
     [
      "Dane Street",
      2
+    ],
+    [
+     "Accenture",
+     1
     ]
    ]
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 38,
+   "count": 41,
    "work_mode": {
-    "remote": 38
+    "remote": 41
    },
    "near_home": 0,
-   "permanent": 33,
-   "step_up": 24,
-   "salary_disclosed": 35,
-   "salary_median": 156000,
+   "permanent": 36,
+   "step_up": 30,
+   "salary_disclosed": 37,
+   "salary_median": 180000,
    "top_employers": [
     [
-     "Johns Hopkins University",
-     6
-    ],
-    [
      "Lifelancer",
-     6
+     13
     ],
     [
-     "Worldwide Clinical Trials",
+     "Johns Hopkins University",
      5
     ],
     [
-     "Children's Hospital of Philadelphia",
-     2
+     "Worldwide Clinical Trials",
+     4
     ],
     [
      "Abbott",
@@ -191,6 +187,10 @@
     ],
     [
      "Yale University",
+     1
+    ],
+    [
+     "Candel Therapeutics",
      1
     ]
    ]
@@ -203,10 +203,10 @@
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 31,
-   "step_up": 29,
+   "permanent": 33,
+   "step_up": 31,
    "salary_disclosed": 28,
-   "salary_median": 127624,
+   "salary_median": 148951,
    "top_employers": [
     [
      "Oscar Health",
@@ -214,6 +214,10 @@
     ],
     [
      "SCAN",
+     3
+    ],
+    [
+     "Kontakt.io",
      3
     ],
     [
@@ -227,10 +231,6 @@
     [
      "Welbe Health",
      1
-    ],
-    [
-     "Solace",
-     1
     ]
    ]
   },
@@ -241,10 +241,10 @@
     "remote": 11
    },
    "near_home": 0,
-   "permanent": 9,
-   "step_up": 4,
-   "salary_disclosed": 9,
-   "salary_median": 126200,
+   "permanent": 8,
+   "step_up": 3,
+   "salary_disclosed": 8,
+   "salary_median": 117500,
    "top_employers": [
     [
      "NationsBenefits, LLC",
@@ -259,7 +259,7 @@
      1
     ],
     [
-     "Centene Corporation",
+     "AlphaHire",
      1
     ],
     [
@@ -274,10 +274,9 @@
   }
  },
  "sources": {
-  "himalayas": 148,
-  "greenhouse": 27,
-  "jobicy": 14,
-  "remoteok": 2
+  "himalayas": 138,
+  "greenhouse": 28,
+  "jobicy": 20
  },
  "codebook": [
   {
