@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-24T17:29:24+00:00",
- "total": 186,
+ "generated_at": "2026-12-25T17:26:10+00:00",
+ "total": 202,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 22,
+   "count": 27,
    "work_mode": {
-    "remote": 22
+    "remote": 27
    },
    "near_home": 0,
-   "permanent": 16,
-   "step_up": 5,
-   "salary_disclosed": 13,
-   "salary_median": 98894,
+   "permanent": 21,
+   "step_up": 7,
+   "salary_disclosed": 16,
+   "salary_median": 101197,
    "top_employers": [
     [
-     "Molina Healthcare",
-     2
+     "Humana",
+     3
     ],
     [
-     "Humana",
+     "Molina Healthcare",
      2
     ],
     [
@@ -31,27 +31,27 @@
      1
     ],
     [
-     "Public Consulting Group",
+     "Integrated Dermatology",
      1
     ],
     [
-     "CommonSpirit Health",
+     "Public Consulting Group",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 95,
+   "count": 104,
    "work_mode": {
-    "remote": 79,
+    "remote": 88,
     "hybrid": 16
    },
    "near_home": 0,
-   "permanent": 61,
-   "step_up": 34,
-   "salary_disclosed": 73,
-   "salary_median": 117868,
+   "permanent": 70,
+   "step_up": 37,
+   "salary_disclosed": 80,
+   "salary_median": 118284,
    "top_employers": [
     [
      "Oscar Health",
@@ -66,12 +66,12 @@
      4
     ],
     [
-     "Aviary Health",
-     4
+     "Humana",
+     3
     ],
     [
-     "Humana",
-     2
+     "Aviary Health",
+     3
     ],
     [
      "Gainwell Technologies",
@@ -87,17 +87,17 @@
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 20,
-   "step_up": 10,
-   "salary_disclosed": 20,
-   "salary_median": 78796,
+   "permanent": 21,
+   "step_up": 9,
+   "salary_disclosed": 19,
+   "salary_median": 85000,
    "top_employers": [
     [
      "Oscar Health",
      3
     ],
     [
-     "CommonSpirit Health",
+     "CorroHealth",
      2
     ],
     [
@@ -109,26 +109,26 @@
      1
     ],
     [
-     "Minnesota Autism Center",
+     "CommonSpirit Health",
      1
     ],
     [
-     "Anteris Technologies",
+     "Minnesota Autism Center",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 42,
+   "count": 44,
    "work_mode": {
-    "remote": 35,
+    "remote": 37,
     "hybrid": 7
    },
    "near_home": 0,
-   "permanent": 32,
-   "step_up": 13,
-   "salary_disclosed": 30,
+   "permanent": 34,
+   "step_up": 15,
+   "salary_disclosed": 32,
    "salary_median": 129828,
    "top_employers": [
     [
@@ -159,15 +159,15 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 41,
+   "count": 42,
    "work_mode": {
-    "remote": 41
+    "remote": 42
    },
    "near_home": 0,
    "permanent": 36,
-   "step_up": 30,
-   "salary_disclosed": 37,
-   "salary_median": 180000,
+   "step_up": 32,
+   "salary_disclosed": 38,
+   "salary_median": 169250,
    "top_employers": [
     [
      "Lifelancer",
@@ -197,16 +197,16 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 40,
+   "count": 50,
    "work_mode": {
-    "remote": 35,
+    "remote": 45,
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 33,
-   "step_up": 31,
-   "salary_disclosed": 28,
-   "salary_median": 148951,
+   "permanent": 43,
+   "step_up": 42,
+   "salary_disclosed": 37,
+   "salary_median": 144198,
    "top_employers": [
     [
      "Oscar Health",
@@ -225,11 +225,11 @@
      1
     ],
     [
-     "Humana",
+     "Leidos",
      1
     ],
     [
-     "Welbe Health",
+     "Humana",
      1
     ]
    ]
@@ -242,9 +242,9 @@
    },
    "near_home": 0,
    "permanent": 8,
-   "step_up": 3,
+   "step_up": 2,
    "salary_disclosed": 8,
-   "salary_median": 117500,
+   "salary_median": 125000,
    "top_employers": [
     [
      "NationsBenefits, LLC",
@@ -255,7 +255,7 @@
      1
     ],
     [
-     "Labcorp",
+     "Blue Stone Strategy Partners",
      1
     ],
     [
@@ -274,9 +274,10 @@
   }
  },
  "sources": {
-  "himalayas": 138,
+  "himalayas": 147,
   "greenhouse": 28,
-  "jobicy": 20
+  "jobicy": 25,
+  "remoteok": 2
  },
  "codebook": [
   {

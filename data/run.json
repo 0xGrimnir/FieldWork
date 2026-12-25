@@ -1,12 +1,12 @@
 {
- "ran_at": "2026-12-24T17:29:19+00:00",
- "fetched": 1792,
- "in_scope": 211,
- "unique": 186,
+ "ran_at": "2026-12-25T17:26:03+00:00",
+ "fetched": 1793,
+ "in_scope": 230,
+ "unique": 202,
  "sources": {
   "usajobs": "skipped: usajobs: set USAJOBS_API_KEY and USAJOBS_EMAIL",
   "adzuna": "skipped: adzuna: set ADZUNA_APP_ID and ADZUNA_APP_KEY",
-  "himalayas": "ok 742",
+  "himalayas": "ok 743",
   "remotive": "ok 240",
   "jobicy": "ok 500",
   "remoteok": "ok 100",
@@ -15,11 +15,11 @@
   "greenhouse:cloverhealth": "ok 50"
  },
  "opportunities": {
-  "kept": 27,
+  "kept": 8,
   "sources": {
    "grantsgov": "ok 47",
    "aaa": "ok 10",
-   "zooniverse": "ok 19",
+   "zooniverse": "error: FetchError: www.zooniverse.org: HTTP 500",
    "curated": "ok 5"
   }
  },

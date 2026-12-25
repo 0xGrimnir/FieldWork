@@ -12,3 +12,4 @@
 {"date": "2026-12-22", "total": 185, "lanes": {"medicaid": 22, "payer-ops": 103, "health-data": 29, "quality": 44, "research": 39, "health-admin": 31, "public-health": 12}, "remote": 165, "near_home": 0}
 {"date": "2026-12-23", "total": 191, "lanes": {"medicaid": 24, "payer-ops": 102, "health-data": 30, "quality": 44, "research": 38, "health-admin": 40, "public-health": 11}, "remote": 171, "near_home": 0}
 {"date": "2026-12-24", "total": 186, "lanes": {"medicaid": 22, "payer-ops": 95, "health-data": 31, "quality": 42, "research": 41, "health-admin": 40, "public-health": 11}, "remote": 166, "near_home": 0}
+{"date": "2026-12-25", "total": 202, "lanes": {"medicaid": 27, "payer-ops": 104, "health-data": 31, "quality": 44, "research": 42, "health-admin": 50, "public-health": 11}, "remote": 182, "near_home": 0}
