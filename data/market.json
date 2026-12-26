@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-25T17:26:10+00:00",
- "total": 202,
+ "generated_at": "2026-12-26T16:41:27+00:00",
+ "total": 198,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 27,
+   "count": 26,
    "work_mode": {
-    "remote": 27
+    "remote": 26
    },
    "near_home": 0,
-   "permanent": 21,
+   "permanent": 20,
    "step_up": 7,
    "salary_disclosed": 16,
    "salary_median": 101197,
@@ -42,16 +42,16 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 104,
+   "count": 97,
    "work_mode": {
-    "remote": 88,
+    "remote": 81,
     "hybrid": 16
    },
    "near_home": 0,
-   "permanent": 70,
-   "step_up": 37,
-   "salary_disclosed": 80,
-   "salary_median": 118284,
+   "permanent": 67,
+   "step_up": 35,
+   "salary_disclosed": 73,
+   "salary_median": 125000,
    "top_employers": [
     [
      "Oscar Health",
@@ -70,27 +70,27 @@
      3
     ],
     [
-     "Aviary Health",
-     3
+     "ArchWell Health",
+     2
     ],
     [
-     "Gainwell Technologies",
+     "Lumeris",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 31,
+   "count": 29,
    "work_mode": {
-    "remote": 28,
+    "remote": 26,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 21,
+   "permanent": 20,
    "step_up": 9,
-   "salary_disclosed": 19,
-   "salary_median": 85000,
+   "salary_disclosed": 17,
+   "salary_median": 93600,
    "top_employers": [
     [
      "Oscar Health",
@@ -98,10 +98,6 @@
     ],
     [
      "CorroHealth",
-     2
-    ],
-    [
-     "GoHealth Urgent Care",
      2
     ],
     [
@@ -115,21 +111,25 @@
     [
      "Minnesota Autism Center",
      1
+    ],
+    [
+     "Anteris Technologies",
+     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 44,
+   "count": 45,
    "work_mode": {
-    "remote": 37,
+    "remote": 38,
     "hybrid": 7
    },
    "near_home": 0,
-   "permanent": 34,
+   "permanent": 35,
    "step_up": 15,
-   "salary_disclosed": 32,
-   "salary_median": 129828,
+   "salary_disclosed": 33,
+   "salary_median": 130000,
    "top_employers": [
     [
      "Oscar Health",
@@ -197,27 +197,27 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 50,
+   "count": 53,
    "work_mode": {
-    "remote": 45,
+    "remote": 48,
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 43,
-   "step_up": 42,
-   "salary_disclosed": 37,
-   "salary_median": 144198,
+   "permanent": 46,
+   "step_up": 45,
+   "salary_disclosed": 40,
+   "salary_median": 144599,
    "top_employers": [
     [
      "Oscar Health",
      6
     ],
     [
-     "SCAN",
-     3
+     "Kontakt.io",
+     4
     ],
     [
-     "Kontakt.io",
+     "SCAN",
      3
     ],
     [
@@ -236,15 +236,15 @@
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 11,
+   "count": 12,
    "work_mode": {
-    "remote": 11
+    "remote": 12
    },
    "near_home": 0,
-   "permanent": 8,
+   "permanent": 9,
    "step_up": 2,
-   "salary_disclosed": 8,
-   "salary_median": 125000,
+   "salary_disclosed": 9,
+   "salary_median": 135000,
    "top_employers": [
     [
      "NationsBenefits, LLC",
@@ -263,18 +263,18 @@
      1
     ],
     [
-     "Johns Hopkins University",
+     "Sharp HealthCare",
      1
     ],
     [
-     "Guidehealth",
+     "Johns Hopkins University",
      1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 147,
+  "himalayas": 143,
   "greenhouse": 28,
   "jobicy": 25,
   "remoteok": 2
