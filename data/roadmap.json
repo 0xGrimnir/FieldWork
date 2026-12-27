@@ -646,20 +646,20 @@
    "manager"
   ]
  },
- "total": 198,
+ "total": 202,
  "verdicts": {
-  "apply-and-close": 40,
-  "build-toward": 92,
-  "apply-now": 46,
-  "unclear": 12,
+  "apply-and-close": 41,
+  "build-toward": 94,
+  "apply-now": 45,
+  "unclear": 14,
   "not-your-road": 8
  },
- "step_up_total": 133,
+ "step_up_total": 135,
  "step_up_verdicts": {
   "apply-and-close": 25,
-  "build-toward": 65,
-  "apply-now": 28,
-  "unclear": 8,
+  "build-toward": 66,
+  "apply-now": 27,
+  "unclear": 10,
   "not-your-road": 7
  },
  "families": [
@@ -688,10 +688,10 @@
    "id": "improvement",
    "label": "Process improvement and operations",
    "headline": "Payer operations process improvement | Lean Six Sigma Green/A3 | SOPs and workflow design | MBA",
-   "count": 18,
+   "count": 19,
    "apply_now": 5,
    "apply_and_close": 7,
-   "median_pay": 129788,
+   "median_pay": 138000,
    "employers": [
     "Oscar Health",
     "Welbe Health",
@@ -748,27 +748,6 @@
    ]
   },
   {
-   "id": "compliance",
-   "label": "Compliance, incidents and program integrity",
-   "headline": "Medicaid compliance and critical incident reporting | HIPAA and CMS standards | MBA",
-   "count": 8,
-   "apply_now": 1,
-   "apply_and_close": 2,
-   "median_pay": 117000,
-   "employers": [
-    "Oscar Health",
-    "Ensemble Health Partners",
-    "Modernizing Medicine, Inc.",
-    "Yale University"
-   ],
-   "titles": [
-    "YCCI Manager, Clinical Research Billing Compliance",
-    "Compliance Program Manager",
-    "Compliance Analyst",
-    "Senior Corporate Accounting & Compliance Analyst II"
-   ]
-  },
-  {
    "id": "experience",
    "label": "Patient and member experience",
    "headline": "Member experience in Medicaid LTSS | CPXP candidate (April 2027) | Health literacy researcher",
@@ -793,21 +772,42 @@
    "id": "research",
    "label": "Research coordination and ethics",
    "headline": "Health literacy researcher (HeaLSS, 2026) | Human subjects protection, CITI | MBA, DBA candidate",
-   "count": 28,
+   "count": 29,
    "apply_now": 1,
    "apply_and_close": 1,
    "median_pay": 193000,
    "employers": [
     "Lifelancer",
     "Worldwide Clinical Trials",
-    "CPC Clinical Research",
-    "The Emmes Company, LLC"
+    "Anteris Technologies",
+    "CPC Clinical Research"
    ],
    "titles": [
     "Sr. Clinical Research Associate",
     "Senior Clinical Research Associate (CRA)",
     "Lead Clinical Research Associate",
     "Senior Specialist, Clinical Research Monitoring"
+   ]
+  },
+  {
+   "id": "compliance",
+   "label": "Compliance, incidents and program integrity",
+   "headline": "Medicaid compliance and critical incident reporting | HIPAA and CMS standards | MBA",
+   "count": 8,
+   "apply_now": 0,
+   "apply_and_close": 2,
+   "median_pay": 110000,
+   "employers": [
+    "Oscar Health",
+    "Astrana Health",
+    "Ensemble Health Partners",
+    "Modernizing Medicine, Inc."
+   ],
+   "titles": [
+    "Sr. Claims Auditor (Delegation Oversight)",
+    "YCCI Manager, Clinical Research Billing Compliance",
+    "Compliance Analyst",
+    "Senior Corporate Accounting & Compliance Analyst II"
    ]
   },
   {
@@ -881,12 +881,12 @@
    "effort": "reframe",
    "time": "Today, then 3 to 6 months",
    "steps": "On the application, lead with the Assistant Manager role (about 20 associates: hiring, scheduling, training and performance) and with the leadership you do now: cross-training, being the team's intake contact, and overseeing special projects. Over the next quarter, ask your manager to name you the team's trainer or lead in writing, so the title catches up with the work.",
-   "jobs": 44,
-   "step_up": 24,
-   "unlocks": 18,
-   "unlocks_step_up": 6,
-   "value": 21.0,
-   "focus_value": 21.0,
+   "jobs": 45,
+   "step_up": 25,
+   "unlocks": 19,
+   "unlocks_step_up": 7,
+   "value": 22.5,
+   "focus_value": 22.5,
    "unlocks_outside": 0
   },
   {
@@ -960,6 +960,20 @@
    "unlocks_outside": 0
   },
   {
+   "id": "pharmacy",
+   "title": "Pharmacy benefits",
+   "effort": "medium",
+   "time": "2 to 6 months",
+   "steps": "Pharmacy benefit work is a neighbouring field. Unless you want to move into it, treat these postings as a stretch.",
+   "jobs": 2,
+   "step_up": 1,
+   "unlocks": 2,
+   "unlocks_step_up": 1,
+   "value": 2.5,
+   "focus_value": 2.5,
+   "unlocks_outside": 0
+  },
+  {
    "id": "him-cert",
    "title": "RHIA or RHIT",
    "effort": "long",
@@ -971,20 +985,6 @@
    "unlocks_step_up": 1,
    "value": 2.5,
    "focus_value": 2.5,
-   "unlocks_outside": 0
-  },
-  {
-   "id": "pharmacy",
-   "title": "Pharmacy benefits",
-   "effort": "medium",
-   "time": "2 to 6 months",
-   "steps": "Pharmacy benefit work is a neighbouring field. Unless you want to move into it, treat these postings as a stretch.",
-   "jobs": 1,
-   "step_up": 1,
-   "unlocks": 1,
-   "unlocks_step_up": 1,
-   "value": 1.5,
-   "focus_value": 1.5,
    "unlocks_outside": 0
   },
   {
@@ -1034,12 +1034,12 @@
    "jobs": 10
   },
   {
-   "label": "Good Clinical Practice training",
+   "label": "Strategic and financial analysis",
    "jobs": 10
   },
   {
-   "label": "Strategic and financial analysis",
-   "jobs": 9
+   "label": "Good Clinical Practice training",
+   "jobs": 10
   },
   {
    "label": "PMP",
@@ -1047,7 +1047,7 @@
   },
   {
    "label": "5+ years of supervising or leading staff",
-   "jobs": 5
+   "jobs": 6
   },
   {
    "label": "Tableau or Power BI dashboards",
@@ -1061,7 +1061,7 @@
  "framing": [
   {
    "label": "Project and program management",
-   "jobs": 35
+   "jobs": 36
   },
   {
    "label": "Claims",
@@ -1119,7 +1119,7 @@
    "items": [
     {
      "title": "Show analysis with an artifact",
-     "why": "It comes up as a required gap in 51 of today's postings.",
+     "why": "It comes up as a required gap in 53 of today's postings.",
      "steps": "Point to concrete analysis: Pareto analysis that set the provider data team's priorities, the HeaLSS comparison of two national datasets, and the MBA capstone. If a tool is named, close that tool gap too."
     },
     {
@@ -1162,5 +1162,5 @@
    ]
   }
  ],
- "parsed": 161
+ "parsed": 165
 }
