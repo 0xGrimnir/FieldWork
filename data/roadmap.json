@@ -646,20 +646,20 @@
    "manager"
   ]
  },
- "total": 202,
+ "total": 196,
  "verdicts": {
   "apply-and-close": 41,
-  "build-toward": 94,
-  "apply-now": 45,
-  "unclear": 14,
+  "build-toward": 91,
+  "apply-now": 43,
+  "unclear": 13,
   "not-your-road": 8
  },
- "step_up_total": 135,
+ "step_up_total": 130,
  "step_up_verdicts": {
   "apply-and-close": 25,
-  "build-toward": 66,
-  "apply-now": 27,
-  "unclear": 10,
+  "build-toward": 63,
+  "apply-now": 26,
+  "unclear": 9,
   "not-your-road": 7
  },
  "families": [
@@ -690,8 +690,8 @@
    "headline": "Payer operations process improvement | Lean Six Sigma Green/A3 | SOPs and workflow design | MBA",
    "count": 19,
    "apply_now": 5,
-   "apply_and_close": 7,
-   "median_pay": 138000,
+   "apply_and_close": 8,
+   "median_pay": 140500,
    "employers": [
     "Oscar Health",
     "Welbe Health",
@@ -699,31 +699,10 @@
     "Maximus"
    ],
    "titles": [
-    "Product Operations Manager",
     "Senior Operations Specialist - People Team",
     "Health Plan Services Claim Operations Project Manager",
-    "Practice Operations Manager"
-   ]
-  },
-  {
-   "id": "data",
-   "label": "Healthcare data and analysis",
-   "headline": "Healthcare data integrity: provider and member data across four lines of business | MBA",
-   "count": 12,
-   "apply_now": 6,
-   "apply_and_close": 2,
-   "median_pay": 86600,
-   "employers": [
-    "Oscar Health",
-    "General Dynamics Information Technology",
-    "The Henry Ford Health System",
-    "Public Consulting Group"
-   ],
-   "titles": [
-    "Project Specialist - Medicaid Cost Reporting",
-    "IRB Analyst II",
-    "Health Data Analyst - Medicaid",
-    "Senior Research Analyst"
+    "Practice Operations Manager",
+    "Managing Consultant - Clinical and Operational Improvement"
    ]
   },
   {
@@ -748,13 +727,34 @@
    ]
   },
   {
+   "id": "data",
+   "label": "Healthcare data and analysis",
+   "headline": "Healthcare data integrity: provider and member data across four lines of business | MBA",
+   "count": 11,
+   "apply_now": 6,
+   "apply_and_close": 2,
+   "median_pay": 86600,
+   "employers": [
+    "Oscar Health",
+    "General Dynamics Information Technology",
+    "The Henry Ford Health System",
+    "Public Consulting Group"
+   ],
+   "titles": [
+    "Project Specialist - Medicaid Cost Reporting",
+    "IRB Analyst II",
+    "Senior Research Analyst",
+    "Health Plan Business Pricing/Facets Configuration Analyst - Health Alliance Plan"
+   ]
+  },
+  {
    "id": "experience",
    "label": "Patient and member experience",
    "headline": "Member experience in Medicaid LTSS | CPXP candidate (April 2027) | Health literacy researcher",
    "count": 6,
    "apply_now": 1,
    "apply_and_close": 2,
-   "median_pay": 173309,
+   "median_pay": 174829,
    "employers": [
     "Oscar Health",
     "Early Medical",
@@ -773,7 +773,7 @@
    "label": "Research coordination and ethics",
    "headline": "Health literacy researcher (HeaLSS, 2026) | Human subjects protection, CITI | MBA, DBA candidate",
    "count": 29,
-   "apply_now": 1,
+   "apply_now": 0,
    "apply_and_close": 1,
    "median_pay": 193000,
    "employers": [
@@ -793,10 +793,10 @@
    "id": "compliance",
    "label": "Compliance, incidents and program integrity",
    "headline": "Medicaid compliance and critical incident reporting | HIPAA and CMS standards | MBA",
-   "count": 8,
+   "count": 6,
    "apply_now": 0,
-   "apply_and_close": 2,
-   "median_pay": 110000,
+   "apply_and_close": 1,
+   "median_pay": 98894,
    "employers": [
     "Oscar Health",
     "Astrana Health",
@@ -806,29 +806,29 @@
    "titles": [
     "Sr. Claims Auditor (Delegation Oversight)",
     "YCCI Manager, Clinical Research Billing Compliance",
-    "Compliance Analyst",
-    "Senior Corporate Accounting & Compliance Analyst II"
+    "Risk Adjustment Coder Specialist",
+    "Senior Coding Compliance Auditor - Inpatient"
    ]
   },
   {
    "id": "quality",
    "label": "Quality, HEDIS and accreditation",
    "headline": "Healthcare quality: HEDIS validation, Lean Six Sigma Green/A3, CPHQ candidate (2027) | MBA",
-   "count": 8,
+   "count": 6,
    "apply_now": 0,
    "apply_and_close": 1,
    "median_pay": 136312,
    "employers": [
-    "Oscar Health",
     "Dane Street",
     "EXL",
-    "Lumeris"
+    "Lumeris",
+    "Blue Cross & Blue Shield of Rhode Island"
    ],
    "titles": [
-    "Manager, Program Accreditation Strategy",
     "Principal Program Manager, Medicare Stars & Provider Quality",
     "Lead Quality Mangement Analyst-DSNP",
-    "Quality Analyst \u2013 Data Mining, Payment Integrity"
+    "Quality Analyst \u2013 Data Mining, Payment Integrity",
+    "Group Health Quality Analyst 1 (Nights)"
    ]
   },
   {
@@ -881,8 +881,8 @@
    "effort": "reframe",
    "time": "Today, then 3 to 6 months",
    "steps": "On the application, lead with the Assistant Manager role (about 20 associates: hiring, scheduling, training and performance) and with the leadership you do now: cross-training, being the team's intake contact, and overseeing special projects. Over the next quarter, ask your manager to name you the team's trainer or lead in writing, so the title catches up with the work.",
-   "jobs": 45,
-   "step_up": 25,
+   "jobs": 47,
+   "step_up": 27,
    "unlocks": 19,
    "unlocks_step_up": 7,
    "value": 22.5,
@@ -895,8 +895,8 @@
    "effort": "medium",
    "time": "3 to 6 months",
    "steps": "Add CITI Good Clinical Practice, and look for an IRB community seat or research volunteer role (see the Press tab) that puts current research operations on your record.",
-   "jobs": 33,
-   "step_up": 30,
+   "jobs": 34,
+   "step_up": 31,
    "unlocks": 29,
    "unlocks_step_up": 26,
    "value": 18.6,
@@ -918,20 +918,6 @@
    "unlocks_outside": 1
   },
   {
-   "id": "pmp",
-   "title": "Project management credential",
-   "effort": "medium",
-   "time": "2 to 4 months",
-   "steps": "Check PMI's current eligibility rules. If you can't yet document the project-leadership hours the PMP asks for, the CAPM is PMI's entry credential. Meanwhile, write your special projects and the doctoral project up as projects with scope, timeline and result.",
-   "jobs": 8,
-   "step_up": 8,
-   "unlocks": 3,
-   "unlocks_step_up": 3,
-   "value": 4.5,
-   "focus_value": 4.5,
-   "unlocks_outside": 0
-  },
-  {
    "id": "coding",
    "title": "Medical coding certification",
    "effort": "long",
@@ -943,6 +929,20 @@
    "unlocks_step_up": 1,
    "value": 3.5,
    "focus_value": 3.5,
+   "unlocks_outside": 0
+  },
+  {
+   "id": "pmp",
+   "title": "Project management credential",
+   "effort": "medium",
+   "time": "2 to 4 months",
+   "steps": "Check PMI's current eligibility rules. If you can't yet document the project-leadership hours the PMP asks for, the CAPM is PMI's entry credential. Meanwhile, write your special projects and the doctoral project up as projects with scope, timeline and result.",
+   "jobs": 8,
+   "step_up": 8,
+   "unlocks": 2,
+   "unlocks_step_up": 2,
+   "value": 3.0,
+   "focus_value": 3.0,
    "unlocks_outside": 0
   },
   {
@@ -1002,32 +1002,28 @@
    "unlocks_outside": 0
   },
   {
-   "id": "stats-software",
-   "title": "Basic statistical software",
-   "effort": "medium",
-   "time": "1 to 3 months",
-   "steps": "Learn enough R or Python to reproduce one HeaLSS comparison, and publish the script. Your co-author built the pipeline, so you can start from working code.",
-   "jobs": 1,
-   "step_up": 1,
-   "unlocks": 1,
-   "unlocks_step_up": 1,
-   "value": 1.5,
-   "focus_value": 1.5,
+   "id": "project-proof",
+   "title": "Write your projects up as projects",
+   "effort": "reframe",
+   "time": "Today",
+   "steps": "Give each special project a one-line scope, role and result, along with the data migration test cases and the doctoral project, so screeners see project management rather than tasks.",
+   "jobs": 50,
+   "step_up": 35,
+   "unlocks": 0,
+   "unlocks_step_up": 0,
+   "value": 0.0,
+   "focus_value": 0.0,
    "unlocks_outside": 0
   }
  ],
  "top_gaps": [
   {
    "label": "Clinical trials operations",
-   "jobs": 30
+   "jobs": 31
   },
   {
    "label": "Data analysis and reporting",
-   "jobs": 27
-  },
-  {
-   "label": "SQL",
-   "jobs": 10
+   "jobs": 26
   },
   {
    "label": "Revenue cycle and billing",
@@ -1042,16 +1038,20 @@
    "jobs": 10
   },
   {
+   "label": "SQL",
+   "jobs": 9
+  },
+  {
    "label": "PMP",
    "jobs": 8
   },
   {
    "label": "5+ years of supervising or leading staff",
-   "jobs": 6
+   "jobs": 7
   },
   {
    "label": "Tableau or Power BI dashboards",
-   "jobs": 5
+   "jobs": 6
   },
   {
    "label": "8+ years of project and program management",
@@ -1061,26 +1061,26 @@
  "framing": [
   {
    "label": "Project and program management",
-   "jobs": 36
+   "jobs": 35
   },
   {
    "label": "Claims",
-   "jobs": 17
+   "jobs": 15
   },
   {
    "label": "Consulting or client-facing work",
-   "jobs": 11
+   "jobs": 12
   },
   {
    "label": "Medicare and Medicare Advantage",
    "jobs": 9
   },
   {
-   "label": "Supervising staff",
-   "jobs": 8
+   "label": "Epic or another EHR",
+   "jobs": 9
   },
   {
-   "label": "Epic or another EHR",
+   "label": "Supervising staff",
    "jobs": 8
   },
   {
@@ -1162,5 +1162,5 @@
    ]
   }
  ],
- "parsed": 165
+ "parsed": 159
 }

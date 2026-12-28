@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-27T17:08:43+00:00",
- "total": 202,
+ "generated_at": "2026-12-28T21:12:02+00:00",
+ "total": 196,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
@@ -9,14 +9,14 @@
     "remote": 27
    },
    "near_home": 0,
-   "permanent": 21,
+   "permanent": 22,
    "step_up": 8,
-   "salary_disclosed": 17,
-   "salary_median": 98894,
+   "salary_disclosed": 18,
+   "salary_median": 89447,
    "top_employers": [
     [
      "Humana",
-     3
+     4
     ],
     [
      "Molina Healthcare",
@@ -42,20 +42,20 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 98,
+   "count": 97,
    "work_mode": {
-    "remote": 82,
-    "hybrid": 16
+    "remote": 83,
+    "hybrid": 14
    },
    "near_home": 0,
-   "permanent": 68,
-   "step_up": 35,
+   "permanent": 70,
+   "step_up": 34,
    "salary_disclosed": 74,
-   "salary_median": 121818,
+   "salary_median": 120629,
    "top_employers": [
     [
      "Oscar Health",
-     23
+     21
     ],
     [
      "Molina Healthcare",
@@ -70,31 +70,35 @@
      3
     ],
     [
-     "Astrana Health",
-     2
+     "Oscar",
+     3
     ],
     [
-     "ArchWell Health",
+     "Astrana Health",
      2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 30,
+   "count": 29,
    "work_mode": {
-    "remote": 27,
+    "remote": 26,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 21,
+   "permanent": 22,
    "step_up": 9,
    "salary_disclosed": 18,
-   "salary_median": 89300,
+   "salary_median": 77500,
    "top_employers": [
     [
      "Oscar Health",
      3
+    ],
+    [
+     "Humana",
+     2
     ],
     [
      "CorroHealth",
@@ -111,29 +115,25 @@
     [
      "Minnesota Autism Center",
      1
-    ],
-    [
-     "Anteris Technologies",
-     1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 46,
+   "count": 42,
    "work_mode": {
-    "remote": 39,
-    "hybrid": 7
+    "remote": 37,
+    "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 36,
-   "step_up": 16,
-   "salary_disclosed": 34,
-   "salary_median": 129828,
+   "permanent": 35,
+   "step_up": 13,
+   "salary_disclosed": 30,
+   "salary_median": 127328,
    "top_employers": [
     [
      "Oscar Health",
-     8
+     6
     ],
     [
      "Bask Health",
@@ -148,7 +148,7 @@
      2
     ],
     [
-     "Blue Cross & Blue Shield of Rhode Island",
+     "Humana",
      2
     ],
     [
@@ -159,14 +159,14 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 43,
+   "count": 41,
    "work_mode": {
-    "remote": 43
+    "remote": 41
    },
    "near_home": 0,
-   "permanent": 37,
-   "step_up": 33,
-   "salary_disclosed": 39,
+   "permanent": 36,
+   "step_up": 32,
+   "salary_disclosed": 37,
    "salary_median": 160000,
    "top_employers": [
     [
@@ -175,7 +175,7 @@
     ],
     [
      "Johns Hopkins University",
-     5
+     4
     ],
     [
      "Worldwide Clinical Trials",
@@ -205,8 +205,8 @@
    "near_home": 0,
    "permanent": 47,
    "step_up": 45,
-   "salary_disclosed": 41,
-   "salary_median": 145000,
+   "salary_disclosed": 42,
+   "salary_median": 144599,
    "top_employers": [
     [
      "Oscar Health",
@@ -236,15 +236,15 @@
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 11,
+   "count": 9,
    "work_mode": {
-    "remote": 11
+    "remote": 9
    },
    "near_home": 0,
    "permanent": 8,
    "step_up": 1,
-   "salary_disclosed": 8,
-   "salary_median": 129000,
+   "salary_disclosed": 7,
+   "salary_median": 115000,
    "top_employers": [
     [
      "NationsBenefits, LLC",
@@ -252,10 +252,6 @@
     ],
     [
      "Blue Stone Strategy Partners",
-     1
-    ],
-    [
-     "AlphaHire",
      1
     ],
     [
@@ -269,14 +265,18 @@
     [
      "Guidehealth",
      1
+    ],
+    [
+     "Humana",
+     1
     ]
    ]
   }
  },
  "sources": {
-  "himalayas": 146,
-  "greenhouse": 28,
-  "jobicy": 26,
+  "himalayas": 144,
+  "greenhouse": 26,
+  "jobicy": 24,
   "remoteok": 2
  },
  "codebook": [
