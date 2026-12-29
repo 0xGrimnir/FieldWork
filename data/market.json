@@ -1,25 +1,29 @@
 {
- "generated_at": "2026-12-28T21:12:02+00:00",
+ "generated_at": "2026-12-29T18:19:39+00:00",
  "total": 196,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 27,
+   "count": 29,
    "work_mode": {
-    "remote": 27
+    "remote": 29
    },
    "near_home": 0,
-   "permanent": 22,
+   "permanent": 24,
    "step_up": 8,
-   "salary_disclosed": 18,
-   "salary_median": 89447,
+   "salary_disclosed": 20,
+   "salary_median": 98894,
    "top_employers": [
     [
      "Humana",
-     4
+     5
     ],
     [
      "Molina Healthcare",
+     2
+    ],
+    [
+     "Oscar",
      2
     ],
     [
@@ -33,64 +37,60 @@
     [
      "Integrated Dermatology",
      1
-    ],
-    [
-     "Public Consulting Group",
-     1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 97,
+   "count": 103,
    "work_mode": {
-    "remote": 83,
+    "remote": 89,
     "hybrid": 14
    },
    "near_home": 0,
-   "permanent": 70,
-   "step_up": 34,
-   "salary_disclosed": 74,
-   "salary_median": 120629,
+   "permanent": 75,
+   "step_up": 37,
+   "salary_disclosed": 80,
+   "salary_median": 114846,
    "top_employers": [
     [
      "Oscar Health",
      21
     ],
     [
+     "Oscar",
+     6
+    ],
+    [
      "Molina Healthcare",
      5
     ],
     [
-     "SCAN",
+     "Humana",
      4
     ],
     [
-     "Humana",
+     "SCAN",
      3
     ],
     [
-     "Oscar",
+     "Gainwell Technologies",
      3
-    ],
-    [
-     "Astrana Health",
-     2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 29,
+   "count": 30,
    "work_mode": {
-    "remote": 26,
+    "remote": 27,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 22,
    "step_up": 9,
-   "salary_disclosed": 18,
-   "salary_median": 77500,
+   "salary_disclosed": 20,
+   "salary_median": 67240,
    "top_employers": [
     [
      "Oscar Health",
@@ -120,15 +120,15 @@
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 42,
+   "count": 40,
    "work_mode": {
-    "remote": 37,
+    "remote": 35,
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 35,
+   "permanent": 33,
    "step_up": 13,
-   "salary_disclosed": 30,
+   "salary_disclosed": 28,
    "salary_median": 127328,
    "top_employers": [
     [
@@ -159,19 +159,19 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 41,
+   "count": 40,
    "work_mode": {
-    "remote": 41
+    "remote": 40
    },
    "near_home": 0,
-   "permanent": 36,
+   "permanent": 35,
    "step_up": 32,
    "salary_disclosed": 37,
-   "salary_median": 160000,
+   "salary_median": 180000,
    "top_employers": [
     [
      "Lifelancer",
-     13
+     14
     ],
     [
      "Johns Hopkins University",
@@ -182,43 +182,43 @@
      4
     ],
     [
-     "Anteris Technologies",
-     2
-    ],
-    [
      "Abbott",
      1
     ],
     [
      "Yale University",
      1
+    ],
+    [
+     "Candel Therapeutics",
+     1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 54,
+   "count": 48,
    "work_mode": {
-    "remote": 49,
+    "remote": 43,
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 47,
-   "step_up": 45,
-   "salary_disclosed": 42,
-   "salary_median": 144599,
+   "permanent": 41,
+   "step_up": 40,
+   "salary_disclosed": 39,
+   "salary_median": 135000,
    "top_employers": [
     [
      "Oscar Health",
      6
     ],
     [
-     "Kontakt.io",
-     4
+     "SCAN",
+     2
     ],
     [
-     "SCAN",
-     3
+     "Oscar",
+     1
     ],
     [
      "Public Consulting Group",
@@ -274,9 +274,9 @@
   }
  },
  "sources": {
-  "himalayas": 144,
+  "jobicy": 23,
+  "himalayas": 145,
   "greenhouse": 26,
-  "jobicy": 24,
   "remoteok": 2
  },
  "codebook": [
