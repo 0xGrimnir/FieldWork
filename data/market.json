@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-29T18:19:39+00:00",
- "total": 196,
+ "generated_at": "2026-12-30T18:05:02+00:00",
+ "total": 198,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 29,
+   "count": 25,
    "work_mode": {
-    "remote": 29
+    "remote": 25
    },
    "near_home": 0,
-   "permanent": 24,
-   "step_up": 8,
-   "salary_disclosed": 20,
-   "salary_median": 98894,
+   "permanent": 20,
+   "step_up": 7,
+   "salary_disclosed": 16,
+   "salary_median": 89447,
    "top_employers": [
     [
      "Humana",
-     5
-    ],
-    [
-     "Molina Healthcare",
-     2
+     4
     ],
     [
      "Oscar",
+     2
+    ],
+    [
+     "Molina Healthcare",
      2
     ],
     [
@@ -42,16 +42,16 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 103,
+   "count": 104,
    "work_mode": {
-    "remote": 89,
+    "remote": 90,
     "hybrid": 14
    },
    "near_home": 0,
-   "permanent": 75,
-   "step_up": 37,
+   "permanent": 77,
+   "step_up": 40,
    "salary_disclosed": 80,
-   "salary_median": 114846,
+   "salary_median": 117868,
    "top_employers": [
     [
      "Oscar Health",
@@ -66,11 +66,11 @@
      5
     ],
     [
-     "Humana",
+     "SCAN",
      4
     ],
     [
-     "SCAN",
+     "Humana",
      3
     ],
     [
@@ -81,16 +81,16 @@
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 30,
+   "count": 29,
    "work_mode": {
-    "remote": 27,
+    "remote": 26,
     "hybrid": 3
    },
    "near_home": 0,
    "permanent": 22,
-   "step_up": 9,
-   "salary_disclosed": 20,
-   "salary_median": 67240,
+   "step_up": 11,
+   "salary_disclosed": 19,
+   "salary_median": 70720,
    "top_employers": [
     [
      "Oscar Health",
@@ -113,7 +113,7 @@
      1
     ],
     [
-     "Minnesota Autism Center",
+     "Precision Medicine Group",
      1
     ]
    ]
@@ -127,9 +127,9 @@
    },
    "near_home": 0,
    "permanent": 33,
-   "step_up": 13,
-   "salary_disclosed": 28,
-   "salary_median": 127328,
+   "step_up": 14,
+   "salary_disclosed": 30,
+   "salary_median": 129828,
    "top_employers": [
     [
      "Oscar Health",
@@ -140,15 +140,15 @@
      4
     ],
     [
-     "Molina Healthcare",
-     3
-    ],
-    [
      "Astrana Health",
      2
     ],
     [
      "Humana",
+     2
+    ],
+    [
+     "Molina Healthcare",
      2
     ],
     [
@@ -159,12 +159,12 @@
   },
   "research": {
    "label": "Research coordination & human subjects",
-   "count": 40,
+   "count": 41,
    "work_mode": {
-    "remote": 40
+    "remote": 41
    },
    "near_home": 0,
-   "permanent": 35,
+   "permanent": 36,
    "step_up": 32,
    "salary_disclosed": 37,
    "salary_median": 180000,
@@ -175,7 +175,7 @@
     ],
     [
      "Johns Hopkins University",
-     4
+     5
     ],
     [
      "Worldwide Clinical Trials",
@@ -190,31 +190,31 @@
      1
     ],
     [
-     "Candel Therapeutics",
+     "Precision Medicine Group",
      1
     ]
    ]
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 48,
+   "count": 47,
    "work_mode": {
-    "remote": 43,
-    "hybrid": 5
+    "remote": 41,
+    "hybrid": 6
    },
    "near_home": 0,
-   "permanent": 41,
+   "permanent": 39,
    "step_up": 40,
-   "salary_disclosed": 39,
-   "salary_median": 135000,
+   "salary_disclosed": 36,
+   "salary_median": 137500,
    "top_employers": [
     [
      "Oscar Health",
-     6
+     7
     ],
     [
      "SCAN",
-     2
+     3
     ],
     [
      "Oscar",
@@ -229,7 +229,7 @@
      1
     ],
     [
-     "Humana",
+     "Maximus",
      1
     ]
    ]
@@ -274,9 +274,9 @@
   }
  },
  "sources": {
-  "jobicy": 23,
-  "himalayas": 145,
-  "greenhouse": 26,
+  "jobicy": 19,
+  "himalayas": 150,
+  "greenhouse": 27,
   "remoteok": 2
  },
  "codebook": [
