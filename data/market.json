@@ -1,29 +1,29 @@
 {
- "generated_at": "2026-12-30T18:05:02+00:00",
- "total": 198,
+ "generated_at": "2026-12-31T18:14:31+00:00",
+ "total": 195,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 25,
+   "count": 28,
    "work_mode": {
-    "remote": 25
+    "remote": 28
    },
    "near_home": 0,
-   "permanent": 20,
+   "permanent": 24,
    "step_up": 7,
-   "salary_disclosed": 16,
-   "salary_median": 89447,
+   "salary_disclosed": 17,
+   "salary_median": 98894,
    "top_employers": [
     [
      "Humana",
-     4
-    ],
-    [
-     "Oscar",
-     2
+     3
     ],
     [
      "Molina Healthcare",
+     3
+    ],
+    [
+     "Oscar",
      2
     ],
     [
@@ -42,15 +42,15 @@
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 104,
+   "count": 110,
    "work_mode": {
-    "remote": 90,
+    "remote": 96,
     "hybrid": 14
    },
    "near_home": 0,
-   "permanent": 77,
-   "step_up": 40,
-   "salary_disclosed": 80,
+   "permanent": 85,
+   "step_up": 42,
+   "salary_disclosed": 81,
    "salary_median": 117868,
    "top_employers": [
     [
@@ -63,7 +63,7 @@
     ],
     [
      "Molina Healthcare",
-     5
+     6
     ],
     [
      "SCAN",
@@ -81,27 +81,27 @@
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 29,
+   "count": 28,
    "work_mode": {
-    "remote": 26,
+    "remote": 25,
     "hybrid": 3
    },
    "near_home": 0,
-   "permanent": 22,
-   "step_up": 11,
-   "salary_disclosed": 19,
-   "salary_median": 70720,
+   "permanent": 23,
+   "step_up": 10,
+   "salary_disclosed": 18,
+   "salary_median": 77860,
    "top_employers": [
     [
      "Oscar Health",
      3
     ],
     [
-     "Humana",
+     "CorroHealth",
      2
     ],
     [
-     "CorroHealth",
+     "Meduit",
      2
     ],
     [
@@ -113,23 +113,23 @@
      1
     ],
     [
-     "Precision Medicine Group",
+     "Evolent",
      1
     ]
    ]
   },
   "quality": {
    "label": "Healthcare quality & patient experience",
-   "count": 40,
+   "count": 41,
    "work_mode": {
-    "remote": 35,
+    "remote": 36,
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 33,
-   "step_up": 14,
+   "permanent": 34,
+   "step_up": 15,
    "salary_disclosed": 30,
-   "salary_median": 129828,
+   "salary_median": 127328,
    "top_employers": [
     [
      "Oscar Health",
@@ -140,20 +140,20 @@
      4
     ],
     [
-     "Astrana Health",
-     2
-    ],
-    [
-     "Humana",
-     2
-    ],
-    [
      "Molina Healthcare",
+     3
+    ],
+    [
+     "Astrana Health",
      2
     ],
     [
      "Dane Street",
      2
+    ],
+    [
+     "Accenture",
+     1
     ]
    ]
   },
@@ -165,7 +165,7 @@
    },
    "near_home": 0,
    "permanent": 36,
-   "step_up": 32,
+   "step_up": 31,
    "salary_disclosed": 37,
    "salary_median": 180000,
    "top_employers": [
@@ -197,16 +197,16 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 47,
+   "count": 44,
    "work_mode": {
-    "remote": 41,
+    "remote": 38,
     "hybrid": 6
    },
    "near_home": 0,
-   "permanent": 39,
-   "step_up": 40,
-   "salary_disclosed": 36,
-   "salary_median": 137500,
+   "permanent": 36,
+   "step_up": 37,
+   "salary_disclosed": 32,
+   "salary_median": 132948,
    "top_employers": [
     [
      "Oscar Health",
@@ -225,25 +225,25 @@
      1
     ],
     [
-     "Leidos",
+     "Maximus",
      1
     ],
     [
-     "Maximus",
+     "Maven Clinic",
      1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 9,
+   "count": 7,
    "work_mode": {
-    "remote": 9
+    "remote": 7
    },
    "near_home": 0,
-   "permanent": 8,
+   "permanent": 6,
    "step_up": 1,
-   "salary_disclosed": 7,
+   "salary_disclosed": 5,
    "salary_median": 115000,
    "top_employers": [
     [
@@ -252,10 +252,6 @@
     ],
     [
      "Blue Stone Strategy Partners",
-     1
-    ],
-    [
-     "Sharp HealthCare",
      1
     ],
     [
@@ -269,13 +265,17 @@
     [
      "Humana",
      1
+    ],
+    [
+     "Lifelancer",
+     1
     ]
    ]
   }
  },
  "sources": {
-  "jobicy": 19,
-  "himalayas": 150,
+  "jobicy": 15,
+  "himalayas": 151,
   "greenhouse": 27,
   "remoteok": 2
  },

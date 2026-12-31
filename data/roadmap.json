@@ -646,19 +646,19 @@
    "manager"
   ]
  },
- "total": 198,
+ "total": 195,
  "verdicts": {
-  "apply-and-close": 39,
-  "build-toward": 90,
-  "apply-now": 48,
+  "apply-and-close": 41,
+  "build-toward": 87,
+  "apply-now": 47,
   "unclear": 12,
-  "not-your-road": 9
+  "not-your-road": 8
  },
- "step_up_total": 131,
+ "step_up_total": 130,
  "step_up_verdicts": {
   "apply-now": 31,
-  "apply-and-close": 24,
-  "build-toward": 60,
+  "apply-and-close": 26,
+  "build-toward": 57,
   "unclear": 8,
   "not-your-road": 8
  },
@@ -667,10 +667,10 @@
    "id": "programs",
    "label": "Program and project management",
    "headline": "Healthcare program operations: Medicaid LTSS, quality and data | MBA, DBA candidate",
-   "count": 31,
-   "apply_now": 12,
+   "count": 28,
+   "apply_now": 11,
    "apply_and_close": 5,
-   "median_pay": 144000,
+   "median_pay": 138336,
    "employers": [
     "SCAN",
     "Oscar Health",
@@ -680,17 +680,17 @@
    "titles": [
     "Enrollment Specialist",
     "Program Manager - Claims, Health Plan",
-    "Program Manager - Military OneSource",
-    "Claims - Medical Strategy - Mgr Medical Strategy"
+    "Claims - Medical Strategy - Mgr Medical Strategy",
+    "Public & Community Health Specialist"
    ]
   },
   {
    "id": "improvement",
    "label": "Process improvement and operations",
    "headline": "Payer operations process improvement | Lean Six Sigma Green/A3 | SOPs and workflow design | MBA",
-   "count": 16,
+   "count": 15,
    "apply_now": 5,
-   "apply_and_close": 5,
+   "apply_and_close": 6,
    "median_pay": 120788,
    "employers": [
     "Oscar Health",
@@ -701,8 +701,8 @@
    "titles": [
     "Senior Operations Specialist - People Team",
     "Practice Operations Manager",
-    "Managing Consultant - Clinical and Operational Improvement",
-    "Recruiting Operations Manager"
+    "Senior Provider Operations Manager",
+    "Managing Consultant - Clinical and Operational Improvement"
    ]
   },
   {
@@ -715,9 +715,9 @@
    "median_pay": 80000,
    "employers": [
     "Oscar Health",
+    "Molina Healthcare",
     "Oscar",
-    "Integrated Dermatology",
-    "Aledade"
+    "Integrated Dermatology"
    ],
    "titles": [
     "Provider Data Operations Lead",
@@ -736,15 +736,36 @@
    "median_pay": 82500,
    "employers": [
     "Oscar Health",
+    "General Dynamics Information Technology",
     "The Henry Ford Health System",
-    "Public Consulting Group",
-    "Datavant"
+    "Public Consulting Group"
    ],
    "titles": [
     "Project Specialist - Medicaid Cost Reporting",
     "IRB Analyst II",
     "Senior Research Analyst",
     "Health Plan Business Pricing/Facets Configuration Analyst - Health Alliance Plan"
+   ]
+  },
+  {
+   "id": "compliance",
+   "label": "Compliance, incidents and program integrity",
+   "headline": "Medicaid compliance and critical incident reporting | HIPAA and CMS standards | MBA",
+   "count": 10,
+   "apply_now": 1,
+   "apply_and_close": 2,
+   "median_pay": 97652,
+   "employers": [
+    "Oscar Health",
+    "Oscar",
+    "Astrana Health",
+    "Ensemble Health Partners"
+   ],
+   "titles": [
+    "Risk Adjustment Coder Specialist",
+    "Senior Analyst, Payment Integrity",
+    "Sr. Claims Auditor (Delegation Oversight)",
+    "YCCI Manager, Clinical Research Billing Compliance"
    ]
   },
   {
@@ -769,31 +790,10 @@
    ]
   },
   {
-   "id": "compliance",
-   "label": "Compliance, incidents and program integrity",
-   "headline": "Medicaid compliance and critical incident reporting | HIPAA and CMS standards | MBA",
-   "count": 9,
-   "apply_now": 0,
-   "apply_and_close": 2,
-   "median_pay": 98894,
-   "employers": [
-    "Oscar Health",
-    "Oscar",
-    "Astrana Health",
-    "Ensemble Health Partners"
-   ],
-   "titles": [
-    "Risk Adjustment Coder Specialist",
-    "Senior Analyst, Payment Integrity",
-    "Sr. Claims Auditor (Delegation Oversight)",
-    "YCCI Manager, Clinical Research Billing Compliance"
-   ]
-  },
-  {
    "id": "appeals",
    "label": "Appeals, grievances and member notices",
    "headline": "Medicaid LTSS notices and member correspondence | Incident follow-up and state reporting | MBA",
-   "count": 6,
+   "count": 7,
    "apply_now": 1,
    "apply_and_close": 1,
    "median_pay": 92602,
@@ -807,14 +807,35 @@
     "Health Industry \u2013 Appeals & Grievances Manager",
     "Supervisor, Grievances and Appeals (GAD) Operations",
     "Supervisor, Grievance and Appeals",
-    "Grievance & Appeals Specialist"
+    "Lead, Appeals and Grievances"
+   ]
+  },
+  {
+   "id": "quality",
+   "label": "Quality, HEDIS and accreditation",
+   "headline": "Healthcare quality: HEDIS validation, Lean Six Sigma Green/A3, CPHQ candidate (2027) | MBA",
+   "count": 6,
+   "apply_now": 0,
+   "apply_and_close": 2,
+   "median_pay": 115316,
+   "employers": [
+    "Dane Street",
+    "GEHA Health",
+    "EXL",
+    "Lumeris"
+   ],
+   "titles": [
+    "HEDIS Data Analyst",
+    "Principal Program Manager, Medicare Stars & Provider Quality",
+    "Lead Quality Mangement Analyst-DSNP",
+    "Quality Analyst \u2013 Data Mining, Payment Integrity"
    ]
   },
   {
    "id": "research",
    "label": "Research coordination and ethics",
    "headline": "Health literacy researcher (HeaLSS, 2026) | Human subjects protection, CITI | MBA, DBA candidate",
-   "count": 30,
+   "count": 29,
    "apply_now": 0,
    "apply_and_close": 1,
    "median_pay": 193000,
@@ -832,39 +853,18 @@
    ]
   },
   {
-   "id": "quality",
-   "label": "Quality, HEDIS and accreditation",
-   "headline": "Healthcare quality: HEDIS validation, Lean Six Sigma Green/A3, CPHQ candidate (2027) | MBA",
-   "count": 5,
-   "apply_now": 0,
-   "apply_and_close": 1,
-   "median_pay": 132225,
-   "employers": [
-    "Dane Street",
-    "EXL",
-    "Lumeris",
-    "Blue Cross & Blue Shield of Rhode Island"
-   ],
-   "titles": [
-    "Principal Program Manager, Medicare Stars & Provider Quality",
-    "Lead Quality Mangement Analyst-DSNP",
-    "Quality Analyst \u2013 Data Mining, Payment Integrity",
-    "Group Health Quality Analyst 1 (Nights)"
-   ]
-  },
-  {
    "id": "um",
    "label": "Utilization management and authorizations",
    "headline": "Utilization management operations for an HCBS waiver program | Payer data and process SME | MBA",
-   "count": 5,
+   "count": 6,
    "apply_now": 0,
    "apply_and_close": 0,
-   "median_pay": 103925,
+   "median_pay": 95000,
    "employers": [
     "Oscar Health",
+    "Meduit",
     "CorroHealth",
-    "SmartLight Analytics",
-    "Centene Corporation"
+    "SmartLight Analytics"
    ],
    "titles": [
     "IRB Analyst II for Priority Review (SOM-Office of Human Subjects Research)",
@@ -881,12 +881,12 @@
    "effort": "reframe",
    "time": "Today, then 3 to 6 months",
    "steps": "On the application, lead with the Assistant Manager role (about 20 associates: hiring, scheduling, training and performance) and with the leadership you do now: cross-training, being the team's intake contact, and overseeing special projects. Over the next quarter, ask your manager to name you the team's trainer or lead in writing, so the title catches up with the work.",
-   "jobs": 48,
-   "step_up": 27,
-   "unlocks": 18,
-   "unlocks_step_up": 6,
-   "value": 21.0,
-   "focus_value": 21.0,
+   "jobs": 46,
+   "step_up": 26,
+   "unlocks": 16,
+   "unlocks_step_up": 4,
+   "value": 18.0,
+   "focus_value": 18.0,
    "unlocks_outside": 0
   },
   {
@@ -895,12 +895,12 @@
    "effort": "medium",
    "time": "3 to 6 months",
    "steps": "Add CITI Good Clinical Practice, and look for an IRB community seat or research volunteer role (see the Press tab) that puts current research operations on your record.",
-   "jobs": 36,
-   "step_up": 32,
-   "unlocks": 31,
-   "unlocks_step_up": 27,
-   "value": 19.5,
-   "focus_value": 6.0,
+   "jobs": 35,
+   "step_up": 31,
+   "unlocks": 30,
+   "unlocks_step_up": 26,
+   "value": 18.0,
+   "focus_value": 4.5,
    "unlocks_outside": 27
   },
   {
@@ -909,12 +909,12 @@
    "effort": "medium",
    "time": "2 to 6 months",
    "steps": "Many payer roles (program integrity, claims, medical economics) ask how providers bill. Learn the vocabulary (claim forms, charge capture, denials, A/R, bill types) through an introductory course, and frame your claims-issue resolution at IU Health Plans as the payer view of the same process.",
-   "jobs": 13,
-   "step_up": 9,
-   "unlocks": 9,
-   "unlocks_step_up": 6,
-   "value": 11.0,
-   "focus_value": 10.5,
+   "jobs": 15,
+   "step_up": 10,
+   "unlocks": 12,
+   "unlocks_step_up": 8,
+   "value": 15.0,
+   "focus_value": 14.5,
    "unlocks_outside": 1
   },
   {
@@ -923,8 +923,8 @@
    "effort": "long",
    "time": "6 months or more",
    "steps": "Coding certifications take months of study and, for some roles, coding experience. Only worth it if you want coding-heavy work; otherwise treat these postings as a different track.",
-   "jobs": 7,
-   "step_up": 4,
+   "jobs": 6,
+   "step_up": 3,
    "unlocks": 5,
    "unlocks_step_up": 3,
    "value": 6.5,
@@ -946,26 +946,12 @@
    "unlocks_outside": 0
   },
   {
-   "id": "him-cert",
-   "title": "RHIA or RHIT",
-   "effort": "long",
-   "time": "Requires an accredited HIM program",
-   "steps": "These credentials require an accredited health information management program. Treat postings that require them as a different track.",
-   "jobs": 3,
-   "step_up": 1,
-   "unlocks": 2,
-   "unlocks_step_up": 1,
-   "value": 2.5,
-   "focus_value": 2.5,
-   "unlocks_outside": 0
-  },
-  {
    "id": "value-based",
    "title": "Value-based contracting",
    "effort": "medium",
    "time": "2 to 4 months",
    "steps": "Read up on value-based contract models and total cost of care, and connect them to your contracting-data and MBA work. A DBA course paper on the topic would put it on the record.",
-   "jobs": 5,
+   "jobs": 4,
    "step_up": 2,
    "unlocks": 1,
    "unlocks_step_up": 1,
@@ -1002,13 +988,27 @@
    "unlocks_outside": 0
   },
   {
+   "id": "him-cert",
+   "title": "RHIA or RHIT",
+   "effort": "long",
+   "time": "Requires an accredited HIM program",
+   "steps": "These credentials require an accredited health information management program. Treat postings that require them as a different track.",
+   "jobs": 2,
+   "step_up": 1,
+   "unlocks": 1,
+   "unlocks_step_up": 1,
+   "value": 1.5,
+   "focus_value": 1.5,
+   "unlocks_outside": 0
+  },
+  {
    "id": "project-proof",
    "title": "Write your projects up as projects",
    "effort": "reframe",
    "time": "Today",
    "steps": "Give each special project a one-line scope, role and result, along with the data migration test cases and the doctoral project, so screeners see project management rather than tasks.",
-   "jobs": 47,
-   "step_up": 31,
+   "jobs": 45,
+   "step_up": 30,
    "unlocks": 0,
    "unlocks_step_up": 0,
    "value": 0.0,
@@ -1019,22 +1019,22 @@
  "top_gaps": [
   {
    "label": "Clinical trials operations",
-   "jobs": 32
+   "jobs": 31
   },
   {
    "label": "Data analysis and reporting",
-   "jobs": 25
+   "jobs": 26
   },
   {
    "label": "SQL",
-   "jobs": 10
+   "jobs": 11
   },
   {
    "label": "Revenue cycle and billing",
-   "jobs": 9
+   "jobs": 10
   },
   {
-   "label": "Good Clinical Practice training",
+   "label": "Tableau or Power BI dashboards",
    "jobs": 9
   },
   {
@@ -1042,26 +1042,26 @@
    "jobs": 8
   },
   {
-   "label": "Tableau or Power BI dashboards",
-   "jobs": 6
-  },
-  {
-   "label": "5+ years of supervising or leading staff",
-   "jobs": 5
+   "label": "Good Clinical Practice training",
+   "jobs": 8
   },
   {
    "label": "Advanced Excel",
    "jobs": 4
   },
   {
-   "label": "Medical coding certification",
+   "label": "5+ years of supervising or leading staff",
    "jobs": 4
+  },
+  {
+   "label": "Medical coding certification",
+   "jobs": 3
   }
  ],
  "framing": [
   {
    "label": "Project and program management",
-   "jobs": 31
+   "jobs": 30
   },
   {
    "label": "Claims",
@@ -1069,26 +1069,26 @@
   },
   {
    "label": "Consulting or client-facing work",
-   "jobs": 12
-  },
-  {
-   "label": "Supervising staff",
-   "jobs": 8
+   "jobs": 13
   },
   {
    "label": "Medicare and Medicare Advantage",
+   "jobs": 8
+  },
+  {
+   "label": "3+ years of supervising or leading staff",
    "jobs": 7
   },
   {
-   "label": "2+ years of supervising or leading staff",
+   "label": "Supervising staff",
    "jobs": 7
   },
   {
    "label": "Epic or another EHR",
-   "jobs": 7
+   "jobs": 6
   },
   {
-   "label": "3+ years of supervising or leading staff",
+   "label": "2+ years of supervising or leading staff",
    "jobs": 6
   }
  ],
@@ -1124,7 +1124,7 @@
     },
     {
      "title": "Learn SQL basics",
-     "why": "It comes up as a required gap in 20 of today's postings.",
+     "why": "It comes up as a required gap in 21 of today's postings.",
      "steps": "Work through a free interactive SQL course, then write the queries behind one HeaLSS table and publish them with the HeaLSS repository, so you can point to working SQL."
     }
    ]
@@ -1134,7 +1134,7 @@
    "items": [
     {
      "title": "Learn provider billing and revenue cycle basics",
-     "why": "Closing it moves 6 step-up postings (and 9 in all) from 'build toward' to apply-ready, and it is a gap in 13 today.",
+     "why": "Closing it moves 8 step-up postings (and 12 in all) from 'build toward' to apply-ready, and it is a gap in 15 today.",
      "steps": "Many payer roles (program integrity, claims, medical economics) ask how providers bill. Learn the vocabulary (claim forms, charge capture, denials, A/R, bill types) through an introductory course, and frame your claims-issue resolution at IU Health Plans as the payer view of the same process."
     },
     {
@@ -1162,5 +1162,5 @@
    ]
   }
  ],
- "parsed": 163
+ "parsed": 160
 }
