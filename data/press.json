@@ -46,7 +46,9 @@
   "action": "File a comment on Regulations.gov; signed comments are public and can be cited.",
   "attribution": "FederalRegister.gov",
   "checked": "",
-  "flags": [],
+  "flags": [
+   "closing-soon"
+  ],
   "id": "919f612313202ba0",
   "first_seen": "2026-12-18T19:26:28+00:00"
  },

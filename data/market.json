@@ -1,29 +1,25 @@
 {
- "generated_at": "2026-12-31T18:14:31+00:00",
- "total": 195,
+ "generated_at": "2027-01-01T18:34:11+00:00",
+ "total": 191,
  "lanes": {
   "medicaid": {
    "label": "Medicaid & managed care",
-   "count": 28,
+   "count": 25,
    "work_mode": {
-    "remote": 28
+    "remote": 25
    },
    "near_home": 0,
-   "permanent": 24,
-   "step_up": 7,
-   "salary_disclosed": 17,
+   "permanent": 21,
+   "step_up": 5,
+   "salary_disclosed": 15,
    "salary_median": 98894,
    "top_employers": [
-    [
-     "Humana",
-     3
-    ],
     [
      "Molina Healthcare",
      3
     ],
     [
-     "Oscar",
+     "Humana",
      2
     ],
     [
@@ -35,35 +31,39 @@
      1
     ],
     [
-     "Integrated Dermatology",
+     "Public Consulting Group",
+     1
+    ],
+    [
+     "Astrana Health",
      1
     ]
    ]
   },
   "payer-ops": {
    "label": "Payer operations",
-   "count": 110,
+   "count": 104,
    "work_mode": {
-    "remote": 96,
-    "hybrid": 14
+    "remote": 91,
+    "hybrid": 13
    },
    "near_home": 0,
-   "permanent": 85,
-   "step_up": 42,
-   "salary_disclosed": 81,
-   "salary_median": 117868,
+   "permanent": 78,
+   "step_up": 37,
+   "salary_disclosed": 74,
+   "salary_median": 116434,
    "top_employers": [
     [
      "Oscar Health",
-     21
-    ],
-    [
-     "Oscar",
-     6
+     20
     ],
     [
      "Molina Healthcare",
      6
+    ],
+    [
+     "Oscar",
+     5
     ],
     [
      "SCAN",
@@ -71,37 +71,37 @@
     ],
     [
      "Humana",
-     3
+     2
     ],
     [
-     "Gainwell Technologies",
-     3
+     "Abbott",
+     2
     ]
    ]
   },
   "health-data": {
    "label": "Healthcare data administration",
-   "count": 28,
+   "count": 27,
    "work_mode": {
     "remote": 25,
-    "hybrid": 3
+    "hybrid": 2
    },
    "near_home": 0,
-   "permanent": 23,
-   "step_up": 10,
-   "salary_disclosed": 18,
-   "salary_median": 77860,
+   "permanent": 22,
+   "step_up": 7,
+   "salary_disclosed": 16,
+   "salary_median": 87500,
    "top_employers": [
-    [
-     "Oscar Health",
-     3
-    ],
     [
      "CorroHealth",
      2
     ],
     [
      "Meduit",
+     2
+    ],
+    [
+     "Oscar Health",
      2
     ],
     [
@@ -126,10 +126,10 @@
     "hybrid": 5
    },
    "near_home": 0,
-   "permanent": 34,
-   "step_up": 15,
-   "salary_disclosed": 30,
-   "salary_median": 127328,
+   "permanent": 33,
+   "step_up": 16,
+   "salary_disclosed": 28,
+   "salary_median": 121434,
    "top_employers": [
     [
      "Oscar Health",
@@ -137,14 +137,14 @@
     ],
     [
      "Bask Health",
-     4
+     5
     ],
     [
      "Molina Healthcare",
      3
     ],
     [
-     "Astrana Health",
+     "Nordic Global",
      2
     ],
     [
@@ -166,8 +166,8 @@
    "near_home": 0,
    "permanent": 36,
    "step_up": 31,
-   "salary_disclosed": 37,
-   "salary_median": 180000,
+   "salary_disclosed": 36,
+   "salary_median": 186500,
    "top_employers": [
     [
      "Lifelancer",
@@ -179,7 +179,7 @@
     ],
     [
      "Worldwide Clinical Trials",
-     4
+     3
     ],
     [
      "Abbott",
@@ -197,24 +197,28 @@
   },
   "health-admin": {
    "label": "Healthcare administration",
-   "count": 44,
+   "count": 40,
    "work_mode": {
-    "remote": 38,
-    "hybrid": 6
+    "remote": 36,
+    "hybrid": 4
    },
    "near_home": 0,
-   "permanent": 36,
-   "step_up": 37,
-   "salary_disclosed": 32,
-   "salary_median": 132948,
+   "permanent": 34,
+   "step_up": 32,
+   "salary_disclosed": 31,
+   "salary_median": 120000,
    "top_employers": [
     [
      "Oscar Health",
-     7
+     5
     ],
     [
      "SCAN",
      3
+    ],
+    [
+     "Aurora Healthcare",
+     2
     ],
     [
      "Oscar",
@@ -227,31 +231,23 @@
     [
      "Maximus",
      1
-    ],
-    [
-     "Maven Clinic",
-     1
     ]
    ]
   },
   "public-health": {
    "label": "Public health, literacy & equity",
-   "count": 7,
+   "count": 5,
    "work_mode": {
-    "remote": 7
+    "remote": 5
    },
    "near_home": 0,
-   "permanent": 6,
+   "permanent": 4,
    "step_up": 1,
-   "salary_disclosed": 5,
-   "salary_median": 115000,
+   "salary_disclosed": 3,
+   "salary_median": 64584,
    "top_employers": [
     [
      "NationsBenefits, LLC",
-     1
-    ],
-    [
-     "Blue Stone Strategy Partners",
      1
     ],
     [
@@ -275,8 +271,8 @@
  },
  "sources": {
   "jobicy": 15,
-  "himalayas": 151,
-  "greenhouse": 27,
+  "himalayas": 149,
+  "greenhouse": 25,
   "remoteok": 2
  },
  "codebook": [
